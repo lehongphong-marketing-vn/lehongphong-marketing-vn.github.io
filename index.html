@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Hong Phong · Clinical Content &amp; Growth Marketing</title>
+<meta name="description" content="Portfolio of Le Hong Phong (Tone of Health): healthcare marketer turning complex medical knowledge into doctor-led content that patients trust and act on.">
+<meta property="og:title" content="Le Hong Phong · Clinical Content & Growth Marketing">
+<meta property="og:description" content="Healthcare marketing portfolio: doctor-led content, TikTok growth and full-funnel service launches.">
+<meta property="og:image" content="https://lehongphong-marketing-vn.github.io/assets/og.jpg">
+<meta property="og:url" content="https://lehongphong-marketing-vn.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307110f'/%3E%3Cpath d='M6 36h14l5-12 7 22 6-16 4 6h16' fill='none' stroke='%2334d3a4' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script>
+  // Pick language before paint: ?lang=vi > saved choice > English
+  (function(){
+    var l = new URLSearchParams(location.search).get('lang');
+    try { if (!l) l = localStorage.getItem('lang'); } catch(e) {}
+    if (l !== 'vi') l = 'en';
+    document.documentElement.lang = l;
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#06100d; --bg2:#0a1814; --card:#0e1f1a; --card2:#11271f;
+    --line:rgba(150,230,200,.12); --line2:rgba(150,230,200,.22);
+    --teal:#34d3a4; --teal2:#1aa984; --deep:#0f3d31;
+    --yellow:#f3d64e; --text:#e9f3ef; --muted:#9db5ad; --dim:#6f8a82;
+    --r:20px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Be Vietnam Pro',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  html[lang="en"] .vi, html[lang="vi"] .en{display:none !important}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+  section{padding:110px 0;position:relative}
+  .eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);font-weight:600}
+  h2{font-size:clamp(32px,4.4vw,52px);line-height:1.1;font-weight:700;letter-spacing:-.02em;margin:14px 0 18px}
+  h2 em{font-style:normal;color:var(--teal)}
+  .lead{color:var(--muted);font-size:18px;max-width:640px}
+
+  /* glow background */
+  .glow{position:absolute;border-radius:50%;filter:blur(110px);opacity:.55;pointer-events:none;z-index:0}
+  .glow.g1{width:620px;height:620px;background:#0f6b54;top:-180px;right:-160px}
+  .glow.g2{width:520px;height:520px;background:#0b3f5a;bottom:-220px;left:-200px;opacity:.4}
+  .rel{position:relative;z-index:1}
+
+  /* nav */
+  nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+  nav.scrolled{background:rgba(6,16,13,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;font-size:16px}
+  .brand svg{width:30px;height:30px}
+  .links{display:flex;gap:28px;align-items:center}
+  .links a{text-decoration:none;color:var(--muted);font-size:15px;transition:color .2s}
+  .links a:hover{color:var(--text)}
+  .lang{display:flex;border:1px solid var(--line2);border-radius:999px;padding:3px;gap:2px}
+  .lang button{background:none;border:0;color:var(--muted);font:600 12px 'Be Vietnam Pro';padding:6px 11px;border-radius:999px;cursor:pointer;letter-spacing:.06em}
+  html[lang="en"] .lang [data-l="en"], html[lang="vi"] .lang [data-l="vi"]{background:var(--teal);color:#04120d}
+
+  /* hero */
+  .hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(46px,7.4vw,96px);line-height:.98;letter-spacing:-.035em;font-weight:800;margin:18px 0 14px}
+  .hero h1 span{background:linear-gradient(100deg,#fff 20%,var(--teal) 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .role{font-size:clamp(18px,2vw,22px);color:var(--text);font-weight:500;margin-bottom:22px}
+  .role b{color:var(--teal);font-weight:600}
+  .tagline{color:var(--muted);font-size:18px;max-width:560px;margin-bottom:34px}
+  .btns{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .2s,background .2s,border-color .2s}
+  .btn.primary{background:var(--teal);color:#04120d}
+  .btn.primary:hover{transform:translateY(-2px);background:#4fe0b4}
+  .btn.ghost{border:1px solid var(--line2);color:var(--text)}
+  .btn.ghost:hover{border-color:var(--teal);transform:translateY(-2px)}
+  .portrait{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line2);background:#cfd8d4}
+  .portrait img{width:100%;height:100%;object-fit:cover;object-position:30% 0}
+  .portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(6,16,13,.75))}
+  .badge{position:absolute;left:18px;bottom:18px;z-index:2;background:rgba(6,16,13,.75);backdrop-filter:blur(8px);border:1px solid var(--line2);border-radius:14px;padding:10px 14px;font-size:13px;line-height:1.4}
+  .badge b{display:block;color:var(--teal);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+  .pulse{position:absolute;left:0;right:0;width:100%;bottom:7%;height:180px;z-index:0;opacity:.9;pointer-events:none}
+  .pulse path{fill:none;stroke:url(#pg);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 3.2s .4s cubic-bezier(.6,0,.2,1) forwards}
+  .pulse circle{opacity:0;animation:pop .4s 3.5s forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @keyframes pop{to{opacity:1}}
+
+  /* stats */
+  .stats{padding:0 0 30px}
+  .stat-row{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(180deg,var(--bg2),rgba(10,24,20,.4))}
+  .stat{padding:30px 26px;border-right:1px solid var(--line)}
+  .stat:last-child{border:0}
+  .num{font-size:clamp(34px,4vw,48px);font-weight:800;color:var(--yellow);letter-spacing:-.02em;line-height:1}
+  .stat p{color:var(--muted);font-size:14px;margin-top:10px;line-height:1.45}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  .about-text p{color:var(--muted);margin-bottom:16px}
+  .about-text p strong{color:var(--text);font-weight:600}
+  .layers{display:grid;gap:14px;margin-top:28px}
+  .layer{display:flex;gap:18px;padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+  .layer .n{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--deep);color:var(--teal);font-weight:700}
+  .layer h4{font-size:16px;margin-bottom:4px}
+  .layer p{color:var(--muted);font-size:15px;line-height:1.55}
+  .photo-stack{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .photo-stack figure{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+  .photo-stack figure:first-child{grid-column:1/-1}
+  .photo-stack img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/10}
+  figcaption{font-size:13px;color:var(--dim);padding:10px 14px}
+
+  /* cases */
+  .cases{background:linear-gradient(180deg,transparent,var(--bg2) 12%,var(--bg2) 88%,transparent)}
+  .case{margin-top:64px;border:1px solid var(--line);border-radius:28px;background:var(--card);overflow:hidden}
+  .case-head{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding:18px 28px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted);letter-spacing:.04em;background:rgba(52,211,164,.04)}
+  .case-head .id{color:var(--teal);font-weight:700;letter-spacing:.14em}
+  .case-head .tag{margin-left:auto;padding:4px 12px;border-radius:999px;border:1px solid var(--line2);font-size:12px}
+  .case-head .tag.live{border-color:rgba(243,214,78,.5);color:var(--yellow)}
+  .case-body{padding:36px 28px 32px}
+  .case h3{font-size:clamp(26px,3vw,36px);line-height:1.15;letter-spacing:-.02em;margin-bottom:8px}
+  .case .sub{color:var(--muted);margin-bottom:30px}
+  .report{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+  .report > div{padding:22px 22px 6px 0;margin-right:22px;position:relative}
+  .report > div + div{padding-left:22px;border-left:1px solid var(--line);margin-right:0;margin-left:0}
+  .report h5{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:10px;display:flex;gap:8px;align-items:center}
+  .report h5 i{font-style:normal;color:var(--dim)}
+  .report p,.report li{font-size:15px;color:var(--muted);line-height:1.6}
+  .report ul{list-style:none;display:grid;gap:8px}
+  .report li{padding-left:14px;position:relative}
+  .report li::before{content:"";position:absolute;left:0;top:.7em;width:5px;height:5px;border-radius:50%;background:var(--teal2)}
+  .results{display:grid;gap:14px}
+  .res .v{font-size:30px;font-weight:800;color:var(--yellow);line-height:1.05;letter-spacing:-.02em}
+  .res .l{font-size:13px;color:var(--muted);line-height:1.4;margin-top:4px}
+  .gallery{display:grid;gap:14px;margin-top:34px}
+  .g-rfa{grid-template-columns:.85fr 1.15fr;align-items:start}
+  .g-rfa img{height:auto}
+  .g-rfa .stack{display:grid;gap:14px}
+  .shot{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#0b1512;cursor:zoom-in;transition:transform .25s,border-color .25s}
+  .shot:hover{transform:translateY(-3px);border-color:var(--line2)}
+  .shot img{width:100%;height:100%;object-fit:cover}
+  .role-line{margin-top:26px;padding:16px 20px;border-radius:14px;background:rgba(243,214,78,.06);border:1px solid rgba(243,214,78,.2);font-size:15px;color:var(--muted)}
+  .role-line b{color:var(--yellow);font-weight:600}
+
+  /* tiktok trio */
+  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+  .tk{border:1px solid var(--line);border-radius:20px;background:var(--card2);overflow:hidden;display:flex;flex-direction:column}
+  .tk-shots{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 12px 0}
+  .tk-shots .shot{aspect-ratio:9/17}
+  .tk-shots img{object-position:top}
+  .tk-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .funnel{align-self:flex-start;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#04120d;background:var(--teal);padding:4px 10px;border-radius:999px}
+  .tk h4{font-size:19px;line-height:1.3}
+  .tk .ch{font-size:13px;color:var(--dim)}
+  .tk dl{display:grid;gap:8px;font-size:14px;color:var(--muted)}
+  .tk dt{color:var(--teal);font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+  .tk dd{line-height:1.55}
+  .tk-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+  .tk-stats .v{font-size:22px;font-weight:800;color:var(--yellow);line-height:1.1}
+  .tk-stats .l{font-size:11.5px;color:var(--muted);line-height:1.3;margin-top:3px}
+
+  .g-fb{grid-template-columns:1.1fr .9fr;align-items:center}
+  .g-fb .note{color:var(--muted);font-size:15px}
+  .g-fb .note p{margin-bottom:12px}
+
+  .onelab-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .pill{padding:9px 16px;border-radius:999px;border:1px solid var(--line2);font-size:14px;color:var(--text);background:rgba(52,211,164,.05)}
+
+  /* journey */
+  .timeline{margin-top:56px;position:relative}
+  .timeline::before{content:"";position:absolute;left:150px;top:6px;bottom:6px;width:1px;background:linear-gradient(var(--teal),var(--line))}
+  .tl{display:grid;grid-template-columns:150px 1fr;gap:0 44px;padding-bottom:40px;position:relative}
+  .tl::before{content:"";position:absolute;left:144px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:2px solid var(--teal)}
+  .tl.now::before{background:var(--teal);box-shadow:0 0 0 6px rgba(52,211,164,.18)}
+  .tl .when{font-size:14px;color:var(--muted);font-weight:500;padding-right:34px;text-align:right}
+  .tl h4{font-size:20px;line-height:1.3}
+  .tl .org{color:var(--teal);font-size:15px;margin:2px 0 10px}
+  .tl p{color:var(--muted);font-size:15.5px;max-width:720px}
+  .edu{margin-top:10px;padding:22px 26px;border:1px dashed var(--line2);border-radius:16px;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;color:var(--muted);font-size:15px}
+  .edu b{color:var(--text)}
+
+  /* skills & clients */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:48px}
+  .panel{border:1px solid var(--line);border-radius:22px;background:var(--card);padding:30px}
+  .panel h3{font-size:20px;margin-bottom:18px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-size:14px;padding:8px 14px;border-radius:10px;background:var(--card2);border:1px solid var(--line);color:var(--text)}
+  .chip.t{color:var(--muted)}
+  .panel .sm{color:var(--muted);font-size:15px;margin-top:16px}
+  .logos{border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+
+  /* contact */
+  .contact{text-align:center;overflow:hidden}
+  .contact h2{font-size:clamp(36px,5.5vw,68px);max-width:880px;margin:16px auto 20px}
+  .contact .lead{margin:0 auto 36px}
+  .mail{font-size:clamp(18px,2.4vw,26px);font-weight:600;color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(52,211,164,.35);padding-bottom:4px}
+  .mail:hover{border-color:var(--teal)}
+  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--dim);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+  /* lightbox */
+  .lb{position:fixed;inset:0;background:rgba(3,8,6,.92);z-index:100;display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+  .lb.on{display:flex}
+  .lb img{max-height:92vh;max-width:92vw;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+
+  /* reveal */
+  .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+  .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    .rv{opacity:1;transform:none;transition:none}
+    .pulse path{animation:none;stroke-dashoffset:0}.pulse circle{animation:none;opacity:1}
+    html{scroll-behavior:auto}
+  }
+
+  /* responsive */
+  @media (max-width:980px){
+    .hero-grid,.about-grid,.g-fb,.two{grid-template-columns:1fr}
+    .hero-grid{gap:40px}
+    .portrait{max-width:380px}
+    .report{grid-template-columns:1fr 1fr}
+    .report > div:nth-child(3){border-left:0;padding-left:0}
+    .report > div:nth-child(n+3){border-top:1px solid var(--line)}
+    .trio{grid-template-columns:1fr;max-width:560px}
+    .stat-row{grid-template-columns:1fr 1fr}
+    .stat:nth-child(2){border-right:0}
+    .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  }
+  @media (max-width:720px){
+    body{font-size:16px}
+    section{padding:76px 0}
+    .links a{display:none}
+    .hero{padding-top:100px;min-height:auto}
+    .pulse{bottom:auto;top:52%;height:120px;opacity:.5}
+    .case-body{padding:26px 20px 24px}
+    .case-head{padding:14px 20px}
+    .case-head .tag{margin-left:0}
+    .report{grid-template-columns:1fr}
+    .report > div,.report > div + div{border-left:0;padding:18px 0 4px;margin:0;border-top:1px solid var(--line)}
+    .report > div:first-child{border-top:0}
+    .g-rfa{grid-template-columns:1fr}
+    .timeline::before{left:6px}
+    .tl{grid-template-columns:1fr;padding-left:34px}
+    .tl::before{left:0}
+    .tl .when{text-align:left;padding:0;margin-bottom:4px;color:var(--teal)}
+    .stat{padding:22px 18px}
+    .panel{padding:24px 20px}
+  }
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Tone of Health">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 28 9.5v13L16 29 4 22.5v-13z" fill="#0f3d31" stroke="#34d3a4" stroke-width="1.6"/><path d="M8 17h4l2-4 3 8 2-5 1 1h4" fill="none" stroke="#34d3a4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Tone of Health
+    </a>
+    <div class="links">
+      <a href="#about"><span class="en">About</span><span class="vi">Giới thiệu</span></a>
+      <a href="#cases"><span class="en">Case studies</span><span class="vi">Dự án</span></a>
+      <a href="#journey"><span class="en">Journey</span><span class="vi">Hành trình</span></a>
+      <a href="#contact"><span class="en">Contact</span><span class="vi">Liên hệ</span></a>
+      <div class="lang" role="group" aria-label="Language">
+        <button data-l="en" type="button">EN</button>
+        <button data-l="vi" type="button">VI</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="glow g1"></div>
+  <svg class="pulse" viewBox="0 0 1200 180" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#34d3a4" stop-opacity=".15"/><stop offset=".45" stop-color="#34d3a4"/><stop offset="1" stop-color="#f3d64e"/></linearGradient></defs>
+    <path d="M0 140 H250 L270 140 L282 116 L294 140 L318 140 L332 30 L350 172 L364 140 L400 140 L412 124 L424 140 L560 140 C 700 140 780 132 860 106 S 1040 44 1188 14"/>
+    <circle cx="1188" cy="14" r="6" fill="#f3d64e"/>
+  </svg>
+  <div class="wrap rel">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow rv">Tone of Health · Portfolio 2026</div>
+        <h1 class="rv"><span>Le Hong Phong</span></h1>
+        <div class="role rv"><b>Clinical Content</b> &amp; <b>Growth Marketing</b></div>
+        <p class="tagline rv">
+          <span class="en">I turn complex medical knowledge into doctor-led content that patients trust, then connect it to simple funnels that bring them to the clinic.</span>
+          <span class="vi">Tôi biến kiến thức y khoa phức tạp thành nội dung do bác sĩ dẫn dắt mà người bệnh tin tưởng, rồi kết nối với những phễu đơn giản để đưa họ đến phòng khám.</span>
+        </p>
+        <div class="btns rv">
+          <a href="#cases" class="btn primary"><span class="en">View case studies</span><span class="vi">Xem dự án</span> →</a>
+          <a href="#contact" class="btn ghost"><span class="en">Get in touch</span><span class="vi">Liên hệ</span></a>
+        </div>
+      </div>
+      <div class="rv">
+        <div class="portrait">
+          <img src="assets/portrait.jpg" alt="Le Hong Phong" width="521" height="1100">
+          <div class="badge"><b><span class="en">Background</span><span class="vi">Nền tảng</span></b><span class="en">Neurology · 5+ years in healthcare</span><span class="vi">Thần kinh · 5+ năm trong ngành y tế</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="wrap">
+    <div class="stat-row rv">
+      <div class="stat"><div class="num" data-count="6.5" data-dec="1" data-suf="M">6.5M</div><p><span class="en">views on a single TikTok story video</span><span class="vi">lượt xem cho một video TikTok kể chuyện</span></p></div>
+      <div class="stat"><div class="num" data-count="150" data-pre="+" data-suf="%">+150%</div><p><span class="en">service revenue growth for a surgical service in 3 months</span><span class="vi">tăng trưởng doanh thu dịch vụ phẫu thuật trong 3 tháng</span></p></div>
+      <div class="stat"><div class="num" data-count="100" data-suf="+">100+</div><p><span class="en">clinics &amp; doctors supported with campaigns</span><span class="vi">phòng khám và bác sĩ được triển khai chiến dịch</span></p></div>
+      <div class="stat"><div class="num" data-count="5" data-suf="+">5+</div><p><span class="en">years working with hospitals and specialists</span><span class="vi">năm làm việc với bệnh viện và bác sĩ chuyên khoa</span></p></div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-text rv">
+        <div class="eyebrow"><span class="en">About me</span><span class="vi">Về tôi</span></div>
+        <h2><span class="en">A marketer who <em>speaks clinic</em></span><span class="vi">Người làm marketing <em>hiểu ngôn ngữ y khoa</em></span></h2>
+        <p class="en">I come from a <strong>clinical background in Neurology</strong>, where I worked as a doctor's assistant before moving into marketing. Since then I have spent <strong>5+ years</strong> with hospitals, clinic networks and specialist doctors: SEO, B2B campaigns, TikTok and full-funnel launches for high-ticket services.</p>
+        <p class="vi">Tôi xuất phát từ <strong>nền tảng chuyên môn Thần kinh</strong>, từng làm trợ lý bác sĩ trước khi chuyển sang marketing. Hơn <strong>5 năm</strong> qua, tôi làm việc cùng bệnh viện, hệ thống phòng khám và bác sĩ chuyên khoa: từ SEO, chiến dịch B2B đến TikTok và các chiến dịch trọn phễu cho dịch vụ giá trị cao.</p>
+        <p class="en">I care most about neuroscience, Alzheimer's and community health education. To me, healthcare marketing is not about promoting services. It is about giving people the right knowledge to make better decisions about their own health.</p>
+        <p class="vi">Tôi đặc biệt quan tâm đến Tâm thần kinh, Alzheimer và giáo dục sức khỏe cộng đồng. Với tôi, marketing y tế không đơn thuần là quảng bá dịch vụ, mà là truyền tải kiến thức đúng để mỗi người hiểu và quyết định sáng suốt về sức khỏe của mình.</p>
+
+        <div class="layers">
+          <div class="eyebrow" style="margin-top:10px"><span class="en">The Clinical Foundation · my 2-layer model</span><span class="vi">The Clinical Foundation · mô hình 2 lớp</span></div>
+          <div class="layer"><div class="n">1</div><div>
+            <h4><span class="en">Clinical proof</span><span class="vi">Bảo chứng chuyên môn</span></h4>
+            <p><span class="en">Keep the doctor's language accurate and intact. Every claim follows guidelines and is checked by specialists. This is where brand trust is built.</span><span class="vi">Giữ nguyên tính chính xác trong ngôn ngữ của bác sĩ. Mọi thông tin bám guideline và được bác sĩ kiểm tra. Đây là nền tảng của uy tín thương hiệu.</span></p>
+          </div></div>
+          <div class="layer"><div class="n">2</div><div>
+            <h4><span class="en">Commercial translation</span><span class="vi">Diễn giải thương mại</span></h4>
+            <p><span class="en">Translate that knowledge into messages that hit patients' real pain points and move them to act: screening, booking, sticking to treatment.</span><span class="vi">Chuyển ngữ kiến thức thành thông điệp chạm đúng nỗi đau của người bệnh, thúc đẩy hành động: tầm soát, đặt lịch khám, tuân thủ điều trị.</span></p>
+          </div></div>
+        </div>
+      </div>
+      <div class="photo-stack rv">
+        <figure><div class="shot"><img src="assets/neuro-team.jpg" alt="Neurology Department team" loading="lazy"></div><figcaption><span class="en">With the Neurology Department team</span><span class="vi">Cùng đội ngũ Khoa Thần kinh</span></figcaption></figure>
+        <figure><div class="shot"><img src="assets/conference.jpg" alt="Medical conference" loading="lazy"></div><figcaption><span class="en">Learning from scientific conferences</span><span class="vi">Học hỏi tại hội nghị khoa học</span></figcaption></figure>
+        <figure style="display:flex;flex-direction:column;justify-content:center;padding:22px">
+          <div class="num" style="font-size:40px">~80%</div>
+          <p style="color:var(--muted);font-size:14px;margin-top:8px"><span class="en">of my projects are in healthcare &amp; wellness</span><span class="vi">dự án thuộc lĩnh vực y tế và chăm sóc sức khỏe</span></p>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section id="cases" class="cases">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow"><span class="en">Case studies</span><span class="vi">Dự án tiêu biểu</span></div>
+      <h2><span class="en">From clinical storytelling<br>to <em>revenue growth</em></span><span class="vi">Từ câu chuyện y khoa<br>đến <em>tăng trưởng doanh thu</em></span></h2>
+      <p class="lead"><span class="en">Each case is written like a clinical case report: context, insight, strategy, and measured results.</span><span class="vi">Mỗi dự án được trình bày như một ca bệnh: bối cảnh, insight, chiến lược và kết quả đo lường được.</span></p>
+    </div>
+
+    <!-- CASE 01 RFA -->
+    <article class="case rv">
+      <div class="case-head"><span class="id"><span class="en">CASE</span><span class="vi">CA</span> 01</span><span>Gia Dinh General Hospital</span><span>2025</span><span class="tag"><span class="en">Integrated campaign</span><span class="vi">Chiến dịch tích hợp</span></span></div>
+      <div class="case-body">
+        <h3><span class="en">Scaling a high-ticket surgical service</span><span class="vi">Tăng trưởng dịch vụ phẫu thuật giá trị cao</span></h3>
+        <p class="sub"><span class="en">Radiofrequency ablation (RFA) for hemorrhoids · Digestive Department</span><span class="vi">Điều trị trĩ bằng đốt sóng cao tần (RFA) · Khoa Tiêu hoá</span></p>
+        <div class="report">
+          <div><h5><i>01</i><span class="en">Context</span><span class="vi">Bối cảnh</span></h5>
+            <p><span class="en">Target: grow RFA revenue by at least 125% in the first half of 2025, and position RFA as fast, low-pain and free of open surgery.</span><span class="vi">Mục tiêu: tăng doanh thu RFA tối thiểu 125% trong 6 tháng đầu 2025, định vị RFA là phương pháp nhanh, ít đau, không cần phẫu thuật mở.</span></p></div>
+          <div><h5><i>02</i>Insight</h5>
+            <p><span class="en">Patients delay care out of embarrassment and fear of pain and surgery. What they want to hear: "no scalpel" and "back to work quickly".</span><span class="vi">Người bệnh ngại khám vì xấu hổ, sợ đau, sợ phẫu thuật. Điều họ muốn nghe: "không dao kéo" và "hồi phục nhanh để còn đi làm".</span></p></div>
+          <div><h5><i>03</i><span class="en">Strategy</span><span class="vi">Chiến lược</span></h5>
+            <ul>
+              <li><span class="en">One message: painless, fast recovery, no surgery</span><span class="vi">Một thông điệp: không đau, hồi phục nhanh, không cần phẫu thuật</span></li>
+              <li><span class="en">Doctor-led video series on Facebook, targeted ads for ages 30–60</span><span class="vi">Chuỗi video do bác sĩ dẫn dắt, quảng cáo Facebook nhắm nhóm 30–60 tuổi</span></li>
+              <li><span class="en">SEO, landing page and a free-screening promotion</span><span class="vi">SEO, landing page và chương trình khám miễn phí</span></li>
+              <li><span class="en">Weekly tracking of leads, bookings, cases and revenue</span><span class="vi">Theo dõi hàng tuần lead, lịch hẹn, ca RFA và doanh thu</span></li>
+            </ul></div>
+          <div><h5><i>04</i><span class="en">Results</span><span class="vi">Kết quả</span></h5>
+            <div class="results">
+              <div class="res"><div class="v">+150%</div><div class="l"><span class="en">revenue vs. previous 6 months (target +125%)</span><span class="vi">doanh thu so với 6 tháng trước (mục tiêu +125%)</span></div></div>
+              <div class="res"><div class="v">75%</div><div class="l"><span class="en">conversion from admission to paid service</span><span class="vi">tỉ lệ chuyển đổi nhập viện → thanh toán dịch vụ</span></div></div>
+              <div class="res"><div class="v">38</div><div class="l"><span class="en">successful procedures in the first 3 months</span><span class="vi">ca RFA thành công trong 3 tháng đầu</span></div></div>
+            </div></div>
+        </div>
+        <div class="gallery g-rfa">
+          <div class="shot"><img src="assets/rfa-banner.jpg" alt="RFA campaign key visual" loading="lazy"></div>
+          <div class="stack">
+            <div class="shot"><img src="assets/rfa-videos.jpg" alt="Doctor-led video series" loading="lazy"></div>
+            <div class="shot"><img src="assets/rfa-landing.jpg" alt="Free screening promotion banner" loading="lazy"></div>
+          </div>
+        </div>
+        <div class="role-line"><b><span class="en">My role · Campaign Strategist &amp; Lead.</span><span class="vi">Vai trò · Campaign Strategist &amp; Lead.</span></b> <span class="en">Owned the integrated plan (social, video, SEO, landing page, promotion), co-wrote key messages and video scripts with the specialist doctor, and optimized budget week by week.</span><span class="vi">Chịu trách nhiệm chiến lược tích hợp (social, video, SEO, landing page, khuyến mãi), cùng bác sĩ xây dựng thông điệp và kịch bản video, tối ưu ngân sách theo từng tuần.</span></div>
+      </div>
+    </article>
+
+    <!-- CASE 02 TIKTOK -->
+    <article class="case rv">
+      <div class="case-head"><span class="id"><span class="en">CASE</span><span class="vi">CA</span> 02</span><span>TikTok</span><span>2024</span><span class="tag"><span class="en">Short-form video</span><span class="vi">Video ngắn</span></span></div>
+      <div class="case-body">
+        <h3><span class="en">Three TikTok plays, three funnel goals</span><span class="vi">Ba cách làm TikTok, ba mục tiêu phễu</span></h3>
+        <p class="sub"><span class="en">Same principle every time: real moments, a 3-second hook, and respect for patients and context.</span><span class="vi">Cùng một nguyên tắc: khoảnh khắc thật, hook 3 giây đầu, tôn trọng người bệnh và bối cảnh.</span></p>
+        <div class="trio">
+          <div class="tk">
+            <div class="tk-shots"><div class="shot"><img src="assets/tt1-video.jpg" alt="Emergency corridor TikTok video" loading="lazy"></div><div class="shot"><img src="assets/tt1-stats.jpg" alt="TikTok analytics 6.5M views" loading="lazy"></div></div>
+            <div class="tk-body">
+              <span class="funnel">Awareness</span>
+              <h4><span class="en">Storytelling from the emergency corridor</span><span class="vi">Kể chuyện từ hành lang cấp cứu</span></h4>
+              <div class="ch"><span class="en">Tone of Health channel</span><span class="vi">Kênh Tone of Health</span></div>
+              <dl>
+                <dt>Insight</dt><dd><span class="en">People rarely see what happens behind the ambulance siren: a whole team racing against time.</span><span class="vi">Ít ai thấy "phía sau còi xe": cả một hệ thống đang chạy đua với thời gian để cứu người.</span></dd>
+                <dt><span class="en">Strategy</span><span class="vi">Chiến lược</span></dt><dd><span class="en">A real moment seen from a family's view, sound + caption hook in 3 seconds, no ads, only genuine emotion.</span><span class="vi">Khoảnh khắc thật qua góc nhìn người nhà, hook 3 giây bằng âm thanh + caption, không quảng cáo, chỉ cảm xúc thật.</span></dd>
+              </dl>
+              <div class="tk-stats">
+                <div><div class="v">6.5M</div><div class="l"><span class="en">views</span><span class="vi">lượt xem</span></div></div>
+                <div><div class="v">15.7s</div><div class="l"><span class="en">avg. watch time</span><span class="vi">xem trung bình</span></div></div>
+                <div><div class="v">4,054</div><div class="l"><span class="en">new followers</span><span class="vi">follower mới</span></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="tk">
+            <div class="tk-shots"><div class="shot"><img src="assets/tt2-video.jpg" alt="Newsjacking TikTok video" loading="lazy"></div><div class="shot"><img src="assets/tt2-stats.jpg" alt="TikTok analytics 574K views" loading="lazy"></div></div>
+            <div class="tk-body">
+              <span class="funnel">Awareness → Follower</span>
+              <h4><span class="en">Newsjacking a real-life story</span><span class="vi">"Newsjacking" một câu chuyện đời thực</span></h4>
+              <div class="ch"><span class="en">Gia Dinh General Hospital channel</span><span class="vi">Kênh BV Đa khoa Gia Định</span></div>
+              <dl>
+                <dt>Insight</dt><dd><span class="en">A student taken to the national exam by the hospital's ambulance was trending. The public wanted the story behind it.</span><span class="vi">Câu chuyện thí sinh được xe cấp cứu đưa đi thi đang lan toả. Công chúng muốn biết câu chuyện phía sau.</span></dd>
+                <dt><span class="en">Strategy</span><span class="vi">Chiến lược</span></dt><dd><span class="en">Retell it through the hospital's lens at the right moment: human, and showing the real work of the emergency team.</span><span class="vi">Kể lại qua lăng kính bệnh viện đúng thời điểm: nhân văn, đồng thời cho thấy vai trò thực tế của đội cấp cứu.</span></dd>
+              </dl>
+              <div class="tk-stats">
+                <div><div class="v">574K</div><div class="l"><span class="en">views</span><span class="vi">lượt xem</span></div></div>
+                <div><div class="v">22.2s</div><div class="l"><span class="en">avg. watch time</span><span class="vi">xem trung bình</span></div></div>
+                <div><div class="v">692</div><div class="l"><span class="en">new followers</span><span class="vi">follower mới</span></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="tk">
+            <div class="tk-shots"><div class="shot"><img src="assets/tt3-video.jpg" alt="Doctor explains pregnancy on TikTok" loading="lazy"></div><div class="shot"><img src="assets/tt3-stats.jpg" alt="TikTok analytics 1.3M views" loading="lazy"></div></div>
+            <div class="tk-body">
+              <span class="funnel">Consideration</span>
+              <h4><span class="en">Doctors on camera, medicine made everyday</span><span class="vi">Bác sĩ lên hình, kiến thức "đời thường hoá"</span></h4>
+              <div class="ch"><span class="en">Hong Ha Clinic (client)</span><span class="vi">Phòng khám Hồng Hà (khách hàng)</span></div>
+              <dl>
+                <dt>Insight</dt><dd><span class="en">Expectant mothers choosing where to give birth want to trust the doctor before they ever walk in.</span><span class="vi">Mẹ bầu đang cân nhắc nơi khám thai muốn tin bác sĩ trước khi bước vào phòng khám.</span></dd>
+                <dt><span class="en">Strategy</span><span class="vi">Chiến lược</span></dt><dd><span class="en">An OB-GYN explains pregnancy milestones in plain words, each video built on a fixed script: big idea, message, tagline, soft CTA.</span><span class="vi">Bác sĩ sản khoa giải thích các mốc thai kỳ bằng ngôn ngữ đời thường, mỗi video theo khung cố định: big idea, thông điệp, tagline, CTA nhẹ.</span></dd>
+              </dl>
+              <div class="tk-stats">
+                <div><div class="v">1.3M</div><div class="l"><span class="en">views</span><span class="vi">lượt xem</span></div></div>
+                <div><div class="v">17.1s</div><div class="l"><span class="en">avg. watch time</span><span class="vi">xem trung bình</span></div></div>
+                <div><div class="v">1,341</div><div class="l"><span class="en">new followers</span><span class="vi">follower mới</span></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- CASE 03 FB -->
+    <article class="case rv">
+      <div class="case-head"><span class="id"><span class="en">CASE</span><span class="vi">CA</span> 03</span><span>Gia Dinh General Hospital</span><span>2024</span><span class="tag">Awareness &amp; Engagement</span></div>
+      <div class="case-body">
+        <h3><span class="en">Warming up patients for digestive care</span><span class="vi">"Hâm nóng" tệp khách hàng cho dịch vụ Tiêu hoá</span></h3>
+        <p class="sub"><span class="en">A video series filmed inside real consultations, built to ease anxiety and send warm traffic to the service page.</span><span class="vi">Chuỗi video quay tại phòng khám thực tế, giúp giải toả lo lắng và kéo traffic ấm về landing page dịch vụ.</span></p>
+        <div class="report">
+          <div><h5><i>01</i><span class="en">Context</span><span class="vi">Bối cảnh</span></h5><p><span class="en">Digestive and cancer screening services needed a steady flow of patients who already trust the hospital before they book.</span><span class="vi">Dịch vụ Tiêu hoá và tầm soát ung thư cần nguồn khách hàng đều đặn, đã tin bệnh viện trước khi đặt lịch.</span></p></div>
+          <div><h5><i>02</i>Insight</h5><p><span class="en">Fear of the unknown keeps people away. Seeing the real atmosphere of a visit and hearing other patients lowers that barrier.</span><span class="vi">Nỗi sợ điều chưa biết khiến người bệnh chần chừ. Thấy không khí khám thật và nghe phản hồi từ người bệnh khác giúp hạ rào cản đó.</span></p></div>
+          <div><h5><i>03</i><span class="en">Strategy</span><span class="vi">Chiến lược</span></h5><p><span class="en">Short consultation videos and patient feedback. KPIs focused on reach, average watch time and link clicks to the landing page.</span><span class="vi">Video tư vấn ngắn và phản hồi khách hàng. KPI tập trung vào lượt tiếp cận, thời gian xem trung bình và lượt click về landing page.</span></p></div>
+          <div><h5><i>04</i><span class="en">Results</span><span class="vi">Kết quả</span></h5>
+            <div class="results">
+              <div class="res"><div class="v">741K</div><div class="l"><span class="en">views on the lead video</span><span class="vi">lượt xem video chủ lực</span></div></div>
+              <div class="res"><div class="v">316K</div><div class="l"><span class="en">people reached</span><span class="vi">người tiếp cận</span></div></div>
+              <div class="res"><div class="v">5.4K</div><div class="l"><span class="en">link clicks to the service page</span><span class="vi">lượt click vào liên kết dịch vụ</span></div></div>
+            </div></div>
+        </div>
+        <div class="gallery g-fb">
+          <div class="shot"><img src="assets/fb-stats.jpg" alt="Meta insights 741K views" loading="lazy"></div>
+          <div class="note">
+            <p><span class="en">For awareness and engagement content, I judge success by attention and intent, not likes: who watched, for how long, and who clicked through.</span><span class="vi">Với nội dung tầng Nhận biết &amp; Tương tác, tôi đo bằng sự chú ý và ý định, không phải lượt thích: ai xem, xem bao lâu, ai bấm vào tìm hiểu tiếp.</span></p>
+            <p><span class="en">Numbers taken directly from Meta insights.</span><span class="vi">Số liệu lấy trực tiếp từ Meta insights.</span></p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- CASE 04 ONELAB -->
+    <article class="case rv">
+      <div class="case-head"><span class="id"><span class="en">CASE</span><span class="vi">CA</span> 04</span><span>OneLab · VMED Group</span><span>08/2026 – <span class="en">now</span><span class="vi">nay</span></span><span class="tag live"><span class="en">In progress</span><span class="vi">Đang triển khai</span></span></div>
+      <div class="case-body">
+        <h3><span class="en">Building a testing center's marketing from zero</span><span class="vi">Xây dựng marketing cho trung tâm xét nghiệm từ con số 0</span></h3>
+        <p class="sub"><span class="en">A new medical testing brand: no channels, no content library, no reporting yet.</span><span class="vi">Một thương hiệu xét nghiệm mới: chưa có kênh, chưa có kho nội dung, chưa có hệ thống báo cáo.</span></p>
+        <div class="report">
+          <div><h5><i>01</i><span class="en">Context</span><span class="vi">Bối cảnh</span></h5><p><span class="en">OneLab needed an online presence and a content engine that could run every week while staying medically accurate.</span><span class="vi">OneLab cần hiện diện online và một "cỗ máy" nội dung chạy đều mỗi tuần, vẫn đảm bảo chính xác về y khoa.</span></p></div>
+          <div><h5><i>02</i>Insight</h5><p><span class="en">Lab tests are low-interest until the moment people need them. When they do, trust in accuracy decides where they go.</span><span class="vi">Xét nghiệm là nhu cầu ít được quan tâm cho đến khi cần. Lúc đó, niềm tin vào độ chính xác quyết định họ chọn nơi nào.</span></p></div>
+          <div><h5><i>03</i><span class="en">Strategy</span><span class="vi">Chiến lược</span></h5>
+            <ul>
+              <li><span class="en">Launched the official fanpage and a multi-channel plan</span><span class="vi">Ra mắt fanpage chính thức và kế hoạch đa kênh</span></li>
+              <li><span class="en">Weekly cadence of posts, Reels, Shorts and carousels</span><span class="vi">Lịch đăng đều mỗi tuần: bài viết, Reels, Shorts, carousel</span></li>
+              <li><span class="en">AI-assisted production, every piece approved by doctors</span><span class="vi">Sản xuất nội dung có AI hỗ trợ, mọi nội dung đều được bác sĩ duyệt</span></li>
+              <li><span class="en">Patient education print materials and doctor KOLs</span><span class="vi">Ấn phẩm giáo dục người bệnh và hợp tác bác sĩ KOL</span></li>
+            </ul></div>
+          <div><h5><i>04</i><span class="en">Results</span><span class="vi">Kết quả</span></h5><p><span class="en">Weekly and monthly channel reports are now in place. First results will be shared here soon.</span><span class="vi">Đã có hệ thống báo cáo kênh hàng tuần và hàng tháng. Kết quả đầu tiên sẽ được cập nhật tại đây.</span></p></div>
+        </div>
+        <div class="onelab-pills">
+          <span class="pill">Facebook</span><span class="pill">TikTok</span><span class="pill">YouTube</span><span class="pill">Zalo OA</span><span class="pill">LinkedIn</span><span class="pill">Website</span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow"><span class="en">My journey</span><span class="vi">Hành trình</span></div>
+      <h2><span class="en">Five years, <em>one direction</em></span><span class="vi">Năm năm, <em>một hướng đi</em></span></h2>
+    </div>
+    <div class="timeline">
+      <div class="tl now rv"><div class="when">08/2026 – <span class="en">Now</span><span class="vi">Nay</span></div><div>
+        <h4>Marketing</h4><div class="org">OneLab · VMED Group</div>
+        <p><span class="en">Building OneLab's channels, content system and reporting from scratch, with doctor-approved content across Facebook, TikTok, YouTube and Zalo OA.</span><span class="vi">Xây dựng hệ thống kênh, nội dung và báo cáo cho OneLab từ đầu, với nội dung được bác sĩ duyệt trên Facebook, TikTok, YouTube và Zalo OA.</span></p></div></div>
+      <div class="tl rv"><div class="when">02/2024 – 07/2026</div><div>
+        <h4>Growth Marketing Lead</h4><div class="org">Gia Dinh General Hospital</div>
+        <p><span class="en">Omni-channel strategy (SEO, social, ads) for key services in Digestive, Surgery and Internal Medicine. Clinical storytelling for high-ticket surgical services, TikTok growth and community health (CSR) programs.</span><span class="vi">Chiến lược đa kênh (SEO, social, ads) cho các dịch vụ mũi nhọn Tiêu hoá, Ngoại, Nội khoa. Xây dựng clinical storytelling cho dịch vụ phẫu thuật giá trị cao, phát triển TikTok và các hoạt động sức khỏe cộng đồng (CSR).</span></p></div></div>
+      <div class="tl rv"><div class="when">02/2022 – 04/2023</div><div>
+        <h4>Marketing &amp; Key Account Executive</h4><div class="org">Hoang Long Medical Service JSC</div>
+        <p><span class="en">Monthly campaigns and content calendars for a network of 100+ clinics and doctors, following disease seasons and CME programs. Linked content and POSM with sales on Shopee and Thuocsi.</span><span class="vi">Lên kế hoạch chiến dịch và lịch nội dung hàng tháng cho mạng lưới hơn 100 phòng khám và bác sĩ, bám theo mùa bệnh và chương trình CME. Kết nối nội dung, POSM với bán hàng trên Shopee và Thuocsi.</span></p></div></div>
+      <div class="tl rv"><div class="when">2022</div><div>
+        <h4>Performance Creative</h4><div class="org">OGF Company</div>
+        <p><span class="en">Mother &amp; baby category: produced and A/B tested video and visual ads to lower cost per lead.</span><span class="vi">Ngành Mẹ &amp; Bé: trực tiếp sản xuất và A/B testing video, hình ảnh quảng cáo để giảm chi phí mỗi lead.</span></p></div></div>
+      <div class="tl rv"><div class="when">2021</div><div>
+        <h4>Digital Marketing Intern</h4><div class="org">Tam Anh General Hospital</div>
+        <p><span class="en">Built keyword sets and SEO content for internal medicine, surgery and obstetrics. The articles became a main source of organic traffic for the hospital website.</span><span class="vi">Xây bộ từ khoá và hệ thống content SEO cho các chuyên khoa nội, ngoại, sản. Bài viết bệnh lý trở thành nguồn traffic organic chính cho website bệnh viện.</span></p></div></div>
+    </div>
+    <div class="edu rv">
+      <span><b><span class="en">B.A. Marketing Communications</span><span class="vi">Cử nhân Truyền thông Marketing</span></b> · <span class="en">University of Finance &amp; Marketing</span><span class="vi">Đại học Tài chính – Marketing</span></span>
+      <span>2017 – 2021</span>
+    </div>
+
+    <div class="two">
+      <div class="panel rv">
+        <h3><span class="en">Skills &amp; tools</span><span class="vi">Kỹ năng &amp; công cụ</span></h3>
+        <div class="chips">
+          <span class="chip">Medical writing</span><span class="chip">Health communication</span><span class="chip">Short-form video scripting</span><span class="chip">Social media strategy</span><span class="chip">Content strategy</span><span class="chip">SEO &amp; keyword research</span><span class="chip">Campaign management</span><span class="chip">Performance analytics</span>
+        </div>
+        <div class="chips" style="margin-top:14px">
+          <span class="chip t">Meta Ads Manager</span><span class="chip t">TikTok Studio</span><span class="chip t">Google Analytics</span><span class="chip t">Ahrefs</span><span class="chip t">Canva</span><span class="chip t">CapCut</span><span class="chip t">Illustrator / Photoshop</span><span class="chip t">Claude AI</span>
+        </div>
+        <p class="sm"><span class="en">Languages: Vietnamese, English</span><span class="vi">Ngôn ngữ: Tiếng Việt, Tiếng Anh</span></p>
+      </div>
+      <div class="panel rv">
+        <h3><span class="en">Brands I've worked with</span><span class="vi">Thương hiệu đã đồng hành</span></h3>
+        <div class="logos"><img src="assets/logos.jpg" alt="Client logos" loading="lazy"></div>
+        <p class="sm"><span class="en">Mostly OB-GYN, pediatric and general clinics and health centers, plus a few brands in real estate, travel and education. Working across industries helps me borrow ideas from FMCG and services while keeping medical standards.</span><span class="vi">Chủ yếu là phòng khám sản phụ khoa, sản – nhi, đa khoa và trung tâm sức khỏe, cùng một số thương hiệu bất động sản, du lịch, giáo dục. Làm nhiều ngành giúp tôi "mượn" góc nhìn FMCG, dịch vụ mà vẫn giữ chuẩn mực y khoa.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="glow g1" style="top:auto;bottom:-300px;right:20%"></div>
+  <div class="wrap rel rv">
+    <div class="eyebrow"><span class="en">Get in touch</span><span class="vi">Liên hệ</span></div>
+    <h2><span class="en">Let's make health content people <em>trust</em>.</span><span class="vi">Cùng tạo nội dung sức khỏe mà người bệnh <em>tin tưởng</em>.</span></h2>
+    <p class="lead"><span class="en">Open to conversations about healthcare marketing roles, projects and collaborations.</span><span class="vi">Sẵn sàng trao đổi về cơ hội việc làm, dự án và hợp tác trong marketing y tế.</span></p>
+    <a class="mail" href="mailto:lehongphonggx@gmail.com">lehongphonggx@gmail.com</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Le Hong Phong · Tone of Health</span>
+    <span><span class="en">Ho Chi Minh City, Vietnam</span><span class="vi">TP. Hồ Chí Minh, Việt Nam</span></span>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-label="Image preview"><img alt=""></div>
+
+<script>
+  // Language toggle
+  document.querySelectorAll('.lang button').forEach(function(b){
+    b.addEventListener('click', function(){
+      var l = b.dataset.l;
+      document.documentElement.lang = l;
+      try { localStorage.setItem('lang', l); } catch(e) {}
+      var u = new URL(location.href);
+      if (l === 'vi') u.searchParams.set('lang','vi'); else u.searchParams.delete('lang');
+      history.replaceState(null, '', u);
+    });
+  });
+
+  // Nav background on scroll
+  var nav = document.getElementById('nav');
+  function onScroll(){ nav.classList.toggle('scrolled', window.scrollY > 30); }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // Reveal + count-up
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function countUp(el){
+    var end = parseFloat(el.dataset.count), dec = +(el.dataset.dec||0),
+        pre = el.dataset.pre||'', suf = el.dataset.suf||'', t0 = null, dur = 1400;
+    function step(t){
+      if (!t0) t0 = t;
+      var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = pre + (end * e).toFixed(dec) + suf;
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if ('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (!en.isIntersecting) return;
+        en.target.classList.add('in');
+        en.target.querySelectorAll('[data-count]').forEach(countUp);
+        io.unobserve(en.target);
+      });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.rv').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // Lightbox
+  var lb = document.getElementById('lb'), lbImg = lb.querySelector('img');
+  document.querySelectorAll('.shot img').forEach(function(img){
+    img.addEventListener('click', function(){ lbImg.src = img.src; lbImg.alt = img.alt; lb.classList.add('on'); });
+  });
+  lb.addEventListener('click', function(){ lb.classList.remove('on'); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') lb.classList.remove('on'); });
+</script>
+</body>
+</html>
