@@ -191,6 +191,31 @@
   .panel .sm{color:var(--muted);font-size:15px;margin-top:16px}
   .logos{border-radius:14px;overflow:hidden;border:1px solid var(--line)}
 
+  /* mid CTA */
+  .midcta{margin-top:56px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:26px 30px;border:1px solid var(--line2);border-radius:22px;background:linear-gradient(100deg,rgba(52,211,164,.10),rgba(52,211,164,.02))}
+  .midcta p{font-size:20px;font-weight:600}
+
+  /* insights */
+  .ins-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  .ins{display:flex;flex-direction:column;gap:14px;padding:26px;border:1px solid var(--line);border-radius:20px;background:var(--card);text-decoration:none;transition:transform .25s,border-color .25s;min-height:230px}
+  .ins:hover{transform:translateY(-4px);border-color:var(--line2)}
+  .ins .funnel{align-self:flex-start;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#04120d;background:var(--teal);padding:4px 10px;border-radius:999px}
+  .ins h4{font-size:19px;line-height:1.35}
+  .ins .go{margin-top:auto;color:var(--teal);font-weight:600;font-size:15px}
+  .ins.res{background:linear-gradient(160deg,rgba(243,214,78,.08),var(--card) 60%)}
+  .ins.res .go{color:var(--yellow)}
+
+  /* testimonials */
+  .tm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  .tm{border:1px solid var(--line);border-radius:20px;background:var(--card);overflow:hidden}
+  .tm-video{position:relative;display:block;width:100%;aspect-ratio:9/16;border:0;padding:0;background:#000;cursor:pointer}
+  .tm-video img{width:100%;height:100%;object-fit:cover;opacity:.85}
+  .tm-video .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--teal);color:#04120d;display:grid;place-items:center;font-size:22px}
+  .tm-video iframe{width:100%;height:100%;border:0}
+  .tm blockquote{padding:18px 20px 6px;font-size:16px;color:var(--text)}
+  .tm figcaption{padding:0 20px 20px;font-size:14px;color:var(--muted)}
+  .tm figcaption b{display:block;color:var(--text)}
+
   /* contact */
   .contact{text-align:center;overflow:hidden}
   .contact h2{font-size:clamp(36px,5.5vw,68px);max-width:880px;margin:16px auto 20px}
@@ -224,6 +249,8 @@
     .report > div:nth-child(3){border-left:0;padding-left:0}
     .report > div:nth-child(n+3){border-top:1px solid var(--line)}
     .trio{grid-template-columns:1fr;max-width:560px}
+    .ins-grid,.tm-grid{grid-template-columns:1fr}
+    .ins{min-height:0}
     .stat-row{grid-template-columns:1fr 1fr}
     .stat:nth-child(2){border-right:0}
     .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
@@ -262,6 +289,8 @@
       <a href="#about"><span class="en">About</span><span class="vi">Giới thiệu</span></a>
       <a href="#cases"><span class="en">Case studies</span><span class="vi">Dự án</span></a>
       <a href="#journey"><span class="en">Journey</span><span class="vi">Hành trình</span></a>
+      <a href="blog/">Insights</a>
+      <a href="resources/"><span class="en">Resources</span><span class="vi">Tài liệu</span></a>
       <a href="#contact"><span class="en">Contact</span><span class="vi">Liên hệ</span></a>
       <div class="lang" role="group" aria-label="Language">
         <button data-l="en" type="button">EN</button>
@@ -509,6 +538,11 @@
         </div>
       </div>
     </article>
+
+    <div class="midcta rv">
+      <p><span class="en">Working on a similar challenge for your hospital or clinic?</span><span class="vi">Bạn đang có bài toán tương tự cho bệnh viện hay phòng khám?</span></p>
+      <a href="#contact" class="btn primary"><span class="en">Let's talk</span><span class="vi">Trao đổi với tôi</span> →</a>
+    </div>
   </div>
 </section>
 
@@ -558,6 +592,53 @@
         <p class="sm"><span class="en">Mostly OB-GYN, pediatric and general clinics and health centers, plus a few brands in real estate, travel and education. Working across industries helps me borrow ideas from FMCG and services while keeping medical standards.</span><span class="vi">Chủ yếu là phòng khám sản phụ khoa, sản – nhi, đa khoa và trung tâm sức khỏe, cùng một số thương hiệu bất động sản, du lịch, giáo dục. Làm nhiều ngành giúp tôi "mượn" góc nhìn FMCG, dịch vụ mà vẫn giữ chuẩn mực y khoa.</span></p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS (video). Hidden until videos are ready: remove the HTML comment markers around this block and fill in the YouTube IDs.
+<section id="testimonials">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow"><span class="en">Testimonials</span><span class="vi">Nhận xét</span></div>
+      <h2><span class="en">What partners <em>say</em></span><span class="vi">Đối tác <em>nói gì</em></span></h2>
+    </div>
+    <div class="tm-grid">
+      <figure class="tm rv">
+        <button class="tm-video" type="button" data-yt="YOUTUBE_ID_1" aria-label="Play video"><img src="https://i.ytimg.com/vi/YOUTUBE_ID_1/hqdefault.jpg" alt="" loading="lazy"><span class="play">▶</span></button>
+        <blockquote>"Câu trích ngắn, tối đa 2 dòng."</blockquote>
+        <figcaption><b>BS. Nguyễn Văn A</b><span>Trưởng khoa ..., Bệnh viện ...</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+-->
+
+<!-- INSIGHTS & RESOURCES -->
+<section id="insights">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow"><span class="en">Insights &amp; resources</span><span class="vi">Chia sẻ &amp; tài liệu</span></div>
+      <h2><span class="en">Sharing what <em>works</em></span><span class="vi">Chia sẻ những gì <em>hiệu quả</em></span></h2>
+      <p class="lead"><span class="en">Practical notes and free templates for healthcare marketers (in Vietnamese).</span><span class="vi">Bài viết thực tế và tài liệu miễn phí cho người làm marketing y tế.</span></p>
+    </div>
+    <div class="ins-grid">
+      <a class="ins rv" href="blog/ban-dich-vu-y-te-gia-tri-cao.html">
+        <span class="funnel">Case breakdown</span>
+        <h4>Bán dịch vụ y tế giá trị cao mà không phản cảm: 5 bài học từ một chiến dịch RFA</h4>
+        <span class="go"><span class="en">Read article</span><span class="vi">Đọc bài</span> →</span>
+      </a>
+      <a class="ins rv" href="blog/khung-kich-ban-video-bac-si.html">
+        <span class="funnel">Video &amp; TikTok</span>
+        <h4>Khung kịch bản 5 bước cho video bác sĩ: dễ hiểu mà vẫn chuẩn y khoa</h4>
+        <span class="go"><span class="en">Read article</span><span class="vi">Đọc bài</span> →</span>
+      </a>
+      <a class="ins res rv" href="resources/">
+        <span class="funnel" style="background:var(--yellow)"><span class="en">Free resources</span><span class="vi">Tài liệu miễn phí</span></span>
+        <h4><span class="en">Video script template, content review checklist, seasonal content calendar, weekly report</span><span class="vi">Mẫu kịch bản video bác sĩ, checklist kiểm duyệt nội dung, lịch nội dung theo mùa bệnh, mẫu báo cáo tuần</span></h4>
+        <span class="go"><span class="en">Browse resources</span><span class="vi">Xem tài liệu</span> →</span>
+      </a>
+    </div>
+    <div class="rv" style="margin-top:22px"><a href="blog/" class="btn ghost"><span class="en">All articles</span><span class="vi">Tất cả bài viết</span> →</a></div>
   </div>
 </section>
 
@@ -631,6 +712,13 @@
   } else {
     document.querySelectorAll('.rv').forEach(function(el){ el.classList.add('in'); });
   }
+
+  // Testimonial videos: load YouTube only when clicked
+  document.querySelectorAll('.tm-video').forEach(function(b){
+    b.addEventListener('click', function(){
+      b.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?autoplay=1&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Testimonial video"></iframe>';
+    }, {once:true});
+  });
 
   // Lightbox
   var lb = document.getElementById('lb'), lbImg = lb.querySelector('img');
