@@ -365,7 +365,7 @@
   .stage{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:center;margin-top:26px;padding:26px;border:1px solid var(--line);border-radius:24px;background:var(--card)}
   .stage h3{font-size:clamp(22px,2.4vw,28px);line-height:1.25;margin:8px 0 10px}
   .stage p{color:var(--muted);font-size:15px}
-  .stage-imgs{display:grid;grid-template-columns:1.5fr 1fr;gap:12px}
+  .stage-imgs{display:grid;grid-template-columns:1fr;gap:12px}
   .stage-imgs .shot{aspect-ratio:1/1}
   .stage-imgs .shot:first-child{aspect-ratio:auto}
   .work-photo{margin-top:36px;border-radius:22px;overflow:hidden}
@@ -379,6 +379,11 @@
   .stats-cap{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin:0 0 10px}
   .skills-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:26px}
   .skills-row .lbl{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-right:6px}
+
+  .skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:26px}
+  .sg{padding:20px 22px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+  .sg h4{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+  @media (max-width:720px){ .skill-groups{grid-template-columns:1fr} }
   .back{font-size:14px;color:var(--muted);text-decoration:none}
   .back:hover{color:var(--teal)}
 
@@ -447,7 +452,6 @@
       <div class="rv">
         <div class="portrait">
           <img src="../assets/portrait-hero.jpg" alt="Le Hong Phong" width="1000" height="1250" style="object-position:50% 0">
-          <div class="badge"><b><span class="en">Before marketing</span><span class="vi">Trước khi làm marketing</span></b><span class="en">Doctor's assistant, Neurology Department</span><span class="vi">Trợ lý bác sĩ, Khoa Thần kinh</span></div>
         </div>
       </div>
     </div>
@@ -458,8 +462,8 @@
 <section id="skills" style="padding-top:40px">
   <div class="wrap">
     <div class="rv">
-      <div class="eyebrow"><span class="en">What I do</span><span class="vi">Công việc</span></div>
-      <h2><span class="en">What I usually <em>work on</em></span><span class="vi">Những việc tôi <em>thường làm</em></span></h2>
+      <div class="eyebrow"><span class="en">Focus</span><span class="vi">Trọng tâm</span></div>
+      <h2><span class="en">Where I <em>focus</em></span><span class="vi">Trọng tâm <em>công việc</em></span></h2>
     </div>
     <div class="caps">
       <div class="cap rv">
@@ -481,9 +485,11 @@
         <a href="#case-3"><span class="en">See project 03 →</span><span class="vi">Xem dự án 03 →</span></a>
       </div>
     </div>
-    <div class="skills-row rv">
-      <span class="lbl"><span class="en">Skills</span><span class="vi">Kỹ năng</span></span>
-      <span class="chip">Health communication</span><span class="chip">Medical writing</span><span class="chip">Short-form video &amp; TikTok</span><span class="chip">On-camera presenting</span><span class="chip">SEO</span><span class="chip">Meta Ads</span><span class="chip">Funnel &amp; performance tracking</span><span class="chip">B2B / key accounts</span><span class="chip">AI-assisted content workflows</span>
+    <div class="skill-groups rv">
+      <div class="sg"><h4><span class="en">Strategy &amp; content</span><span class="vi">Chiến lược &amp; nội dung</span></h4><div class="chips"><span class="chip"><span class="en">Healthcare content strategy</span><span class="vi">Chiến lược nội dung y tế</span></span><span class="chip"><span class="en">Patient journey &amp; booking funnel</span><span class="vi">Hành trình người bệnh &amp; phễu đặt lịch</span></span><span class="chip"><span class="en">Health communication</span><span class="vi">Truyền thông sức khỏe</span></span><span class="chip"><span class="en">Medical copywriting</span><span class="vi">Viết nội dung y khoa</span></span><span class="chip"><span class="en">Healthcare advertising compliance</span><span class="vi">Tuân thủ quy định quảng cáo y tế</span></span><span class="chip"><span class="en">Doctor &amp; KOL collaboration</span><span class="vi">Phối hợp bác sĩ &amp; KOL</span></span></div></div>
+      <div class="sg"><h4><span class="en">Video &amp; creative</span><span class="vi">Video &amp; sáng tạo</span></h4><div class="chips"><span class="chip"><span class="en">Short-form video (TikTok, Reels, Shorts)</span><span class="vi">Video ngắn (TikTok, Reels, Shorts)</span></span><span class="chip"><span class="en">Scriptwriting</span><span class="vi">Viết kịch bản</span></span><span class="chip"><span class="en">Shot &amp; edit direction</span><span class="vi">Định hướng quay &amp; dựng</span></span><span class="chip"><span class="en">On-camera presenting</span><span class="vi">Dẫn dắt trước ống kính</span></span><span class="chip"><span class="en">Event hosting</span><span class="vi">Dẫn chương trình sự kiện</span></span><span class="chip"><span class="en">Photo storytelling</span><span class="vi">Kể chuyện bằng hình ảnh</span></span></div></div>
+      <div class="sg"><h4><span class="en">Growth &amp; data</span><span class="vi">Tăng trưởng &amp; dữ liệu</span></h4><div class="chips"><span class="chip"><span class="en">Meta Ads</span><span class="vi">Quảng cáo Meta</span></span><span class="chip"><span class="en">SEO</span><span class="vi">SEO</span></span><span class="chip"><span class="en">Zalo OA</span><span class="vi">Zalo OA</span></span><span class="chip"><span class="en">Channel reporting &amp; analytics</span><span class="vi">Báo cáo &amp; phân tích kênh</span></span><span class="chip"><span class="en">B2B clinic networks</span><span class="vi">Marketing B2B cho phòng khám</span></span></div></div>
+      <div class="sg"><h4><span class="en">AI &amp; workflow</span><span class="vi">AI &amp; quy trình</span></h4><div class="chips"><span class="chip"><span class="en">AI-assisted content production</span><span class="vi">Sản xuất nội dung có AI hỗ trợ</span></span><span class="chip"><span class="en">Content workflow with doctor review</span><span class="vi">Quy trình nội dung có bác sĩ duyệt</span></span><span class="chip"><span class="en">Weekly content operations</span><span class="vi">Vận hành nội dung hàng tuần</span></span></div></div>
     </div>
   </div>
 </section>
@@ -663,7 +669,7 @@
       </div>
       <div class="stage-imgs">
         <div class="shot"><img src="../assets/event-mc.jpg" alt="Hosting a scientific seminar" loading="lazy"></div>
-        <div class="shot"><img src="../assets/event-mc-bw.jpg" alt="On stage with microphone" loading="lazy"></div>
+        
       </div>
     </div>
   </div>
