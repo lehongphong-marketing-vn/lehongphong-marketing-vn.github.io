@@ -313,15 +313,15 @@
   details.more[open] summary .when-closed{display:none}
   details.more:not([open]) summary .when-open{display:none}
   .sub-cases{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}
-  .subc{border:1px solid var(--line);border-radius:16px;background:var(--card2);padding:18px;display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:start}
-  .subc .shot{aspect-ratio:9/16}
-  .subc .shot img{object-position:top}
-  .subc h4{font-size:16.5px;line-height:1.35;margin:6px 0 4px}
-  .subc .ch{font-size:12.5px;color:var(--dim)}
-  .subc p{font-size:14px;color:var(--muted);line-height:1.55;margin-top:6px}
-  .subc .mini{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px}
-  .subc .mini b{color:var(--yellow);font-size:18px;display:block;line-height:1.1}
-  .subc .mini span{font-size:11.5px;color:var(--muted)}
+  .sub{border:1px solid var(--line);border-radius:16px;background:var(--card2);padding:18px;display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:start}
+  .sub .shot{aspect-ratio:9/16}
+  .sub .shot img{object-position:top}
+  .sub h4{font-size:16.5px;line-height:1.35;margin:6px 0 4px}
+  .sub .ch{font-size:12.5px;color:var(--dim)}
+  .sub p{font-size:14px;color:var(--muted);line-height:1.55;margin-top:6px}
+  .sub .mini{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px}
+  .sub .mini b{color:var(--yellow);font-size:18px;display:block;line-height:1.1}
+  .sub .mini span{font-size:11.5px;color:var(--muted)}
 
   /* experience bullets */
   .tl ul{list-style:none;display:grid;gap:6px;margin-top:4px}
@@ -329,6 +329,26 @@
   .tl li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--teal2)}
   .tl li b{color:var(--text);font-weight:600}
 
+
+  /* reels */
+  .roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+  .reels{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+  .reel{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden;text-decoration:none;transition:transform .25s,border-color .25s}
+  .reel:hover{transform:translateY(-4px);border-color:var(--line2)}
+  .reel-img{position:relative;aspect-ratio:4/5;overflow:hidden;background:#000}
+  .reel-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .reel:hover .reel-img img{transform:scale(1.04)}
+  .reel-img .play{position:absolute;inset:0;margin:auto;width:54px;height:54px;border-radius:50%;background:rgba(52,211,164,.92);color:#04120d;display:grid;place-items:center;font-size:18px;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+  .reel-img .fb{position:absolute;left:10px;bottom:10px;font-size:11px;font-weight:600;background:rgba(6,16,13,.8);border:1px solid var(--line2);border-radius:999px;padding:4px 10px;color:var(--text)}
+  .reel-body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .reel-body .svc{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);font-weight:700}
+  .reel-body h4{font-size:16px;line-height:1.35}
+  .rm{display:flex;gap:14px;margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
+  .rm b{display:block;color:var(--yellow);font-size:18px;line-height:1.1}
+  .rm span{font-size:11.5px;color:var(--muted);display:block;line-height:1.3}
+  .reel-note{margin-top:16px;font-size:13px;color:var(--dim)}
+  @media (max-width:980px){ .reels{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:420px){ .reels{gap:10px} .reel-body{padding:12px} .reel-body h4{font-size:14.5px} .rm{gap:10px} .rm b{font-size:16px} .rm span{font-size:10.5px} }
   .back{font-size:14px;color:var(--muted);text-decoration:none}
   .back:hover{color:var(--teal)}
 
@@ -341,7 +361,7 @@
     .hero-stats{grid-template-columns:1fr 1fr 1fr}
     .hero-stats div{padding:14px 10px}
     .kpi-row{grid-template-columns:1fr}
-    .subc{grid-template-columns:90px 1fr;padding:14px;gap:12px}
+    .sub{grid-template-columns:90px 1fr;padding:14px;gap:12px}
     .brand-txt{display:none}
   }
 </style>
@@ -356,6 +376,7 @@
     </a>
     <div class="links">
       <a href="#work"><span class="en">Work</span><span class="vi">Dự án</span></a>
+      <a href="#video">Video</a>
       <a href="#experience"><span class="en">Experience</span><span class="vi">Kinh nghiệm</span></a>
       <a href="../blog/">Insights</a>
       <a href="#contact"><span class="en">Contact</span><span class="vi">Liên hệ</span></a>
@@ -373,9 +394,8 @@
   <div class="wrap rel">
     <div class="hero-grid">
       <div>
-        <div class="eyebrow rv">Portfolio · Tone of Health</div>
-        <h1 class="rv"><span>Le Hong Phong</span></h1>
-        <div class="role rv"><b>Healthcare Content Marketer</b> · <span class="en">clinical background</span><span class="vi">nền tảng y khoa</span></div>
+        <div class="eyebrow rv">Portfolio · Le Hong Phong</div>
+        <h1 class="rv"><span>Healthcare Content Marketer</span></h1>
         <p class="pos rv">
           <span class="en">I turn <em>doctors' expertise</em> into content patients trust, and act on.</span>
           <span class="vi">Tôi biến <em>chuyên môn của bác sĩ</em> thành nội dung người bệnh tin và hành động theo.</span>
@@ -412,7 +432,7 @@
     <div class="tshape rv">
       <div class="t-bar">
         <span class="lbl"><span class="en">Broad · growth toolkit</span><span class="vi">Rộng · bộ kỹ năng tăng trưởng</span></span>
-        <span class="chip">Short-form video &amp; TikTok</span><span class="chip">SEO &amp; keyword research</span><span class="chip">Meta Ads</span><span class="chip">Funnel &amp; performance analytics</span><span class="chip">B2B / key accounts</span><span class="chip">Campaign management</span><span class="chip">AI-assisted content workflows</span>
+        <span class="chip">Short-form video &amp; TikTok</span><span class="chip">On-camera presenting</span><span class="chip">Video concept &amp; edit direction</span><span class="chip">SEO &amp; keyword research</span><span class="chip">Meta Ads</span><span class="chip">Funnel &amp; performance analytics</span><span class="chip">B2B / key accounts</span><span class="chip">Campaign management</span><span class="chip">AI-assisted content workflows</span>
       </div>
       <div class="t-stem">
         <div class="lbl"><span class="en">Deep · core expertise</span><span class="vi">Sâu · chuyên môn cốt lõi</span></div>
@@ -431,7 +451,7 @@
         <span class="n">02</span>
         <h3><span class="en">Short-form video that earns attention</span><span class="vi">Video ngắn giữ được sự chú ý</span></h3>
         <p><span class="en">Real moments, a 3-second hook and a fixed script framework, matched to each stage of the funnel.</span><span class="vi">Khoảnh khắc thật, hook 3 giây và khung kịch bản cố định, khớp với từng tầng của phễu.</span></p>
-        <a href="#case-2"><span class="en">Proof: Case 02 →</span><span class="vi">Bằng chứng: Dự án 02 →</span></a>
+        <a href="#case-2"><span class="en">Proof: Case 02 &amp; video reel →</span><span class="vi">Bằng chứng: Dự án 02 &amp; video →</span></a>
       </div>
       <div class="cap rv">
         <span class="n">03</span>
@@ -493,7 +513,7 @@
     <article class="case rv" id="case-2">
       <div class="case-head"><span class="id"><span class="en">CASE</span><span class="vi">DỰ ÁN</span> 02</span><span>TikTok · Facebook</span><span>2024</span><span class="tag"><span class="en">Short-form video</span><span class="vi">Video ngắn</span></span></div>
       <div class="case-body">
-        <h3><span class="en"><span class="res-hl">9M+</span> views from four short-form video plays</span><span class="vi"><span class="res-hl">9 triệu+</span> lượt xem từ bốn cách làm video ngắn</span></h3>
+        <h3><span class="en"><span class="res-hl">8.5M+</span> views from four short-form video plays</span><span class="vi"><span class="res-hl">8,5 triệu+</span> lượt xem từ bốn cách làm video ngắn</span></h3>
         <p class="sub"><span class="en">Hospital, clinic and personal channels · Role: concept, script &amp; direction</span><span class="vi">Kênh bệnh viện, phòng khám và kênh cá nhân · Vai trò: ý tưởng, kịch bản và chỉ đạo sản xuất</span></p>
         <div class="kpi-row">
           <div><div class="v">6.5M</div><div class="l"><span class="en">views on a single story video</span><span class="vi">lượt xem một video kể chuyện</span></div></div>
@@ -506,25 +526,25 @@
             <div><h5><span class="star-lbl">S</span><span class="en">Situation</span><span class="vi">Bối cảnh</span></h5><p><span class="en">Healthcare video tends to be either too academic to finish or too trend-chasing to trust.</span><span class="vi">Video y tế thường hoặc quá học thuật nên không ai xem hết, hoặc quá chạy trend nên mất uy tín.</span></p></div>
             <div><h5><span class="star-lbl">T</span><span class="en">Task</span><span class="vi">Nhiệm vụ</span></h5><p><span class="en">Build attention and trust for hospital and clinic services, with a clear goal per video: awareness, followers, consideration or clicks.</span><span class="vi">Tạo sự chú ý và niềm tin cho dịch vụ bệnh viện, phòng khám, mỗi video một mục tiêu rõ: nhận biết, follower, cân nhắc hoặc click.</span></p></div>
             <div><h5><span class="star-lbl">A</span><span class="en">Action</span><span class="vi">Hành động</span></h5><p><span class="en">Four plays: real-moment storytelling, newsjacking, doctors on camera with a fixed script, and consultation clips driving to a landing page. Same rules everywhere: 3-second hook, respect for patients.</span><span class="vi">Bốn cách làm: kể chuyện khoảnh khắc thật, newsjacking, bác sĩ lên hình theo khung kịch bản, và clip tư vấn dẫn về landing page. Cùng nguyên tắc: hook 3 giây, tôn trọng người bệnh.</span></p></div>
-            <div><h5><span class="star-lbl">R</span><span class="en">Result</span><span class="vi">Kết quả</span></h5><p><span class="en">9M+ combined views, 6,000+ new followers, and 5.4K link clicks to a service page. Figures from TikTok Studio and Meta insights.</span><span class="vi">Tổng hơn 9 triệu lượt xem, 6.000+ follower mới và 5.400 lượt click về trang dịch vụ. Số liệu từ TikTok Studio và Meta insights.</span></p></div>
+            <div><h5><span class="star-lbl">R</span><span class="en">Result</span><span class="vi">Kết quả</span></h5><p><span class="en">8.5M+ combined views, 6,000+ new followers, and 5.4K link clicks to a service page. Figures from TikTok Studio and Meta insights.</span><span class="vi">Tổng 8,5 triệu+ lượt xem, 6.000+ follower mới và 5.400 lượt click về trang dịch vụ. Số liệu từ TikTok Studio và Meta insights.</span></p></div>
           </div>
           <div class="sub-cases">
-            <div class="subc">
+            <div class="sub">
               <div class="shot"><img src="../assets/tt1-video.jpg" alt="Emergency corridor story video" loading="lazy"></div>
               <div><span class="funnel">Awareness</span><h4><span class="en">Storytelling from the emergency corridor</span><span class="vi">Kể chuyện từ hành lang cấp cứu</span></h4><div class="ch"><span class="en">Tone of Health channel · TikTok</span><span class="vi">Kênh Tone of Health · TikTok</span></div>
                 <div class="mini"><div><b>6.5M</b><span class="en">views</span><span class="vi">lượt xem</span></div><div><b>15.7s</b><span class="en">avg. watch</span><span class="vi">xem TB</span></div><div><b>4,054</b><span class="en">new followers</span><span class="vi">follower mới</span></div></div></div>
             </div>
-            <div class="subc">
+            <div class="sub">
               <div class="shot"><img src="../assets/tt2-video.jpg" alt="Newsjacking video" loading="lazy"></div>
               <div><span class="funnel">Awareness → Follower</span><h4><span class="en">Newsjacking a real-life story</span><span class="vi">Newsjacking một câu chuyện đời thực</span></h4><div class="ch"><span class="en">Gia Dinh General Hospital · TikTok</span><span class="vi">BV Đa khoa Gia Định · TikTok</span></div>
                 <div class="mini"><div><b>574K</b><span class="en">views</span><span class="vi">lượt xem</span></div><div><b>22.2s</b><span class="en">avg. watch</span><span class="vi">xem TB</span></div><div><b>692</b><span class="en">new followers</span><span class="vi">follower mới</span></div></div></div>
             </div>
-            <div class="subc">
+            <div class="sub">
               <div class="shot"><img src="../assets/tt3-video.jpg" alt="Doctor explains pregnancy" loading="lazy"></div>
               <div><span class="funnel">Consideration</span><h4><span class="en">Doctors on camera, medicine made everyday</span><span class="vi">Bác sĩ lên hình, kiến thức đời thường hoá</span></h4><div class="ch"><span class="en">Hong Ha Clinic (client) · TikTok</span><span class="vi">Phòng khám Hồng Hà (khách hàng) · TikTok</span></div>
                 <div class="mini"><div><b>1.3M</b><span class="en">views</span><span class="vi">lượt xem</span></div><div><b>17.1s</b><span class="en">avg. watch</span><span class="vi">xem TB</span></div><div><b>1,341</b><span class="en">new followers</span><span class="vi">follower mới</span></div></div></div>
             </div>
-            <div class="subc">
+            <div class="sub">
               <div class="shot"><img src="../assets/fb-stats.jpg" alt="Meta insights" loading="lazy"></div>
               <div><span class="funnel">Engagement → Click</span><h4><span class="en">Warming up patients for digestive care</span><span class="vi">Hâm nóng tệp khách hàng dịch vụ Tiêu hoá</span></h4><div class="ch"><span class="en">Gia Dinh General Hospital · Facebook</span><span class="vi">BV Đa khoa Gia Định · Facebook</span></div>
                 <div class="mini"><div><b>741K</b><span class="en">views</span><span class="vi">lượt xem</span></div><div><b>316K</b><span class="en">reached</span><span class="vi">tiếp cận</span></div><div><b>5.4K</b><span class="en">link clicks</span><span class="vi">click link</span></div></div></div>
@@ -563,6 +583,38 @@
         </details>
       </div>
     </article>
+  </div>
+</section>
+
+
+<!-- VIDEO: IDEA TO SCREEN -->
+<section id="video" style="padding-top:40px">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow"><span class="en">Video · idea to screen</span><span class="vi">Video · từ ý tưởng đến màn hình</span></div>
+      <h2><span class="en">I write it, plan the shots, <em>and step in front of the camera</em></span><span class="vi">Tôi viết, lên góc quay, <em>và đứng trước ống kính</em></span></h2>
+      <p class="lead"><span class="en">Hospital service videos where I owned the concept, script, shot and edit direction, and acted on camera. Across many different services.</span><span class="vi">Video dịch vụ bệnh viện do tôi lên ý tưởng, viết kịch bản, định hướng góc quay và dựng, đồng thời trực tiếp đóng vai. Trải rộng trên nhiều dịch vụ khác nhau.</span></p>
+      <div class="roles"><span class="chip">Concept</span><span class="chip">Script</span><span class="chip">Shot &amp; edit direction</span><span class="chip">On-camera acting</span></div>
+    </div>
+    <div class="reels">
+      <a class="reel rv" href="https://www.facebook.com/reel/954553993537090" target="_blank" rel="noopener">
+        <div class="reel-img"><img src="../assets/reel-tamsoat.jpg" alt="Tầm soát ung thư tiêu hoá" loading="lazy"><span class="play">▶</span><span class="fb">Facebook Reels</span></div>
+        <div class="reel-body"><span class="svc">Tầm soát ung thư tiêu hoá</span><h4><span class="en">Digestive cancer screening package</span><span class="vi">Gói tầm soát ung thư tiêu hoá</span></h4><div class="rm"><div><b>5.5K</b><span class="en">reactions</span><span class="vi">cảm xúc</span></div><div><b>4.4K</b><span class="en">comments</span><span class="vi">bình luận</span></div><div><b>273</b><span class="en">shares</span><span class="vi">chia sẻ</span></div></div></div>
+      </a>
+      <a class="reel rv" href="https://www.facebook.com/reel/4225789117656077" target="_blank" rel="noopener">
+        <div class="reel-img"><img src="../assets/reel-smile.jpg" alt="Mổ cận SMILE Pro" loading="lazy"><span class="play">▶</span><span class="fb">Facebook Reels</span></div>
+        <div class="reel-body"><span class="svc">Mổ cận SMILE Pro</span><h4><span class="en">SMILE Pro vision correction</span><span class="vi">Phẫu thuật xoá cận SMILE Pro</span></h4><div class="rm"><div><b>924</b><span class="en">reactions</span><span class="vi">cảm xúc</span></div><div><b>169</b><span class="en">comments</span><span class="vi">bình luận</span></div><div><b>20</b><span class="en">shares</span><span class="vi">chia sẻ</span></div></div></div>
+      </a>
+      <a class="reel rv" href="https://www.facebook.com/reel/558379813855063" target="_blank" rel="noopener">
+        <div class="reel-img"><img src="../assets/reel-xoacan.jpg" alt="Khám chuyên sâu xoá cận" loading="lazy"><span class="play">▶</span><span class="fb">Facebook Reels</span></div>
+        <div class="reel-body"><span class="svc">Khám chuyên sâu xoá cận</span><h4><span class="en">In-depth eye exam before surgery</span><span class="vi">Quy trình 9 bước khám chuyên sâu xoá cận</span></h4><div class="rm"><div><b>269</b><span class="en">reactions</span><span class="vi">cảm xúc</span></div><div><b>19</b><span class="en">comments</span><span class="vi">bình luận</span></div><div><b>11</b><span class="en">shares</span><span class="vi">chia sẻ</span></div></div></div>
+      </a>
+      <a class="reel rv" href="https://www.facebook.com/reel/675778308443037" target="_blank" rel="noopener">
+        <div class="reel-img"><img src="../assets/reel-xoang.jpg" alt="Rửa mũi xoang" loading="lazy"><span class="play">▶</span><span class="fb">Facebook Reels</span></div>
+        <div class="reel-body"><span class="svc">Rửa mũi xoang</span><h4><span class="en">Sinus rinsing explained on camera</span><span class="vi">Rửa mũi xoang: dẫn dắt trực tiếp trước ống kính</span></h4><div class="rm"><div><b style="font-size:14px;color:var(--teal)"><span class="en">On-camera host</span><span class="vi">Người dẫn trực tiếp</span></b></div></div></div>
+      </a>
+    </div>
+    <p class="reel-note rv"><span class="en">Engagement figures as shown on each public post (Gia Dinh General Hospital page). Opens on Facebook.</span><span class="vi">Số tương tác theo hiển thị trên từng bài đăng công khai (trang BV Đa khoa Gia Định). Bấm để xem trên Facebook.</span></p>
   </div>
 </section>
 
