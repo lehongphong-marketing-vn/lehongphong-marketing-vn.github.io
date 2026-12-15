@@ -313,15 +313,15 @@
   details.more[open] summary .when-closed{display:none}
   details.more:not([open]) summary .when-open{display:none}
   .sub-cases{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}
-  .sub{border:1px solid var(--line);border-radius:16px;background:var(--card2);padding:18px;display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:start}
-  .sub .shot{aspect-ratio:9/16}
-  .sub .shot img{object-position:top}
-  .sub h4{font-size:16.5px;line-height:1.35;margin:6px 0 4px}
-  .sub .ch{font-size:12.5px;color:var(--dim)}
-  .sub p{font-size:14px;color:var(--muted);line-height:1.55;margin-top:6px}
-  .sub .mini{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px}
-  .sub .mini b{color:var(--yellow);font-size:18px;display:block;line-height:1.1}
-  .sub .mini span{font-size:11.5px;color:var(--muted)}
+  .subc{border:1px solid var(--line);border-radius:16px;background:var(--card2);padding:18px;display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:start}
+  .subc .shot{aspect-ratio:9/16}
+  .subc .shot img{object-position:top}
+  .subc h4{font-size:16.5px;line-height:1.35;margin:6px 0 4px}
+  .subc .ch{font-size:12.5px;color:var(--dim)}
+  .subc p{font-size:14px;color:var(--muted);line-height:1.55;margin-top:6px}
+  .subc .mini{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px}
+  .subc .mini b{color:var(--yellow);font-size:18px;display:block;line-height:1.1}
+  .subc .mini span{font-size:11.5px;color:var(--muted)}
 
   /* experience bullets */
   .tl ul{list-style:none;display:grid;gap:6px;margin-top:4px}
@@ -349,6 +349,31 @@
   .reel-note{margin-top:16px;font-size:13px;color:var(--dim)}
   @media (max-width:980px){ .reels{grid-template-columns:repeat(2,1fr)} }
   @media (max-width:420px){ .reels{gap:10px} .reel-body{padding:12px} .reel-body h4{font-size:14.5px} .rm{gap:10px} .rm b{font-size:16px} .rm span{font-size:10.5px} }
+
+  /* story, stage, photos */
+  .story{display:grid;grid-template-columns:1.05fr 1fr;gap:0;margin-top:34px;border:1px solid rgba(243,214,78,.3);border-radius:24px;overflow:hidden;background:linear-gradient(135deg,rgba(243,214,78,.06),var(--card) 55%)}
+  .story-img{position:relative;min-height:100%}
+  .story-img img{width:100%;height:100%;object-fit:cover}
+  .story-img .consent{position:absolute;left:12px;bottom:12px;font-size:11.5px;background:rgba(6,16,13,.8);border:1px solid var(--line2);border-radius:999px;padding:4px 10px}
+  .story-body{padding:30px;display:flex;flex-direction:column;gap:12px}
+  .story-body .svc,.stage .svc{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow);font-weight:700}
+  .story-body h3{font-size:clamp(24px,2.6vw,32px);line-height:1.2;letter-spacing:-.015em}
+  .story-body p{color:var(--muted);font-size:15.5px}
+  .story-meta{display:flex;gap:10px;font-size:14px;color:var(--muted)}
+  .story-meta b{color:var(--text);min-width:76px;font-weight:600}
+  .story .rm{margin-top:4px}
+  .stage{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:center;margin-top:26px;padding:26px;border:1px solid var(--line);border-radius:24px;background:var(--card)}
+  .stage h3{font-size:clamp(22px,2.4vw,28px);line-height:1.25;margin:8px 0 10px}
+  .stage p{color:var(--muted);font-size:15px}
+  .stage-imgs{display:grid;grid-template-columns:1.5fr 1fr;gap:12px}
+  .stage-imgs .shot{aspect-ratio:1/1}
+  .stage-imgs .shot:first-child{aspect-ratio:auto}
+  .work-photo{margin-top:36px;border-radius:22px;overflow:hidden}
+  .work-photo .shot{height:380px;border-radius:22px}
+  .work-photo img{object-position:50% 40%}
+  .contact-photo{width:150px;height:190px;object-fit:cover;object-position:50% 12%;border-radius:22px;margin:0 auto 22px;border:1px solid var(--line2)}
+  @media (max-width:980px){ .story,.stage{grid-template-columns:1fr} .story-img{aspect-ratio:4/3} }
+  @media (max-width:720px){ .work-photo .shot{height:240px} .story-body{padding:22px} .stage{padding:18px} }
   .back{font-size:14px;color:var(--muted);text-decoration:none}
   .back:hover{color:var(--teal)}
 
@@ -361,7 +386,7 @@
     .hero-stats{grid-template-columns:1fr 1fr 1fr}
     .hero-stats div{padding:14px 10px}
     .kpi-row{grid-template-columns:1fr}
-    .sub{grid-template-columns:90px 1fr;padding:14px;gap:12px}
+    .subc{grid-template-columns:90px 1fr;padding:14px;gap:12px}
     .brand-txt{display:none}
   }
 </style>
@@ -394,8 +419,9 @@
   <div class="wrap rel">
     <div class="hero-grid">
       <div>
-        <div class="eyebrow rv">Portfolio · Le Hong Phong</div>
-        <h1 class="rv"><span>Healthcare Content Marketer</span></h1>
+        <div class="eyebrow rv">Portfolio · Tone of Health</div>
+        <h1 class="rv"><span>Le Hong Phong</span></h1>
+        <div class="role rv"><b>Healthcare Content Marketer</b> · <span class="en">clinical background</span><span class="vi">nền tảng y khoa</span></div>
         <p class="pos rv">
           <span class="en">I turn <em>doctors' expertise</em> into content patients trust, and act on.</span>
           <span class="vi">Tôi biến <em>chuyên môn của bác sĩ</em> thành nội dung người bệnh tin và hành động theo.</span>
@@ -414,7 +440,7 @@
       </div>
       <div class="rv">
         <div class="portrait">
-          <img src="../assets/portrait.jpg" alt="Le Hong Phong" width="800" height="1600">
+          <img src="../assets/portrait-hero.jpg" alt="Le Hong Phong" width="1000" height="1250" style="object-position:50% 0">
           <div class="badge"><b><span class="en">Background</span><span class="vi">Nền tảng</span></b><span class="en">Neurology · 5+ years in healthcare</span><span class="vi">Thần kinh · 5+ năm ngành y tế</span></div>
         </div>
       </div>
@@ -513,7 +539,7 @@
     <article class="case rv" id="case-2">
       <div class="case-head"><span class="id"><span class="en">CASE</span><span class="vi">DỰ ÁN</span> 02</span><span>TikTok · Facebook</span><span>2024</span><span class="tag"><span class="en">Short-form video</span><span class="vi">Video ngắn</span></span></div>
       <div class="case-body">
-        <h3><span class="en"><span class="res-hl">8.5M+</span> views from four short-form video plays</span><span class="vi"><span class="res-hl">8,5 triệu+</span> lượt xem từ bốn cách làm video ngắn</span></h3>
+        <h3><span class="en"><span class="res-hl">9M+</span> views from four short-form video plays</span><span class="vi"><span class="res-hl">9 triệu+</span> lượt xem từ bốn cách làm video ngắn</span></h3>
         <p class="sub"><span class="en">Hospital, clinic and personal channels · Role: concept, script &amp; direction</span><span class="vi">Kênh bệnh viện, phòng khám và kênh cá nhân · Vai trò: ý tưởng, kịch bản và chỉ đạo sản xuất</span></p>
         <div class="kpi-row">
           <div><div class="v">6.5M</div><div class="l"><span class="en">views on a single story video</span><span class="vi">lượt xem một video kể chuyện</span></div></div>
@@ -526,25 +552,25 @@
             <div><h5><span class="star-lbl">S</span><span class="en">Situation</span><span class="vi">Bối cảnh</span></h5><p><span class="en">Healthcare video tends to be either too academic to finish or too trend-chasing to trust.</span><span class="vi">Video y tế thường hoặc quá học thuật nên không ai xem hết, hoặc quá chạy trend nên mất uy tín.</span></p></div>
             <div><h5><span class="star-lbl">T</span><span class="en">Task</span><span class="vi">Nhiệm vụ</span></h5><p><span class="en">Build attention and trust for hospital and clinic services, with a clear goal per video: awareness, followers, consideration or clicks.</span><span class="vi">Tạo sự chú ý và niềm tin cho dịch vụ bệnh viện, phòng khám, mỗi video một mục tiêu rõ: nhận biết, follower, cân nhắc hoặc click.</span></p></div>
             <div><h5><span class="star-lbl">A</span><span class="en">Action</span><span class="vi">Hành động</span></h5><p><span class="en">Four plays: real-moment storytelling, newsjacking, doctors on camera with a fixed script, and consultation clips driving to a landing page. Same rules everywhere: 3-second hook, respect for patients.</span><span class="vi">Bốn cách làm: kể chuyện khoảnh khắc thật, newsjacking, bác sĩ lên hình theo khung kịch bản, và clip tư vấn dẫn về landing page. Cùng nguyên tắc: hook 3 giây, tôn trọng người bệnh.</span></p></div>
-            <div><h5><span class="star-lbl">R</span><span class="en">Result</span><span class="vi">Kết quả</span></h5><p><span class="en">8.5M+ combined views, 6,000+ new followers, and 5.4K link clicks to a service page. Figures from TikTok Studio and Meta insights.</span><span class="vi">Tổng 8,5 triệu+ lượt xem, 6.000+ follower mới và 5.400 lượt click về trang dịch vụ. Số liệu từ TikTok Studio và Meta insights.</span></p></div>
+            <div><h5><span class="star-lbl">R</span><span class="en">Result</span><span class="vi">Kết quả</span></h5><p><span class="en">9M+ combined views, 6,000+ new followers, and 5.4K link clicks to a service page. Figures from TikTok Studio and Meta insights.</span><span class="vi">Tổng hơn 9 triệu lượt xem, 6.000+ follower mới và 5.400 lượt click về trang dịch vụ. Số liệu từ TikTok Studio và Meta insights.</span></p></div>
           </div>
           <div class="sub-cases">
-            <div class="sub">
+            <div class="subc">
               <div class="shot"><img src="../assets/tt1-video.jpg" alt="Emergency corridor story video" loading="lazy"></div>
               <div><span class="funnel">Awareness</span><h4><span class="en">Storytelling from the emergency corridor</span><span class="vi">Kể chuyện từ hành lang cấp cứu</span></h4><div class="ch"><span class="en">Tone of Health channel · TikTok</span><span class="vi">Kênh Tone of Health · TikTok</span></div>
                 <div class="mini"><div><b>6.5M</b><span class="en">views</span><span class="vi">lượt xem</span></div><div><b>15.7s</b><span class="en">avg. watch</span><span class="vi">xem TB</span></div><div><b>4,054</b><span class="en">new followers</span><span class="vi">follower mới</span></div></div></div>
             </div>
-            <div class="sub">
+            <div class="subc">
               <div class="shot"><img src="../assets/tt2-video.jpg" alt="Newsjacking video" loading="lazy"></div>
               <div><span class="funnel">Awareness → Follower</span><h4><span class="en">Newsjacking a real-life story</span><span class="vi">Newsjacking một câu chuyện đời thực</span></h4><div class="ch"><span class="en">Gia Dinh General Hospital · TikTok</span><span class="vi">BV Đa khoa Gia Định · TikTok</span></div>
                 <div class="mini"><div><b>574K</b><span class="en">views</span><span class="vi">lượt xem</span></div><div><b>22.2s</b><span class="en">avg. watch</span><span class="vi">xem TB</span></div><div><b>692</b><span class="en">new followers</span><span class="vi">follower mới</span></div></div></div>
             </div>
-            <div class="sub">
+            <div class="subc">
               <div class="shot"><img src="../assets/tt3-video.jpg" alt="Doctor explains pregnancy" loading="lazy"></div>
               <div><span class="funnel">Consideration</span><h4><span class="en">Doctors on camera, medicine made everyday</span><span class="vi">Bác sĩ lên hình, kiến thức đời thường hoá</span></h4><div class="ch"><span class="en">Hong Ha Clinic (client) · TikTok</span><span class="vi">Phòng khám Hồng Hà (khách hàng) · TikTok</span></div>
                 <div class="mini"><div><b>1.3M</b><span class="en">views</span><span class="vi">lượt xem</span></div><div><b>17.1s</b><span class="en">avg. watch</span><span class="vi">xem TB</span></div><div><b>1,341</b><span class="en">new followers</span><span class="vi">follower mới</span></div></div></div>
             </div>
-            <div class="sub">
+            <div class="subc">
               <div class="shot"><img src="../assets/fb-stats.jpg" alt="Meta insights" loading="lazy"></div>
               <div><span class="funnel">Engagement → Click</span><h4><span class="en">Warming up patients for digestive care</span><span class="vi">Hâm nóng tệp khách hàng dịch vụ Tiêu hoá</span></h4><div class="ch"><span class="en">Gia Dinh General Hospital · Facebook</span><span class="vi">BV Đa khoa Gia Định · Facebook</span></div>
                 <div class="mini"><div><b>741K</b><span class="en">views</span><span class="vi">lượt xem</span></div><div><b>316K</b><span class="en">reached</span><span class="vi">tiếp cận</span></div><div><b>5.4K</b><span class="en">link clicks</span><span class="vi">click link</span></div></div></div>
@@ -615,6 +641,32 @@
       </a>
     </div>
     <p class="reel-note rv"><span class="en">Engagement figures as shown on each public post (Gia Dinh General Hospital page). Opens on Facebook.</span><span class="vi">Số tương tác theo hiển thị trên từng bài đăng công khai (trang BV Đa khoa Gia Định). Bấm để xem trên Facebook.</span></p>
+    <!-- featured story -->
+    <article class="story rv">
+      <div class="story-img"><img src="../assets/myanmar-heart.jpg" alt="With the mother and baby after heart surgery" loading="lazy"><span class="consent"><span class="en">Shared with the family's consent</span><span class="vi">Đăng với sự đồng ý của gia đình</span></span></div>
+      <div class="story-body">
+        <span class="svc"><span class="en">Featured story · medical storytelling</span><span class="vi">Câu chuyện nổi bật · kể chuyện y khoa</span></span>
+        <h3><span class="en">A small heart's 1,500 km journey</span><span class="vi">Hành trình 1.500 km của một trái tim nhỏ</span></h3>
+        <p><span class="en">A 10-month-old from Myanmar travelled to Vietnam with his parents for complex congenital heart surgery, while Myanmar was in civil war. The Pediatric Cardiac Surgery Department asked me to tell the family's journey: I shaped the story, filmed and photographed it, on a very tight timeline. The surgery was a success.</span><span class="vi">Em bé 10 tháng tuổi cùng ba mẹ vượt từ Myanmar sang Việt Nam để phẫu thuật tim bẩm sinh phức tạp, giữa lúc Myanmar nội chiến. Khoa Phẫu thuật tim trẻ em đã mời tôi kể lại hành trình của gia đình: tôi dựng câu chuyện, quay và chụp, trong thời gian rất ngắn. Ca phẫu thuật thành công tốt đẹp.</span></p>
+        <div class="story-meta"><b><span class="en">Client</span><span class="vi">Đơn vị</span></b><span><span class="en">Pediatric Cardiac Surgery Dept., University Medical Center HCMC</span><span class="vi">Khoa Phẫu thuật tim trẻ em, BV Đại học Y Dược TP.HCM</span></span></div>
+        <div class="story-meta"><b><span class="en">My role</span><span class="vi">Vai trò</span></b><span><span class="en">Story, filming, photography</span><span class="vi">Dựng câu chuyện, quay, chụp</span></span></div>
+        <div class="rm"><div><b>273</b><span class="en">reactions</span><span class="vi">cảm xúc</span></div><div><b>22</b><span class="en">comments</span><span class="vi">bình luận</span></div><div><b>19</b><span class="en">shares</span><span class="vi">chia sẻ</span></div></div>
+        <a class="btn ghost" style="align-self:flex-start;margin-top:6px" href="https://www.facebook.com/reel/3283288068473403" target="_blank" rel="noopener">▶ <span class="en">Watch on Facebook</span><span class="vi">Xem trên Facebook</span></a>
+      </div>
+    </article>
+
+    <!-- on stage -->
+    <div class="stage rv">
+      <div class="stage-text">
+        <span class="svc"><span class="en">On stage</span><span class="vi">Trên sân khấu</span></span>
+        <h3><span class="en">Hosting a scientific seminar for medical professionals</span><span class="vi">Dẫn chương trình hội thảo khoa học cho giới chuyên môn y khoa</span></h3>
+        <p><span class="en">"Routine pathology: the foundation of precision medicine" · 08/2026</span><span class="vi">"Giải phẫu bệnh thường quy: nền tảng cho y học chính xác" · 08/2026</span></p>
+      </div>
+      <div class="stage-imgs">
+        <div class="shot"><img src="../assets/event-mc.jpg" alt="Hosting a scientific seminar" loading="lazy"></div>
+        <div class="shot"><img src="../assets/event-mc-bw.jpg" alt="On stage with microphone" loading="lazy"></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -651,6 +703,7 @@
       <div class="eyebrow"><span class="en">Experience</span><span class="vi">Kinh nghiệm</span></div>
       <h2><span class="en">Five years, <em>one direction</em></span><span class="vi">Năm năm, <em>một hướng đi</em></span></h2>
     </div>
+    <figure class="work-photo rv"><div class="shot"><img src="../assets/at-work.jpg" alt="Le Hong Phong at work" loading="lazy"></div></figure>
     <div class="timeline">
       <div class="tl now rv"><div class="when">08/2026 – <span class="en">Now</span><span class="vi">Nay</span></div><div>
         <h4>Marketing</h4><div class="org">OneLab · VMED Group</div>
@@ -700,6 +753,7 @@
 <section id="contact" class="contact">
   <div class="glow g1" style="top:auto;bottom:-300px;right:20%"></div>
   <div class="wrap rel rv">
+    <img class="contact-photo" src="../assets/armchair.jpg" alt="Le Hong Phong" loading="lazy">
     <div class="eyebrow"><span class="en">Get in touch</span><span class="vi">Liên hệ</span></div>
     <h2><span class="en">Let's make health content people <em>trust</em>.</span><span class="vi">Cùng tạo nội dung sức khỏe mà người bệnh <em>tin tưởng</em>.</span></h2>
     <p class="lead"><span class="en">Open to conversations about healthcare marketing roles, projects and collaborations.</span><span class="vi">Sẵn sàng trao đổi về cơ hội việc làm, dự án và hợp tác trong marketing y tế.</span></p>
