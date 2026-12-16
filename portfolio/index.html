@@ -399,6 +399,54 @@
     .subc{grid-template-columns:90px 1fr;padding:14px;gap:12px}
     .brand-txt{display:none}
   }
+
+  /* ===== LIGHT THEME ===== */
+  :root{
+    --bg:#ffffff; --bg2:#f3f8f6; --card:#ffffff; --card2:#f6faf8;
+    --line:rgba(15,61,49,.10); --line2:rgba(15,61,49,.18);
+    --teal:#0b7a5c; --teal2:#16a07a; --deep:#e2f3ec;
+    --yellow:#b45309; --text:#10201b; --muted:#4b5f58; --dim:#6d817a;
+  }
+  body{background:var(--bg);color:var(--text)}
+  ::selection{background:#c9eee0}
+  .glow{background:#bfeede !important;opacity:.55;filter:blur(120px)}
+  nav.scrolled{background:rgba(255,255,255,.9);border-color:var(--line)}
+  .hero h1 span{background:linear-gradient(100deg,#10201b 30%,var(--teal) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .pos{color:#2b3c36}
+  .btn.primary,html[lang="en"] .lang [data-l="en"],html[lang="vi"] .lang [data-l="vi"],.funnel,.ins .funnel{color:#fff}
+  .btn.primary:hover{background:#09694f}
+  .reel-img .play,.tm-video .play{color:#fff;background:rgba(11,122,92,.92)}
+  .hero-stats{background:#fff}
+  .portrait{background:#eef3f1;box-shadow:0 20px 50px rgba(16,32,27,.12)}
+  .portrait::after{display:none}
+  .case,.cap,.sg,.reel,.story,.stage,.panel,.layer,.subc,.kpi-row > div,.hero-stats,.principles,.edu{box-shadow:0 1px 2px rgba(16,32,27,.04),0 10px 30px rgba(16,32,27,.05)}
+  .cases{background:linear-gradient(180deg,transparent,var(--bg2) 10%,var(--bg2) 90%,transparent)}
+  .case-head{background:#f3f8f6}
+  .tag.live{border-color:rgba(180,83,9,.45);color:var(--yellow)}
+  .role-line{background:#fff7ed;border-color:#fed7aa}
+  .story{border-color:#fed7aa;background:linear-gradient(135deg,#fff7ed,#fff 55%)}
+  .story-body .svc,.stage .svc{color:var(--yellow)}
+  .chip{background:#f3f8f6;color:#24352f}
+  .chip.t{color:var(--muted)}
+  .logos{background:#0b1512}
+  .mail{color:var(--teal);border-color:rgba(11,122,92,.35)}
+  .contact .glow{opacity:.45}
+  footer{background:#f7faf9}
+  .reel-img .fb,.story-img .consent{color:#fff}
+  /* principles + experience layout */
+  .principles{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;padding:34px;border:1px solid var(--line);border-radius:26px;background:#fff}
+  .pr-photo{border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+  .pr-photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .pr-photo figcaption{background:#fff}
+  .exp-grid{display:grid;grid-template-columns:320px 1fr;gap:48px;align-items:start;margin-top:40px}
+  .exp-photo{position:sticky;top:96px;border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(16,32,27,.12)}
+  .exp-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%}
+  .exp-grid .timeline{margin-top:6px}
+  @media (max-width:980px){
+    .principles{grid-template-columns:1fr;padding:24px}
+    .exp-grid{grid-template-columns:1fr;gap:28px}
+    .exp-photo{position:static;max-width:360px}
+  }
 </style>
 </head>
 <body>
@@ -436,7 +484,7 @@
           <span class="en">I do marketing for hospitals and clinics, mostly content and video. Much of the work is sitting down with doctors, understanding what they want to say, and finding a way for patients to hear it.</span>
           <span class="vi">Tôi làm marketing cho bệnh viện và phòng khám, chủ yếu ở mảng nội dung và video. Phần lớn công việc là ngồi cùng bác sĩ, hiểu điều họ muốn nói, rồi tìm cách để người bệnh nghe và hiểu.</span>
         </p>
-        <div class="avail rv"><i></i><span class="en">Open to new roles and projects · Ho Chi Minh City</span><span class="vi">Đang mở với công việc và dự án mới · TP. Hồ Chí Minh</span></div>
+        <div class="avail rv"><i></i><span class="en">Open to collaborations · Ho Chi Minh City</span><span class="vi">Sẵn lòng kết nối và hợp tác · TP. Hồ Chí Minh</span></div>
         <p class="stats-cap rv"><span class="en">A few numbers from recent projects</span><span class="vi">Một vài con số từ các dự án gần đây</span></p>
         <div class="hero-stats rv">
           <div><div class="num" data-count="150" data-pre="+" data-suf="%">+150%</div><p><span class="en">service revenue, RFA campaign, 3 months</span><span class="vi">doanh thu dịch vụ RFA sau 3 tháng</span></p></div>
@@ -675,28 +723,19 @@
   </div>
 </section>
 
-<!-- CLINICAL FOUNDATION -->
+<!-- PRINCIPLES -->
 <section id="foundation" style="padding-top:60px">
   <div class="wrap">
-    <div class="about-grid">
-      <div class="about-text rv">
-        <div class="eyebrow"><span class="en">How I work</span><span class="vi">Cách tôi làm việc</span></div>
-        <h2><span class="en">How I approach <em>medical content</em></span><span class="vi">Cách tôi làm <em>nội dung y khoa</em></span></h2>
-        <p class="en">Before marketing, I worked as a doctor's assistant in a Neurology Department. That time taught me two things I still hold to: medical information has to be <strong>right</strong> before it can be <strong>interesting</strong>, and patients deserve explanations in their own words.</p>
-        <p class="vi">Trước khi làm marketing, tôi từng là trợ lý bác sĩ ở Khoa Thần kinh. Khoảng thời gian đó dạy tôi hai điều tôi vẫn giữ đến bây giờ: thông tin y khoa phải <strong>đúng</strong> trước khi <strong>hay</strong>, và người bệnh cần được giải thích bằng ngôn ngữ của họ.</p>
+    <div class="principles rv">
+      <div class="pr-text">
+        <div class="eyebrow"><span class="en">Working principles</span><span class="vi">Nguyên tắc làm việc</span></div>
+        <h2 style="font-size:clamp(28px,3.4vw,40px)"><span class="en">Two rules I keep <em>with medical content</em></span><span class="vi">Hai điều tôi luôn giữ <em>với nội dung y khoa</em></span></h2>
         <div class="layers">
           <div class="layer"><div class="n">1</div><div><h4><span class="en">Accurate first</span><span class="vi">Đúng trước, hay sau</span></h4><p><span class="en">Information follows clinical guidelines and reliable sources, and the doctor in charge reviews it before it goes out.</span><span class="vi">Thông tin theo hướng dẫn chuyên môn và nguồn đáng tin cậy; bác sĩ phụ trách duyệt trước khi đăng.</span></p></div></div>
           <div class="layer"><div class="n">2</div><div><h4><span class="en">In patients' words</span><span class="vi">Bằng ngôn ngữ người bệnh</span></h4><p><span class="en">Start from the questions patients actually ask, and explain in everyday language that helps them decide: get screened, book a visit, stay with treatment.</span><span class="vi">Bắt đầu từ câu hỏi thật của người bệnh, giải thích bằng ngôn ngữ phổ thông để họ quyết định phù hợp: đi tầm soát, đặt lịch khám, tuân thủ điều trị.</span></p></div></div>
         </div>
       </div>
-      <div class="photo-stack rv">
-        <figure><div class="shot"><img src="../assets/neuro-team.jpg" alt="Neurology Department team" loading="lazy"></div><figcaption><span class="en">With the Neurology Department team</span><span class="vi">Cùng đội ngũ Khoa Thần kinh</span></figcaption></figure>
-        <figure><div class="shot"><img src="../assets/conference.jpg" alt="Medical conference" loading="lazy"></div><figcaption><span class="en">Scientific conferences</span><span class="vi">Hội nghị khoa học</span></figcaption></figure>
-        <figure style="display:flex;flex-direction:column;justify-content:center;padding:22px">
-          <div class="num" style="font-size:40px">~80%</div>
-          <p style="color:var(--muted);font-size:14px;margin-top:8px"><span class="en">of my projects are in healthcare &amp; wellness</span><span class="vi">dự án thuộc lĩnh vực y tế và sức khỏe</span></p>
-        </figure>
-      </div>
+      <figure class="pr-photo"><div class="shot"><img src="../assets/neuro-team.jpg" alt="With a hospital medical team" loading="lazy"></div><figcaption><span class="en">Working alongside hospital medical teams</span><span class="vi">Làm việc cùng đội ngũ y bác sĩ bệnh viện</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -708,7 +747,8 @@
       <div class="eyebrow"><span class="en">Experience</span><span class="vi">Kinh nghiệm</span></div>
       <h2><span class="en">Where I've <em>worked</em></span><span class="vi">Những nơi tôi <em>đã làm</em></span></h2>
     </div>
-    <figure class="work-photo rv"><div class="shot"><img src="../assets/at-work.jpg" alt="Le Hong Phong at work" loading="lazy"></div></figure>
+    <div class="exp-grid">
+    <figure class="exp-photo rv"><img src="../assets/at-work-portrait.jpg" alt="Le Hong Phong" loading="lazy"></figure>
     <div class="timeline">
       <div class="tl now rv"><div class="when">08/2026 – <span class="en">Now</span><span class="vi">Nay</span></div><div>
         <h4>Marketing</h4><div class="org">OneLab · VMED Group</div>
@@ -736,6 +776,7 @@
         <h4>Digital Marketing Intern</h4><div class="org">Tam Anh General Hospital</div>
         <ul><li><span class="en"><b>Built</b> keyword sets and SEO articles for internal medicine, surgery and obstetrics that became a main organic traffic source.</span><span class="vi"><b>Xây dựng</b> bộ từ khoá và bài SEO cho nội, ngoại, sản, trở thành nguồn traffic organic chính.</span></li></ul></div></div>
     </div>
+    </div>
     <div class="edu rv">
       <span><b><span class="en">B.A. Marketing Communications</span><span class="vi">Cử nhân Truyền thông Marketing</span></b> · <span class="en">University of Finance &amp; Marketing</span><span class="vi">Đại học Tài chính – Marketing</span></span>
       <span>2017 – 2021</span>
@@ -760,7 +801,7 @@
   <div class="wrap rel rv">
     <img class="contact-photo" src="../assets/armchair.jpg" alt="Le Hong Phong" loading="lazy">
     <div class="eyebrow"><span class="en">Get in touch</span><span class="vi">Liên hệ</span></div>
-    <h2><span class="en">Working on healthcare marketing? <em>Let's talk.</em></span><span class="vi">Bạn đang làm marketing cho một đơn vị y tế? <em>Mình trò chuyện nhé.</em></span></h2>
+    <h2><span class="en">Working on healthcare marketing? <em>I'd be glad to talk.</em></span><span class="vi">Bạn đang làm marketing cho một đơn vị y tế? <em>Rất vui được trò chuyện cùng bạn.</em></span></h2>
     <p class="lead"><span class="en">A role, a project or just an exchange of ideas: I'm always glad to hear from people in healthcare.</span><span class="vi">Công việc, dự án hay đơn giản là trao đổi ý tưởng: tôi luôn vui khi được kết nối với những người làm trong ngành y tế.</span></p>
     <a class="mail" href="mailto:lehongphonggx@gmail.com">lehongphonggx@gmail.com</a>
     <div class="social">
