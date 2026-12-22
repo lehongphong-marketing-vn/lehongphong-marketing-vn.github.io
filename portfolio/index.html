@@ -55,7 +55,11 @@
   .btn.line:hover{background:var(--card);transform:translateY(-2px)}
 
   /* hero */
-  .hero{padding:56px 0 90px}
+  /* cover */
+  .cover{margin:22px 0 0;border-radius:22px;overflow:hidden;background:#0b0b0b;aspect-ratio:1398/346}
+  .cover img{width:100%;height:100%;object-fit:cover}
+  @media (max-width:640px){.cover{aspect-ratio:2.2/1;border-radius:16px;margin-top:14px}.cover img{object-position:58% 50%}}
+  .hero{padding:44px 0 90px}
   .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
   .hero h1{font-family:'Lora',serif;font-weight:500;font-size:clamp(48px,6.6vw,86px);line-height:1.02;letter-spacing:-.02em;margin:18px 0 14px}
   .hero .role{font-size:17px;color:var(--accent);font-weight:500}
@@ -190,6 +194,8 @@
 </nav>
 
 <!-- 3 SECONDS -->
+<div class="wrap"><figure class="cover"><img src="../assets/cover.jpg" alt="Font. Healthcare Storytelling — Le Hong Phong" width="1398" height="346"></figure></div>
+
 <header class="hero" id="top">
   <div class="wrap hero-grid">
     <div>
@@ -241,28 +247,43 @@
     </div>
     <div class="j-grid">
       <aside class="j-side" aria-hidden="true">
-        <div class="j-year" id="jYear">2021</div>
-        <div class="j-org" id="jOrg">Tam Anh General Hospital</div>
+        <div class="j-year" id="jYear">2026</div>
+        <div class="j-org" id="jOrg">OneLab · VMED Group</div>
         <div class="j-bar"><i id="jBar"></i></div>
-        <div class="j-years" id="jYears"><span>2021</span><span>2022</span><span>2024</span><span>2025</span><span>2026</span></div>
+        <div class="j-years" id="jYears"><span>2026</span><span>2025</span><span>2024</span><span>2022</span><span>2021</span></div>
       </aside>
       <div>
-        <!-- 2021 -->
-        <article class="y" id="y2021" data-year="2021" data-org-en="Tam Anh General Hospital" data-org-vi="BV Đa khoa Tâm Anh">
-          <span class="tag"><span class="en">First step</span><span class="vi">Bước đầu</span></span>
-          <h3>Digital Marketing Intern</h3>
-          <div class="org"><span class="en">Tam Anh General Hospital</span><span class="vi">BV Đa khoa Tâm Anh</span> · 2021</div>
-          <p class="d"><span class="en">Keyword research and SEO articles for internal medicine, surgery and obstetrics. My first time writing about medicine for patients.</span><span class="vi">Nghiên cứu từ khoá và viết bài SEO cho nội, ngoại, sản. Lần đầu tôi viết về y khoa cho người bệnh đọc.</span></p>
-          <p class="d" style="margin-top:6px;color:var(--muted);font-size:14.5px"><span class="en">B.A. Marketing Communications, University of Finance &amp; Marketing (2017–2021)</span><span class="vi">Cử nhân Truyền thông Marketing, ĐH Tài chính – Marketing (2017–2021)</span></p>
+        <!-- 2026 -->
+        <article class="y" id="y2026" data-year="2026" data-org-en="OneLab · VMED Group" data-org-vi="OneLab · VMED Group">
+          <span class="tag"><span class="en">Now</span><span class="vi">Hiện tại</span></span>
+          <h3>Marketing · OneLab</h3>
+          <div class="org">VMED Group · 08/2026 – <span class="en">now</span><span class="vi">nay</span></div>
+          <p class="d"><span class="en">Setting up marketing for a new medical testing center: channels, a weekly content rhythm, doctor review and reporting.</span><span class="vi">Xây dựng marketing cho một trung tâm xét nghiệm mới: kênh, nhịp nội dung hàng tuần, bác sĩ duyệt và báo cáo.</span></p>
+          <div class="kpis">
+            <div><b>6</b><span class="en">channels</span><span class="vi">kênh</span></div>
+            <div><b>~10</b><span class="en">pieces / week</span><span class="vi">nội dung / tuần</span></div>
+          </div>
+          <div class="media one">
+            <div><div class="ph wide"><img src="../assets/event-mc.jpg" alt="Hosting a scientific seminar" loading="lazy" style="object-position:70% 50%"></div>
+              <p style="font-size:13px;color:var(--muted);margin-top:8px"><span class="en">08/2026 · Hosting the seminar "Routine pathology: the foundation of precision medicine".</span><span class="vi">08/2026 · Dẫn chương trình hội thảo "Giải phẫu bệnh thường quy: nền tảng cho y học chính xác".</span></p></div>
+          </div>
         </article>
 
-        <!-- 2022 -->
-        <article class="y" id="y2022" data-year="2022" data-org-en="Hoang Long Medical · OGF" data-org-vi="Hoàng Long Medical · OGF">
-          <span class="tag">B2B · Performance</span>
-          <h3>Marketing &amp; Key Account Executive</h3>
-          <div class="org">Hoang Long Medical Service JSC · 02/2022 – 04/2023</div>
-          <p class="d"><span class="en">Monthly campaigns for a network of clinics and doctors, timed to disease seasons and CME programs. Alongside: performance creative for a mother &amp; baby brand at OGF.</span><span class="vi">Lên chiến dịch hàng tháng cho mạng lưới phòng khám và bác sĩ, theo mùa bệnh và chương trình CME. Song song: sản xuất quảng cáo cho ngành Mẹ &amp; Bé tại OGF.</span></p>
-          <div class="kpis"><div><b>100+</b><span class="en">clinics &amp; doctors</span><span class="vi">phòng khám &amp; bác sĩ</span></div></div>
+        <!-- 2025 -->
+        <article class="y" id="y2025" data-year="2025" data-org-en="Gia Dinh General Hospital" data-org-vi="BV Đa khoa Gia Định">
+          <span class="tag"><span class="en">Integrated campaign</span><span class="vi">Chiến dịch tích hợp</span></span>
+          <h3><span class="en">RFA hemorrhoid treatment</span><span class="vi">Dịch vụ điều trị trĩ RFA</span></h3>
+          <div class="org"><span class="en">Gia Dinh General Hospital</span><span class="vi">BV Đa khoa Gia Định</span> · 2025</div>
+          <p class="d"><span class="en">One message for patients who delay care: no surgery, fast recovery. Doctor-led videos, ads, SEO and a landing page, tracked weekly down to revenue.</span><span class="vi">Một thông điệp cho người bệnh ngại khám: không phẫu thuật, hồi phục nhanh. Video bác sĩ, quảng cáo, SEO, landing page, theo dõi hàng tuần đến doanh thu.</span></p>
+          <div class="kpis">
+            <div><b>+150%</b><span class="en">revenue vs. prior 6 months</span><span class="vi">doanh thu so với 6 tháng trước</span></div>
+            <div><b>75%</b><span class="en">admission → payment</span><span class="vi">nhập viện → thanh toán</span></div>
+            <div><b>38</b><span class="en">procedures, 3 months</span><span class="vi">ca, 3 tháng</span></div>
+          </div>
+          <div class="media two">
+            <div class="ph sq"><img src="../assets/hospital-2025.jpg" alt="Phong in scrubs at the hospital" loading="lazy"></div>
+            <div class="ph sq"><img src="../assets/rfa-banner.jpg" alt="RFA campaign key visual" loading="lazy" style="object-position:0 0"></div>
+          </div>
         </article>
 
         <!-- 2024 -->
@@ -284,37 +305,22 @@
           </div>
         </article>
 
-        <!-- 2025 -->
-        <article class="y" id="y2025" data-year="2025" data-org-en="Gia Dinh General Hospital" data-org-vi="BV Đa khoa Gia Định">
-          <span class="tag"><span class="en">Integrated campaign</span><span class="vi">Chiến dịch tích hợp</span></span>
-          <h3><span class="en">RFA hemorrhoid treatment</span><span class="vi">Dịch vụ điều trị trĩ RFA</span></h3>
-          <div class="org"><span class="en">Gia Dinh General Hospital</span><span class="vi">BV Đa khoa Gia Định</span> · 2025</div>
-          <p class="d"><span class="en">One message for patients who delay care: no surgery, fast recovery. Doctor-led videos, ads, SEO and a landing page, tracked weekly down to revenue.</span><span class="vi">Một thông điệp cho người bệnh ngại khám: không phẫu thuật, hồi phục nhanh. Video bác sĩ, quảng cáo, SEO, landing page, theo dõi hàng tuần đến doanh thu.</span></p>
-          <div class="kpis">
-            <div><b>+150%</b><span class="en">revenue vs. prior 6 months</span><span class="vi">doanh thu so với 6 tháng trước</span></div>
-            <div><b>75%</b><span class="en">admission → payment</span><span class="vi">nhập viện → thanh toán</span></div>
-            <div><b>38</b><span class="en">procedures, 3 months</span><span class="vi">ca, 3 tháng</span></div>
-          </div>
-          <div class="media two">
-            <div class="ph sq"><img src="../assets/hospital-2025.jpg" alt="Phong in scrubs at the hospital" loading="lazy"></div>
-            <div class="ph sq"><img src="../assets/rfa-banner.jpg" alt="RFA campaign key visual" loading="lazy" style="object-position:0 0"></div>
-          </div>
+        <!-- 2022 -->
+        <article class="y" id="y2022" data-year="2022" data-org-en="Hoang Long Medical · OGF" data-org-vi="Hoàng Long Medical · OGF">
+          <span class="tag">B2B · Performance</span>
+          <h3>Marketing &amp; Key Account Executive</h3>
+          <div class="org">Hoang Long Medical Service JSC · 02/2022 – 04/2023</div>
+          <p class="d"><span class="en">Monthly campaigns for a network of clinics and doctors, timed to disease seasons and CME programs. Alongside: performance creative for a mother &amp; baby brand at OGF.</span><span class="vi">Lên chiến dịch hàng tháng cho mạng lưới phòng khám và bác sĩ, theo mùa bệnh và chương trình CME. Song song: sản xuất quảng cáo cho ngành Mẹ &amp; Bé tại OGF.</span></p>
+          <div class="kpis"><div><b>100+</b><span class="en">clinics &amp; doctors</span><span class="vi">phòng khám &amp; bác sĩ</span></div></div>
         </article>
 
-        <!-- 2026 -->
-        <article class="y" id="y2026" data-year="2026" data-org-en="OneLab · VMED Group" data-org-vi="OneLab · VMED Group">
-          <span class="tag"><span class="en">Now</span><span class="vi">Hiện tại</span></span>
-          <h3>Marketing · OneLab</h3>
-          <div class="org">VMED Group · 08/2026 – <span class="en">now</span><span class="vi">nay</span></div>
-          <p class="d"><span class="en">Setting up marketing for a new medical testing center: channels, a weekly content rhythm, doctor review and reporting.</span><span class="vi">Xây dựng marketing cho một trung tâm xét nghiệm mới: kênh, nhịp nội dung hàng tuần, bác sĩ duyệt và báo cáo.</span></p>
-          <div class="kpis">
-            <div><b>6</b><span class="en">channels</span><span class="vi">kênh</span></div>
-            <div><b>~10</b><span class="en">pieces / week</span><span class="vi">nội dung / tuần</span></div>
-          </div>
-          <div class="media one">
-            <div><div class="ph wide"><img src="../assets/event-mc.jpg" alt="Hosting a scientific seminar" loading="lazy" style="object-position:70% 50%"></div>
-              <p style="font-size:13px;color:var(--muted);margin-top:8px"><span class="en">08/2026 · Hosting the seminar "Routine pathology: the foundation of precision medicine".</span><span class="vi">08/2026 · Dẫn chương trình hội thảo "Giải phẫu bệnh thường quy: nền tảng cho y học chính xác".</span></p></div>
-          </div>
+        <!-- 2021 -->
+        <article class="y" id="y2021" data-year="2021" data-org-en="Tam Anh General Hospital" data-org-vi="BV Đa khoa Tâm Anh">
+          <span class="tag"><span class="en">First step</span><span class="vi">Bước đầu</span></span>
+          <h3>Digital Marketing Intern</h3>
+          <div class="org"><span class="en">Tam Anh General Hospital</span><span class="vi">BV Đa khoa Tâm Anh</span> · 2021</div>
+          <p class="d"><span class="en">Keyword research and SEO articles for internal medicine, surgery and obstetrics. My first time writing about medicine for patients.</span><span class="vi">Nghiên cứu từ khoá và viết bài SEO cho nội, ngoại, sản. Lần đầu tôi viết về y khoa cho người bệnh đọc.</span></p>
+          <p class="d" style="margin-top:6px;color:var(--muted);font-size:14.5px"><span class="en">B.A. Marketing Communications, University of Finance &amp; Marketing (2017–2021)</span><span class="vi">Cử nhân Truyền thông Marketing, ĐH Tài chính – Marketing (2017–2021)</span></p>
         </article>
       </div>
     </div>
