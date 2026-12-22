@@ -55,10 +55,6 @@
   .btn.line:hover{background:var(--card);transform:translateY(-2px)}
 
   /* hero */
-  /* cover */
-  .cover{margin:22px 0 0;border-radius:22px;overflow:hidden;background:#0b0b0b;aspect-ratio:1398/346}
-  .cover img{width:100%;height:100%;object-fit:cover}
-  @media (max-width:640px){.cover{aspect-ratio:2.2/1;border-radius:16px;margin-top:14px}.cover img{object-position:58% 50%}}
   .hero{padding:44px 0 90px}
   .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
   .hero h1{font-family:'Lora',serif;font-weight:500;font-size:clamp(48px,6.6vw,86px);line-height:1.02;letter-spacing:-.02em;margin:18px 0 14px}
@@ -70,6 +66,49 @@
   .btns{display:flex;gap:10px;flex-wrap:wrap}
   .hero-photo{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--soft)}
   .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+
+
+  /* cover hero (Parable-style) */
+  nav{position:fixed;left:0;right:0}
+  nav.dark{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+  nav.dark .brand{color:#fff}
+  nav.dark .links a{color:rgba(255,255,255,.82)}
+  nav.dark .links a:hover{color:#fff}
+  nav.dark .lang{border-color:rgba(255,255,255,.4)}
+  nav.dark .lang button{color:rgba(255,255,255,.8)}
+  html[lang="en"] nav.dark .lang [data-l="en"],html[lang="vi"] nav.dark .lang [data-l="vi"]{background:#fff;color:var(--ink)}
+  .links a.cta{background:var(--accent);color:#fff;border-radius:999px;padding:7px 16px}
+  nav.dark .links a.cta{background:#fff;color:var(--ink)}
+  .cv{position:relative;min-height:min(94vh,860px);background:#181a19 url(../assets/hero-cover.jpg) 18% center/cover no-repeat;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:130px 24px 230px}
+  .cv::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,0) 28%);pointer-events:none}
+  .cv-in{position:relative;max-width:760px}
+  .cv .pill{display:inline-block;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:5px 15px;font-size:12.5px;letter-spacing:.04em;color:rgba(255,255,255,.9)}
+  .cv h1{font-family:'Lora',serif;font-weight:500;font-size:clamp(56px,8.4vw,116px);line-height:1;letter-spacing:-.02em;margin:22px 0 24px}
+  .cv p{max-width:540px;margin:0 auto;font-size:16.5px;color:rgba(255,255,255,.8)}
+  .rcard{position:relative;z-index:2;margin-top:-160px;background:var(--card);border-radius:26px;padding:64px 56px 56px;text-align:center;box-shadow:0 30px 60px -40px rgba(0,0,0,.35)}
+  .rcard h2{font-family:'Lora',serif;font-weight:500;font-size:clamp(26px,3vw,36px);line-height:1.25;max-width:560px;margin:0 auto}
+  .rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:46px}
+  .rgrid b{font-family:'Lora',serif;font-weight:500;font-size:42px;line-height:1;color:var(--accent);display:block}
+  .rgrid h3{font-family:'Lora',serif;font-weight:500;font-size:19px;margin:16px 0 8px}
+  .rgrid p{font-size:14.5px;color:var(--muted);max-width:280px;margin:0 auto}
+  .rgrid a{display:inline-block;margin-top:16px;font-size:13.5px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line2);padding-bottom:3px}
+  .rgrid a:hover{border-color:var(--accent);color:var(--accent)}
+  .about{padding:110px 0 30px}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  .about h2{font-family:'Lora',serif;font-weight:500;font-size:clamp(30px,3.6vw,42px);line-height:1.15;margin:14px 0 10px}
+  .about .role{font-size:16px;color:var(--accent);font-weight:500}
+  .about p.lead{font-size:17px;color:var(--muted);max-width:460px;margin:16px 0 30px}
+  .about-ph{border-radius:200px 28px 28px 28px;overflow:hidden;aspect-ratio:4/5;background:var(--soft);max-height:640px}
+  .about-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+  @media (max-width:860px){.rgrid{grid-template-columns:1fr;gap:34px}.about-grid{grid-template-columns:1fr;gap:40px}.about-ph{max-width:460px;border-radius:140px 24px 24px 24px}}
+  @media (max-width:640px){
+    .cv{background-image:url(../assets/hero-cover-m.jpg);background-size:100% auto;background-position:top center;align-items:flex-end;min-height:680px;padding:120px 20px 150px}
+    .cv h1{font-size:54px;margin:16px 0 16px}
+    .cv p{font-size:15.5px}
+    .rcard{margin-top:-100px;padding:44px 24px 40px;border-radius:22px}
+    .about{padding:80px 0 10px}
+    .links a.cta{padding:6px 12px}
+  }
 
   /* projects (30s) */
   section{padding:90px 0}
@@ -181,54 +220,59 @@
 </head>
 <body>
 
-<nav id="nav">
+<nav id="nav" class="dark">
   <div class="wrap">
     <a href="#top" class="brand"><span class="en">Le Hong Phong</span><span class="vi">Lê Hồng Phong</span></a>
     <div class="links">
-      <a href="#work" class="m-hide"><span class="en">Work</span><span class="vi">Dự án</span></a>
+      <a href="#results" class="m-hide"><span class="en">Work</span><span class="vi">Dự án</span></a>
       <a href="#journey"><span class="en">Journey</span><span class="vi">Hành trình</span></a>
-      <a href="#contact"><span class="en">Contact</span><span class="vi">Liên hệ</span></a>
+      <a href="#contact" class="cta"><span class="en">Contact</span><span class="vi">Liên hệ</span></a>
       <div class="lang" role="group" aria-label="Language"><button data-l="en" type="button">EN</button><button data-l="vi" type="button">VI</button></div>
     </div>
   </div>
 </nav>
 
 <!-- 3 SECONDS -->
-<div class="wrap"><figure class="cover"><img src="../assets/cover.jpg" alt="Font. Healthcare Storytelling — Le Hong Phong" width="1398" height="346"></figure></div>
+<header class="cv" id="top">
+  <div class="cv-in">
+    <span class="pill">Healthcare Storytelling</span>
+    <h1><span class="en">Le Hong<br>Phong</span><span class="vi">Lê Hồng<br>Phong</span></h1>
+    <p><span class="en">Healthcare marketing · Content &amp; video. Made with doctors, told through real stories.</span><span class="vi">Marketing y tế · Nội dung &amp; Video. Làm cùng bác sĩ, kể bằng những câu chuyện thật.</span></p>
+  </div>
+</header>
 
-<header class="hero" id="top">
-  <div class="wrap hero-grid">
-    <div>
-      <div class="eyebrow rv">Portfolio · 2026</div>
-      <h1 class="rv"><span class="en">Le Hong Phong</span><span class="vi">Lê Hồng Phong</span></h1>
-      <div class="role rv"><span class="en">Healthcare Marketing · Content &amp; Video</span><span class="vi">Marketing y tế · Nội dung &amp; Video</span></div>
-      <p class="lead rv"><span class="en">Marketing for hospitals and clinics, made together with doctors.</span><span class="vi">Marketing cho bệnh viện và phòng khám, làm cùng bác sĩ.</span></p>
-      <div class="stats rv">
-        <div><b>+150%</b><span class="en">service revenue, 3 months</span><span class="vi">doanh thu dịch vụ, 3 tháng</span></div>
-        <div><b>6.5M</b><span class="en">views, one story video</span><span class="vi">lượt xem, một video</span></div>
-        <div><b>5+</b><span class="en">years in healthcare</span><span class="vi">năm ngành y tế</span></div>
-      </div>
-      <div class="btns rv">
+<div class="wrap">
+  <div class="rcard rv" id="results">
+    <h2><span class="en">Marketing for hospitals and clinics.</span><span class="vi">Marketing cho bệnh viện và phòng khám.</span></h2>
+    <div class="rgrid">
+      <div><b>+150%</b><h3><span class="en">RFA treatment campaign</span><span class="vi">Chiến dịch điều trị trĩ RFA</span></h3><p><span class="en">Service revenue in 3 months, Gia Dinh General Hospital.</span><span class="vi">Doanh thu dịch vụ sau 3 tháng, BV Đa khoa Gia Định.</span></p><a href="#y2025"><span class="en">See 2025 →</span><span class="vi">Xem năm 2025 →</span></a></div>
+      <div><b>6.5M</b><h3><span class="en">Story-led short video</span><span class="vi">Video ngắn kể chuyện</span></h3><p><span class="en">Views on one video, Tone of Health channel.</span><span class="vi">Lượt xem một video, kênh Tone of Health.</span></p><a href="#y2024"><span class="en">See 2024 →</span><span class="vi">Xem năm 2024 →</span></a></div>
+      <div><b>6</b><h3><span class="en">A new testing center</span><span class="vi">Trung tâm xét nghiệm mới</span></h3><p><span class="en">Channels set up at OneLab, with doctor-reviewed content.</span><span class="vi">Kênh xây dựng tại OneLab, nội dung có bác sĩ duyệt.</span></p><a href="#y2026"><span class="en">See 2026 →</span><span class="vi">Xem năm 2026 →</span></a></div>
+    </div>
+  </div>
+</div>
+
+<section class="about">
+  <div class="wrap about-grid">
+    <div class="rv">
+      <div class="eyebrow"><span class="en">About</span><span class="vi">Giới thiệu</span></div>
+      <h2><span class="en">Le Hong Phong</span><span class="vi">Lê Hồng Phong</span></h2>
+      <div class="role"><span class="en">Healthcare Marketing · Content &amp; Video</span><span class="vi">Marketing y tế · Nội dung &amp; Video</span></div>
+      <p class="lead"><span class="en">5+ years in healthcare marketing, from hospital SEO to doctor-led video and service campaigns. Now at OneLab, VMED Group.</span><span class="vi">Hơn 5 năm làm marketing y tế, từ SEO bệnh viện đến video bác sĩ và chiến dịch dịch vụ. Hiện làm tại OneLab, VMED Group.</span></p>
+      <div class="btns">
         <a href="#journey" class="btn dark"><span class="en">See my journey</span><span class="vi">Xem hành trình</span> ↓</a>
         <a href="mailto:lehongphonggx@gmail.com" class="btn line">Email</a>
         <a href="https://www.linkedin.com/in/lehongphongvn/" target="_blank" rel="noopener" class="btn line">LinkedIn</a>
       </div>
     </div>
-    <div class="hero-photo rv"><img src="../assets/portrait-hero.jpg" alt="Le Hong Phong" width="1000" height="1250"></div>
+    <div class="about-ph rv"><img src="../assets/portrait-hero.jpg" alt="Le Hong Phong" width="940" height="1175" loading="lazy"></div>
   </div>
-</header>
+</section>
 
 <!-- 30 SECONDS -->
-<section id="work" style="padding-top:20px">
+<section id="work">
   <div class="wrap">
-    <div class="rv"><div class="eyebrow"><span class="en">Selected work</span><span class="vi">Dự án tiêu biểu</span></div></div>
-    <div class="proj-grid">
-      <a class="proj rv" href="#y2025"><span class="yr">2025 · <span class="en">Gia Dinh General Hospital</span><span class="vi">BV Đa khoa Gia Định</span></span><h3><span class="en">RFA treatment campaign</span><span class="vi">Chiến dịch dịch vụ điều trị trĩ RFA</span></h3><b>+150%</b><span class="kpi"><span class="en">service revenue in 3 months</span><span class="vi">doanh thu dịch vụ sau 3 tháng</span></span><span class="go"><span class="en">See 2025 →</span><span class="vi">Xem năm 2025 →</span></span></a>
-      <a class="proj rv" href="#y2024"><span class="yr">2024 · TikTok</span><h3><span class="en">Story-led short video</span><span class="vi">Video ngắn kể chuyện</span></h3><b>6.5M</b><span class="kpi"><span class="en">views on one video (Tone of Health)</span><span class="vi">lượt xem một video (kênh Tone of Health)</span></span><span class="go"><span class="en">See 2024 →</span><span class="vi">Xem năm 2024 →</span></span></a>
-      <a class="proj rv" href="#y2026"><span class="yr">2026 · OneLab</span><h3><span class="en">Marketing for a new testing center</span><span class="vi">Marketing cho trung tâm xét nghiệm mới</span></h3><b>6</b><span class="kpi"><span class="en">channels set up, doctor-reviewed content</span><span class="vi">kênh được xây dựng, nội dung có bác sĩ duyệt</span></span><span class="go"><span class="en">See 2026 →</span><span class="vi">Xem năm 2026 →</span></span></a>
-    </div>
-
-    <div class="rv" style="margin-top:70px"><div class="eyebrow"><span class="en">Video · idea, script, shoot, on camera</span><span class="vi">Video · ý tưởng, kịch bản, quay dựng, diễn xuất</span></div></div>
+    <div class="rv"><div class="eyebrow"><span class="en">Video · idea, script, shoot, on camera</span><span class="vi">Video · ý tưởng, kịch bản, quay dựng, diễn xuất</span></div></div>
     <div class="reels">
       <a class="reel rv" href="https://www.facebook.com/reel/954553993537090" target="_blank" rel="noopener"><div class="im"><img src="../assets/reel-tamsoat.jpg" alt="Digestive cancer screening video" loading="lazy"><span class="play">▶</span></div><h4><span class="en">Digestive cancer screening</span><span class="vi">Tầm soát ung thư tiêu hoá</span></h4><p><span class="en">5.5K reactions</span><span class="vi">5,5K cảm xúc</span></p></a>
       <a class="reel rv" href="https://www.facebook.com/reel/4225789117656077" target="_blank" rel="noopener"><div class="im"><img src="../assets/reel-smile.jpg" alt="SMILE Pro vision correction video" loading="lazy"><span class="play">▶</span></div><h4><span class="en">SMILE Pro vision correction</span><span class="vi">Mổ cận SMILE Pro</span></h4><p><span class="en">924 reactions</span><span class="vi">924 cảm xúc</span></p></a>
@@ -367,7 +411,8 @@
   });
   // nav border
   var nav=document.getElementById('nav');
-  function onScroll(){nav.classList.toggle('scrolled',scrollY>20)}
+  var cv=document.getElementById('top');
+  function onScroll(){var card=document.getElementById('results'); var past=scrollY>card.getBoundingClientRect().top+scrollY-70; nav.classList.toggle('dark',!past); nav.classList.toggle('scrolled',past)}
   addEventListener('scroll',onScroll,{passive:true}); onScroll();
 
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
