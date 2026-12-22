@@ -11,445 +11,264 @@
 <meta property="og:url" content="https://lehongphong-marketing-vn.github.io/portfolio/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232F4A3F'/%3E%3Cpath d='M8 36h12l5-12 7 22 6-16 4 6h14' fill='none' stroke='%23F4F2EC' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<script>(function(){var l=new URLSearchParams(location.search).get('lang');try{if(!l)l=localStorage.getItem('lang')}catch(e){}if(l!=='vi')l='en';document.documentElement.lang=l})();</script>
+<script>(function(){var d=document.documentElement;d.className='js';var p=new URLSearchParams(location.search).get('lang');var s=null;try{s=localStorage.getItem('lang')}catch(e){}d.lang=(p==='vi'||(!p&&s==='vi'))?'vi':'en';})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2312343B'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12z' fill='%23fff'/%3E%3C/svg%3E">
 <style>
-  :root{
-    --bg:#F4F2EC; --card:#FBFAF6; --soft:#ECEAE2;
-    --ink:#1F2421; --muted:#5E655F; --dim:#868C86;
-    --line:rgba(31,36,33,.12); --line2:rgba(31,36,33,.22);
-    --accent:#2F4A3F; --accent2:#3E6052; --sage:#A8B5A2; --sageSoft:#DCE3DA; --beige:#C9B79C;
-    --r:28px;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:'Be Vietnam Pro',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased}
-  html[lang="en"] .vi, html[lang="vi"] .en{display:none !important}
-  img{max-width:100%;display:block}
-  a{color:inherit}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
-  .serif{font-family:'Lora',Georgia,serif}
-  .eyebrow{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:500}
-  h2.title{font-family:'Lora',Georgia,serif;font-weight:500;font-size:clamp(30px,4vw,46px);line-height:1.15;letter-spacing:-.01em;margin:12px 0 0}
+:root{
+  --wall:#EDF0EF; --wall2:#E2E7E5; --panel:#12343B; --panel2:#1A434B;
+  --ink:#0F1517; --muted:#55626A; --rule:rgba(15,21,23,.14);
+  --g:118px; --lw:6px; --lg:14px; --lx:22px; --pt:96px; --ph:84px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Barlow',system-ui,sans-serif;background:var(--wall);color:var(--ink);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+html[lang="en"] .vi, html[lang="vi"] .en{display:none !important}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid #2C6BD1;outline-offset:3px}
+.sg{font-family:'Barlow Condensed','Barlow',sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
 
-  /* nav */
-  nav{position:sticky;top:0;z-index:50;background:rgba(244,242,236,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
-  nav.scrolled{border-color:var(--line)}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:18px}
-  .brand{font-family:'Lora',serif;font-size:19px;font-weight:500;text-decoration:none;white-space:nowrap}
-  .links{display:flex;align-items:center;gap:24px}
-  .links a{text-decoration:none;font-size:14.5px;color:var(--muted);white-space:nowrap}
-  .links a:hover{color:var(--ink)}
-  .lang{display:flex;border:1px solid var(--line2);border-radius:999px;padding:3px}
-  .lang button{border:0;background:none;font:500 12px 'Be Vietnam Pro',sans-serif;color:var(--muted);padding:5px 10px;border-radius:999px;cursor:pointer}
-  html[lang="en"] .lang [data-l="en"],html[lang="vi"] .lang [data-l="vi"]{background:var(--accent);color:#fff}
+/* top bar */
+.top{position:sticky;top:0;z-index:40;background:var(--panel);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:22px;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:10px}
+.brand i{display:inline-grid;place-items:center;width:26px;height:26px;background:#fff;color:var(--panel);font-style:normal;font-weight:700;font-size:20px;line-height:1}
+.links{display:flex;align-items:center;gap:22px}
+.links a{text-decoration:none;font-size:15px;color:rgba(255,255,255,.78);white-space:nowrap}
+.links a:hover{color:#fff}
+.lang{display:flex;border:1px solid rgba(255,255,255,.35)}
+.lang button{border:0;background:none;font:600 12.5px 'Barlow',sans-serif;color:rgba(255,255,255,.75);padding:5px 10px;cursor:pointer}
+html[lang="en"] .lang [data-l="en"],html[lang="vi"] .lang [data-l="vi"]{background:#fff;color:var(--panel)}
 
-  /* buttons */
-  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:500;font-size:14.5px;text-decoration:none;transition:transform .2s,background .2s}
-  .btn.dark{background:var(--accent);color:#fff}
-  .btn.dark:hover{background:var(--accent2);transform:translateY(-2px)}
-  .btn.line{border:1px solid var(--line2)}
-  .btn.line:hover{background:var(--card);transform:translateY(-2px)}
+/* lobby */
+.lobby{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);min-height:calc(100vh - 60px);background:var(--panel);color:#fff}
+.sign{padding:72px 56px 56px max(32px,calc((100vw - 1240px)/2 + 32px));display:flex;flex-direction:column}
+.sign .dept{display:inline-flex;align-self:flex-start;align-items:center;gap:10px;font-size:15px;color:rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.3);padding:5px 12px 5px 6px}
+.sign .dept i{width:22px;height:22px;display:grid;place-items:center;background:#fff;color:var(--panel);font-style:normal;font-weight:700;font-size:18px;line-height:1}
+.sign h1{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:clamp(68px,8.6vw,136px);line-height:.9;letter-spacing:-.01em;margin:26px 0 18px}
+.sign .lead{font-size:19px;line-height:1.5;color:rgba(255,255,255,.82);max-width:30ch}
+.dir{margin-top:auto;padding-top:48px}
+.dir h2{font-family:'Barlow Condensed',sans-serif;font-weight:500;font-size:17px;color:rgba(255,255,255,.6);padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.22)}
+.dir ul{list-style:none}
+.dir li a{display:grid;grid-template-columns:10px 64px minmax(0,1fr) minmax(0,1.4fr) 20px;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.12);text-decoration:none;transition:background .2s}
+.dir .chip{width:10px;height:34px;background:var(--c);transition:width .2s}
+.dir .yr{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:28px;line-height:1}
+.dir .pl{font-weight:600;font-size:16px}
+.dir .wh{font-size:15px;color:rgba(255,255,255,.7)}
+.dir .ar{font-size:18px;color:rgba(255,255,255,.55);text-align:right}
+.dir li a:hover{background:rgba(255,255,255,.05)}
+.dir li a:hover .ar{color:#fff}
+.lobby-ph{position:relative;overflow:hidden;background:#20373c}
+.lobby-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.lobby-ph figcaption{position:absolute;left:0;bottom:28px;background:#fff;color:var(--ink);font-size:14px;padding:8px 14px 8px 12px;border-left:6px solid #009B93}
 
-  /* hero */
-  .hero{padding:44px 0 90px}
-  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
-  .hero h1{font-family:'Lora',serif;font-weight:500;font-size:clamp(48px,6.6vw,86px);line-height:1.02;letter-spacing:-.02em;margin:18px 0 14px}
-  .hero .role{font-size:17px;color:var(--accent);font-weight:500}
-  .hero .lead{font-size:18px;color:var(--muted);max-width:470px;margin:16px 0 34px}
-  .stats{display:flex;gap:36px;flex-wrap:wrap;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:30px;max-width:520px}
-  .stats b{font-family:'Lora',serif;font-weight:500;font-size:34px;color:var(--accent);display:block;line-height:1.1}
-  .stats span{font-size:13px;color:var(--muted)}
-  .btns{display:flex;gap:10px;flex-wrap:wrap}
-  .hero-photo{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--soft)}
-  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+/* corridor */
+.corridor{position:relative;padding-top:80px}
+.hint{display:flex;align-items:center;gap:16px;padding-left:var(--g);font-size:16px;color:var(--muted);height:56px}
+.hint b{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:24px;color:var(--ink)}
+.hint-floor{position:absolute;left:0;top:80px;height:56px;width:var(--g)}
+.zone{position:relative;padding:var(--pt) 0 110px var(--g)}
+.floor{position:absolute;left:0;top:0;bottom:0;width:var(--g);pointer-events:none}
+.ln{position:absolute;background:var(--lc);left:calc(var(--lx) + var(--x) * var(--lg))}
+.ln.pass{top:0;bottom:0;width:var(--lw)}
+.ln.turn{top:0;height:calc(var(--pt) + var(--ph)/2 + var(--lw)/2);width:var(--lw)}
+.ln.arm{top:calc(var(--pt) + var(--ph)/2 - var(--lw)/2);height:var(--lw);right:0;width:auto}
+.js .ln{transform-origin:top;transform:scaleY(0);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.js .ln.arm{transform-origin:left;transform:scaleX(0);transition-delay:.55s}
+.js .zone.on .ln,.js .hint.on ~ .hint-floor .ln{transform:none}
 
+.plaque{display:inline-flex;align-items:stretch;height:var(--ph);background:var(--panel);color:#fff;max-width:100%}
+.plaque .num{display:grid;place-items:center;padding:0 22px;background:var(--c);font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:46px;line-height:1}
+.plaque .pl-t{display:flex;flex-direction:column;justify-content:center;padding:0 26px 0 20px;min-width:0}
+.plaque .pt{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:28px;line-height:1.05;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.plaque .ps{font-size:14.5px;color:rgba(255,255,255,.72);white-space:nowrap;margin-top:3px}
 
-  /* cover hero (Parable-style) */
-  nav{position:fixed;left:0;right:0}
-  nav.dark{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
-  nav.dark .brand{color:#fff}
-  nav.dark .links a{color:rgba(255,255,255,.82)}
-  nav.dark .links a:hover{color:#fff}
-  nav.dark .lang{border-color:rgba(255,255,255,.4)}
-  nav.dark .lang button{color:rgba(255,255,255,.8)}
-  html[lang="en"] nav.dark .lang [data-l="en"],html[lang="vi"] nav.dark .lang [data-l="vi"]{background:#fff;color:var(--ink)}
-  .links a.cta{background:var(--accent);color:#fff;border-radius:999px;padding:7px 16px}
-  nav.dark .links a.cta{background:#fff;color:var(--ink)}
-  .cv{position:relative;min-height:min(94vh,860px);background:#181a19 url(../assets/hero-cover.jpg) 18% center/cover no-repeat;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:130px 24px 230px}
-  .cv::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,0) 28%);pointer-events:none}
-  .cv-in{position:relative;max-width:760px}
-  .cv .pill{display:inline-block;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:5px 15px;font-size:12.5px;letter-spacing:.04em;color:rgba(255,255,255,.9)}
-  .cv h1{font-family:'Lora',serif;font-weight:500;font-size:clamp(56px,8.4vw,116px);line-height:1;letter-spacing:-.02em;margin:22px 0 24px}
-  .cv p{max-width:540px;margin:0 auto;font-size:16.5px;color:rgba(255,255,255,.8)}
-  .rcard{position:relative;z-index:2;margin-top:-160px;background:var(--card);border-radius:26px;padding:64px 56px 56px;text-align:center;box-shadow:0 30px 60px -40px rgba(0,0,0,.35)}
-  .rcard h2{font-family:'Lora',serif;font-weight:500;font-size:clamp(26px,3vw,36px);line-height:1.25;max-width:560px;margin:0 auto}
-  .rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:46px}
-  .rgrid b{font-family:'Lora',serif;font-weight:500;font-size:42px;line-height:1;color:var(--accent);display:block}
-  .rgrid h3{font-family:'Lora',serif;font-weight:500;font-size:19px;margin:16px 0 8px}
-  .rgrid p{font-size:14.5px;color:var(--muted);max-width:280px;margin:0 auto}
-  .rgrid a{display:inline-block;margin-top:16px;font-size:13.5px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line2);padding-bottom:3px}
-  .rgrid a:hover{border-color:var(--accent);color:var(--accent)}
-  .about{padding:110px 0 30px}
-  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-  .about h2{font-family:'Lora',serif;font-weight:500;font-size:clamp(30px,3.6vw,42px);line-height:1.15;margin:14px 0 10px}
-  .about .role{font-size:16px;color:var(--accent);font-weight:500}
-  .about p.lead{font-size:17px;color:var(--muted);max-width:460px;margin:16px 0 30px}
-  .about-ph{border-radius:200px 28px 28px 28px;overflow:hidden;aspect-ratio:4/5;background:var(--soft);max-height:640px}
-  .about-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
-  @media (max-width:860px){.rgrid{grid-template-columns:1fr;gap:34px}.about-grid{grid-template-columns:1fr;gap:40px}.about-ph{max-width:460px;border-radius:140px 24px 24px 24px}}
-  @media (max-width:640px){
-    .cv{background-image:url(../assets/hero-cover-m.jpg);background-size:100% auto;background-position:top center;align-items:flex-end;min-height:680px;padding:120px 20px 150px}
-    .cv h1{font-size:54px;margin:16px 0 16px}
-    .cv p{font-size:15.5px}
-    .rcard{margin-top:-100px;padding:44px 24px 40px;border-radius:22px}
-    .about{padding:80px 0 10px}
-    .links a.cta{padding:6px 12px}
-  }
+.room{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;margin-top:44px;padding-right:32px;max-width:1240px}
+.room.solo{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.room h3{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:clamp(30px,3.2vw,42px);line-height:1.05}
+.room .role{margin-top:8px;font-weight:600;color:var(--c)}
+.room p.d{margin-top:16px;max-width:52ch;color:#253136}
+.kpi{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:28px;padding-top:20px;border-top:2px solid var(--ink)}
+.kpi dt{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:52px;line-height:1;color:var(--c)}
+.kpi dd{font-size:14px;color:var(--muted);margin-top:4px;max-width:18ch}
+.media{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-content:start;min-width:0}
+.room > div{min-width:0}
+.media.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.media.phone{grid-template-columns:minmax(0,1fr) minmax(0,1fr);max-width:520px}
+.ph{position:relative;display:flex;flex-direction:column}
+.ph img{width:100%;flex:1;min-height:0;object-fit:cover;background:var(--wall2)}
+.ph.wide{aspect-ratio:3/2}
+.ph.tall{aspect-ratio:4/5}
+.ph.sq{aspect-ratio:1/1}
+.ph.scr{aspect-ratio:9/16}
+.ph figcaption{position:relative;margin-top:10px;font-size:14px;color:var(--muted);padding-left:12px;border-left:4px solid var(--c);line-height:1.45}
+.ph figcaption a{color:var(--ink);font-weight:600}
+.sub{grid-column:1/-1;margin-top:26px}
+.sub h4{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:24px;display:flex;align-items:center;gap:12px}
+.sub h4::before{content:"";width:18px;height:18px;background:var(--c)}
+.sub p{font-size:15px;color:var(--muted);margin-top:4px}
+.reels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:20px}
+.reel{text-decoration:none}
+.rim{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:var(--wall2)}
+.rim img{width:100%;height:100%;object-fit:cover}
+.play{position:absolute;left:0;bottom:0;width:44px;height:44px;display:grid;place-items:center;background:var(--c);color:#fff;font-size:13px}
+.rt{display:block;font-weight:600;margin-top:10px;line-height:1.3}
+.rm{display:block;font-size:14px;color:var(--muted)}
+.reel:hover .rt{text-decoration:underline}
 
-  /* projects (30s) */
-  section{padding:90px 0}
-  .proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
-  .proj{background:var(--card);border-radius:24px;padding:30px 28px;text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:250px;transition:transform .25s}
-  .proj:hover{transform:translateY(-4px)}
-  .proj .yr{font-size:12.5px;letter-spacing:.14em;color:var(--dim)}
-  .proj b{font-family:'Lora',serif;font-weight:500;font-size:46px;line-height:1;color:var(--accent);margin-top:auto}
-  .proj .kpi{font-size:13.5px;color:var(--muted)}
-  .proj h3{font-size:18px;font-weight:600;line-height:1.35}
-  .proj .go{font-size:13.5px;color:var(--accent);font-weight:500;border-top:1px solid var(--line);padding-top:12px;margin-top:6px}
+/* service board */
+.board{padding:40px 0 100px}
+.board .inner{background:var(--panel);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:48px;padding:52px 56px}
+.board h2{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:44px;line-height:1}
+.board .bl{font-size:15px;color:rgba(255,255,255,.65);margin-top:10px;max-width:26ch}
+.board h3{font-family:'Barlow Condensed',sans-serif;font-weight:500;font-size:17px;color:rgba(255,255,255,.6);border-bottom:1px solid rgba(255,255,255,.22);padding-bottom:8px}
+.board ul{list-style:none;columns:2;column-gap:40px;margin-top:6px}
+.board li{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.1);break-inside:avoid;font-size:16px}
+.board .cols{display:grid;grid-template-columns:2fr 1fr;gap:40px}
+.board .cols > div:last-child ul{columns:1}
 
-  /* reels */
-  .reels{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
-  .reel{text-decoration:none;display:block}
-  .reel .im{position:relative;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:var(--soft)}
-  .reel img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
-  .reel:hover img{transform:scale(1.04)}
-  .reel .play{position:absolute;right:14px;bottom:14px;width:42px;height:42px;border-radius:50%;background:rgba(251,250,246,.92);color:var(--accent);display:grid;place-items:center;font-size:13px}
-  .reel h4{font-size:15px;font-weight:500;margin-top:12px;line-height:1.35}
-  .reel p{font-size:13px;color:var(--muted)}
+/* reception */
+.reception{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:#fff;margin-bottom:0}
+.reception .rp{position:relative;min-height:520px;background:var(--wall2)}
+.reception .rp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.reception .rc{padding:80px 64px;display:flex;flex-direction:column;justify-content:center}
+.reception .dept{display:inline-flex;align-self:flex-start;align-items:center;gap:10px;font-size:15px;color:var(--muted);border:1px solid var(--rule);padding:5px 12px 5px 6px}
+.reception .dept i{width:22px;height:22px;display:grid;place-items:center;background:var(--panel);color:#fff;font-style:normal;font-weight:700;font-size:15px}
+.reception h2{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:clamp(40px,4.6vw,64px);line-height:.98;margin:22px 0 22px;max-width:14ch}
+.reception .mail{font-size:22px;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:3px solid #009B93;align-self:flex-start;padding-bottom:2px}
+.reception .alt{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;padding:12px 20px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid var(--panel)}
+.btn.f{background:var(--panel);color:#fff}
+.btn:hover{background:var(--panel2);color:#fff;border-color:var(--panel2)}
+footer{background:var(--panel);color:rgba(255,255,255,.6);font-size:14px;padding:22px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:rgba(255,255,255,.85)}
 
-  /* journey (3 min) */
-  .journey{background:var(--card);border-radius:40px;margin:0 16px;padding:100px 0}
-  .j-grid{display:grid;grid-template-columns:260px 1fr;gap:60px;margin-top:50px}
-  .j-side{position:sticky;top:110px;align-self:start}
-  .j-year{font-family:'Lora',serif;font-weight:500;font-size:96px;line-height:1;color:var(--accent);transition:opacity .25s}
-  .j-org{margin-top:12px;font-size:14px;color:var(--muted);min-height:44px}
-  .j-bar{margin-top:26px;height:3px;background:var(--line);border-radius:2px;overflow:hidden}
-  .j-bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
-  .j-years{display:flex;gap:12px;margin-top:14px;font-size:12.5px;color:var(--dim)}
-  .j-years span.on{color:var(--accent);font-weight:600}
-  .y{padding:0 0 110px;opacity:.25;transform:translateY(40px);transition:opacity .7s ease,transform .7s ease}
-  .y.in{opacity:1;transform:none}
-  .y:last-child{padding-bottom:0}
-  .y .tag{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:var(--sageSoft);border-radius:999px;padding:4px 12px}
-  .y h3{font-family:'Lora',serif;font-weight:500;font-size:clamp(26px,3vw,34px);line-height:1.2;margin:14px 0 4px}
-  .y .org{color:var(--muted);font-size:15px}
-  .y p.d{margin-top:14px;color:var(--ink);max-width:620px}
-  .kpis{display:flex;gap:30px;flex-wrap:wrap;margin-top:20px}
-  .kpis b{font-family:'Lora',serif;font-weight:500;font-size:30px;color:var(--accent);display:block;line-height:1.1}
-  .kpis span{font-size:12.5px;color:var(--muted)}
-  .y .media{display:grid;gap:14px;margin-top:26px}
-  .y .media.two{grid-template-columns:1fr 1fr}
-  .y .media.one{grid-template-columns:1fr}
-  .y figure{border-radius:22px;overflow:hidden;background:var(--soft)}
-  .y figure img{width:100%;height:100%;object-fit:cover}
-  .y figcaption{font-size:12.5px;color:var(--dim);margin-top:8px}
-  .ph{border-radius:22px;overflow:hidden}
-  .ph.tall{aspect-ratio:4/5}
-  .ph.wide{aspect-ratio:16/10}
-  .ph.sq{aspect-ratio:1/1}
-  .ph img{width:100%;height:100%;object-fit:cover}
-  .note{margin-top:22px;padding:18px 20px;border-radius:18px;background:var(--bg);font-size:14.5px;color:var(--muted);max-width:620px}
-  .note b{color:var(--ink);font-weight:600}
-  .note a{color:var(--accent);font-weight:500}
+@media (prefers-reduced-motion:reduce){.js .ln{transform:none !important;transition:none}html{scroll-behavior:auto}}
 
-  /* skills */
-  .sk-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
-  .sk{background:var(--card);border-radius:24px;padding:28px}
-  .sk h4{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:14px}
-  .chips{display:flex;flex-wrap:wrap;gap:8px}
-  .chip{font-size:14px;padding:7px 14px;border-radius:999px;border:1px solid var(--line2);background:var(--bg)}
-  .edu{margin-top:18px;font-size:14.5px;color:var(--muted)}
-  .edu b{color:var(--ink);font-weight:600}
-
-  /* contact */
-  .contact{text-align:center;padding:110px 0 120px}
-  .contact img{width:140px;height:175px;object-fit:cover;object-position:50% 12%;border-radius:22px;margin:0 auto 26px}
-  .contact h2{font-family:'Lora',serif;font-weight:500;font-size:clamp(30px,4vw,44px);line-height:1.2}
-  .contact .mail{display:inline-block;margin-top:18px;font-size:19px;color:var(--accent);text-decoration:none;border-bottom:1px solid var(--sage)}
-  .contact .btns{justify-content:center;margin-top:26px}
-  footer{border-top:1px solid var(--line);padding:26px 0;font-size:13.5px;color:var(--dim)}
-  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-
-  /* reveal */
-  .rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
-  .rv.in{opacity:1;transform:none}
-  @media (prefers-reduced-motion:reduce){.rv,.y{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-
-  @media (max-width:980px){
-    .hero-grid{grid-template-columns:1fr;gap:36px}
-    .hero-photo{max-width:440px}
-    .proj-grid{grid-template-columns:1fr}
-    .proj{min-height:0}
-    .reels{grid-template-columns:repeat(2,1fr)}
-    .j-grid{grid-template-columns:1fr;gap:0}
-    .j-side{top:66px;z-index:5;background:var(--card);padding:14px 0 12px;margin-bottom:24px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:18px}
-    .j-year{font-size:44px}
-    .j-org{margin:0;min-height:0;font-size:13px}
-    .j-bar,.j-years{display:none}
-    .sk-grid{grid-template-columns:1fr}
-  }
-  @media (max-width:640px){
-    body{font-size:16px}
-    .wrap{padding:0 20px}
-    section{padding:70px 0}
-    .links{gap:12px}
-    .links a{font-size:13.5px}
-    .brand{font-size:17px}
-    .links a.m-hide{display:none}
-    .stats{gap:24px}
-    .stats b{font-size:28px}
-    .journey{margin:0 8px;border-radius:28px;padding:70px 0}
-    .y{padding-bottom:80px}
-    .y .media.two{grid-template-columns:1fr}
-  }
+@media (max-width:1020px){
+  .lobby{grid-template-columns:1fr}
+  .lobby-ph{min-height:62vh;order:-1}
+  .sign{padding:44px 32px 40px}
+  .room,.room.solo{grid-template-columns:minmax(0,1fr);gap:34px}
+  .board .inner{grid-template-columns:1fr;padding:44px 32px}
+  .reception{grid-template-columns:1fr}
+  .reception .rp{min-height:420px}
+  .reception .rc{padding:56px 32px}
+}
+@media (max-width:720px){
+  :root{--g:58px;--lw:4px;--lg:7px;--lx:8px;--pt:72px;--ph:70px}
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  .links{gap:14px}
+  .links .m-hide{display:none}
+  .brand span.full{display:none}
+  .lobby-ph{min-height:56vh}
+  .sign{padding:36px 20px 32px}
+  .sign h1{font-size:64px}
+  .sign .lead{font-size:17px}
+  .dir li a{grid-template-columns:8px 50px minmax(0,1fr) 16px;gap:12px}
+  .dir .wh{display:none}
+  .dir .yr{font-size:24px}
+  .corridor{padding-top:56px}
+  .hint{font-size:14px}
+  .hint b{font-size:20px}
+  .hint-floor{top:56px}
+  .zone{padding-bottom:80px}
+  .room{padding-right:20px;margin-top:32px}
+  .plaque .num{padding:0 14px;font-size:34px}
+  .plaque .pl-t{padding:0 14px}
+  .plaque .pt{font-size:22px}
+  .plaque .ps{font-size:13px;white-space:normal;line-height:1.25}
+  .kpi dt{font-size:42px}
+  .media.two{grid-template-columns:minmax(0,1fr)}
+  .reels{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .board{padding:20px 0 70px}
+  .board .inner{padding:36px 22px}
+  .board ul,.board .cols{columns:1;grid-template-columns:1fr}
+  .reception .rc{padding:48px 20px}
+}
 </style>
 </head>
 <body>
 
-<nav id="nav" class="dark">
+<header class="top">
   <div class="wrap">
-    <a href="#top" class="brand"><span class="en">Le Hong Phong</span><span class="vi">Lê Hồng Phong</span></a>
-    <div class="links">
-      <a href="#results" class="m-hide"><span class="en">Work</span><span class="vi">Dự án</span></a>
-      <a href="#journey"><span class="en">Journey</span><span class="vi">Hành trình</span></a>
-      <a href="#contact" class="cta"><span class="en">Contact</span><span class="vi">Liên hệ</span></a>
+    <a href="#top" class="brand"><i aria-hidden="true">+</i><span class="en">Le Hong Phong</span><span class="vi">Lê Hồng Phong</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#directory" class="m-hide"><span class="en">Directory</span><span class="vi">Chỉ dẫn</span></a>
+      <a href="../blog/" class="m-hide"><span class="en">Articles</span><span class="vi">Bài viết</span></a>
+      <a href="../resources/" class="m-hide"><span class="en">Resources</span><span class="vi">Tài nguyên</span></a>
+      <a href="#reception"><span class="en">Contact</span><span class="vi">Liên hệ</span></a>
       <div class="lang" role="group" aria-label="Language"><button data-l="en" type="button">EN</button><button data-l="vi" type="button">VI</button></div>
-    </div>
-  </div>
-</nav>
-
-<!-- 3 SECONDS -->
-<header class="cv" id="top">
-  <div class="cv-in">
-    <span class="pill">Healthcare Storytelling</span>
-    <h1><span class="en">Le Hong<br>Phong</span><span class="vi">Lê Hồng<br>Phong</span></h1>
-    <p><span class="en">Healthcare marketing · Content &amp; video. Made with doctors, told through real stories.</span><span class="vi">Marketing y tế · Nội dung &amp; Video. Làm cùng bác sĩ, kể bằng những câu chuyện thật.</span></p>
+    </nav>
   </div>
 </header>
 
-<div class="wrap">
-  <div class="rcard rv" id="results">
-    <h2><span class="en">Marketing for hospitals and clinics.</span><span class="vi">Marketing cho bệnh viện và phòng khám.</span></h2>
-    <div class="rgrid">
-      <div><b>+150%</b><h3><span class="en">RFA treatment campaign</span><span class="vi">Chiến dịch điều trị trĩ RFA</span></h3><p><span class="en">Service revenue in 3 months, Gia Dinh General Hospital.</span><span class="vi">Doanh thu dịch vụ sau 3 tháng, BV Đa khoa Gia Định.</span></p><a href="#y2025"><span class="en">See 2025 →</span><span class="vi">Xem năm 2025 →</span></a></div>
-      <div><b>6.5M</b><h3><span class="en">Story-led short video</span><span class="vi">Video ngắn kể chuyện</span></h3><p><span class="en">Views on one video, Tone of Health channel.</span><span class="vi">Lượt xem một video, kênh Tone of Health.</span></p><a href="#y2024"><span class="en">See 2024 →</span><span class="vi">Xem năm 2024 →</span></a></div>
-      <div><b>6</b><h3><span class="en">A new testing center</span><span class="vi">Trung tâm xét nghiệm mới</span></h3><p><span class="en">Channels set up at OneLab, with doctor-reviewed content.</span><span class="vi">Kênh xây dựng tại OneLab, nội dung có bác sĩ duyệt.</span></p><a href="#y2026"><span class="en">See 2026 →</span><span class="vi">Xem năm 2026 →</span></a></div>
+<section class="lobby" id="top">
+  <div class="sign">
+    <span class="dept"><i aria-hidden="true">+</i><span class="en">Healthcare marketing</span><span class="vi">Marketing y tế</span></span>
+    <h1 class="sg"><span class="en">Le Hong<br>Phong</span><span class="vi">Lê Hồng<br>Phong</span></h1>
+    <p class="lead"><span class="en">Content and video for hospitals and clinics. Made with doctors, told through real stories.</span><span class="vi">Nội dung và video cho bệnh viện, phòng khám. Làm cùng bác sĩ, kể bằng câu chuyện thật.</span></p>
+    <div class="dir" id="directory">
+      <h2><span class="en">Directory</span><span class="vi">Bảng chỉ dẫn</span></h2>
+      <ul><li><a href="#z2026" style="--c:#009B93"><span class="chip" aria-hidden="true"></span><span class="yr">2026</span><span class="pl"><span class="en">OneLab</span><span class="vi">OneLab</span></span><span class="wh"><span class="en">A new testing center: channels and content</span><span class="vi">Trung tâm xét nghiệm mới: kênh và nội dung</span></span><span class="ar" aria-hidden="true">↓</span></a></li><li><a href="#z2025" style="--c:#2C6BD1"><span class="chip" aria-hidden="true"></span><span class="yr">2025</span><span class="pl"><span class="en">Gia Dinh Hospital</span><span class="vi">BV Gia Định</span></span><span class="wh"><span class="en">RFA campaign, +150% revenue</span><span class="vi">Chiến dịch RFA, +150% doanh thu</span></span><span class="ar" aria-hidden="true">↓</span></a></li><li><a href="#z2024" style="--c:#E0503A"><span class="chip" aria-hidden="true"></span><span class="yr">2024</span><span class="pl"><span class="en">Gia Dinh Hospital</span><span class="vi">BV Gia Định</span></span><span class="wh"><span class="en">Story-led video, 6.5M views</span><span class="vi">Video kể chuyện, 6,5 triệu lượt xem</span></span><span class="ar" aria-hidden="true">↓</span></a></li><li><a href="#z2022" style="--c:#EBA21B"><span class="chip" aria-hidden="true"></span><span class="yr">2022</span><span class="pl"><span class="en">Hoang Long Medical</span><span class="vi">Hoàng Long Medical</span></span><span class="wh"><span class="en">Campaigns for 100+ clinics</span><span class="vi">Chiến dịch cho hơn 100 phòng khám</span></span><span class="ar" aria-hidden="true">↓</span></a></li><li><a href="#z2021" style="--c:#7A5BC2"><span class="chip" aria-hidden="true"></span><span class="yr">2021</span><span class="pl"><span class="en">Tam Anh Hospital</span><span class="vi">BV Tâm Anh</span></span><span class="wh"><span class="en">First step: hospital SEO</span><span class="vi">Bước đầu: SEO bệnh viện</span></span><span class="ar" aria-hidden="true">↓</span></a></li></ul>
     </div>
   </div>
-</div>
-
-<section class="about">
-  <div class="wrap about-grid">
-    <div class="rv">
-      <div class="eyebrow"><span class="en">About</span><span class="vi">Giới thiệu</span></div>
-      <h2><span class="en">Le Hong Phong</span><span class="vi">Lê Hồng Phong</span></h2>
-      <div class="role"><span class="en">Healthcare Marketing · Content &amp; Video</span><span class="vi">Marketing y tế · Nội dung &amp; Video</span></div>
-      <p class="lead"><span class="en">5+ years in healthcare marketing, from hospital SEO to doctor-led video and service campaigns. Now at OneLab, VMED Group.</span><span class="vi">Hơn 5 năm làm marketing y tế, từ SEO bệnh viện đến video bác sĩ và chiến dịch dịch vụ. Hiện làm tại OneLab, VMED Group.</span></p>
-      <div class="btns">
-        <a href="#journey" class="btn dark"><span class="en">See my journey</span><span class="vi">Xem hành trình</span> ↓</a>
-        <a href="mailto:lehongphonggx@gmail.com" class="btn line">Email</a>
-        <a href="https://www.linkedin.com/in/lehongphongvn/" target="_blank" rel="noopener" class="btn line">LinkedIn</a>
-      </div>
-    </div>
-    <div class="about-ph rv"><img src="../assets/portrait-hero.jpg" alt="Le Hong Phong" width="940" height="1175" loading="lazy"></div>
-  </div>
+  <figure class="lobby-ph"><img src="../assets/at-work.jpg" alt="Phong at his desk in a hospital office" width="1600" height="1067">
+    <figcaption><span class="en">Marketing office, Gia Dinh General Hospital</span><span class="vi">Phòng Marketing, BV Đa khoa Gia Định</span></figcaption></figure>
 </section>
 
-<!-- 30 SECONDS -->
-<section id="work">
-  <div class="wrap">
-    <div class="rv"><div class="eyebrow"><span class="en">Video · idea, script, shoot, on camera</span><span class="vi">Video · ý tưởng, kịch bản, quay dựng, diễn xuất</span></div></div>
-    <div class="reels">
-      <a class="reel rv" href="https://www.facebook.com/reel/954553993537090" target="_blank" rel="noopener"><div class="im"><img src="../assets/reel-tamsoat.jpg" alt="Digestive cancer screening video" loading="lazy"><span class="play">▶</span></div><h4><span class="en">Digestive cancer screening</span><span class="vi">Tầm soát ung thư tiêu hoá</span></h4><p><span class="en">5.5K reactions</span><span class="vi">5,5K cảm xúc</span></p></a>
-      <a class="reel rv" href="https://www.facebook.com/reel/4225789117656077" target="_blank" rel="noopener"><div class="im"><img src="../assets/reel-smile.jpg" alt="SMILE Pro vision correction video" loading="lazy"><span class="play">▶</span></div><h4><span class="en">SMILE Pro vision correction</span><span class="vi">Mổ cận SMILE Pro</span></h4><p><span class="en">924 reactions</span><span class="vi">924 cảm xúc</span></p></a>
-      <a class="reel rv" href="https://www.facebook.com/reel/558379813855063" target="_blank" rel="noopener"><div class="im"><img src="../assets/reel-xoacan.jpg" alt="Eye exam before surgery video" loading="lazy"><span class="play">▶</span></div><h4><span class="en">Pre-surgery eye exam</span><span class="vi">Khám chuyên sâu xoá cận</span></h4><p><span class="en">269 reactions</span><span class="vi">269 cảm xúc</span></p></a>
-      <a class="reel rv" href="https://www.facebook.com/reel/675778308443037" target="_blank" rel="noopener"><div class="im"><img src="../assets/reel-xoang.jpg" alt="Sinus rinsing video, presented by Phong" loading="lazy"><span class="play">▶</span></div><h4><span class="en">Sinus rinsing</span><span class="vi">Rửa mũi xoang</span></h4><p><span class="en">On-camera host</span><span class="vi">Dẫn dắt trước ống kính</span></p></a>
+<main class="corridor">
+  <p class="hint"><b><span class="en">Follow the floor lines</span><span class="vi">Đi theo vạch màu</span></b><span class="en">Each line leads to one year, newest first.</span><span class="vi">Mỗi vạch dẫn tới một năm, gần nhất trước.</span></p>
+  <div class="hint-floor" aria-hidden="true"><i class="ln pass" style="--x:4;--lc:#009B93"></i><i class="ln pass" style="--x:3;--lc:#2C6BD1"></i><i class="ln pass" style="--x:2;--lc:#E0503A"></i><i class="ln pass" style="--x:1;--lc:#EBA21B"></i><i class="ln pass" style="--x:0;--lc:#7A5BC2"></i></div>
+  <section class="zone" id="z2026" style="--c:#009B93"><div class="floor" aria-hidden="true"><i class="ln turn" style="--x:4;--lc:#009B93"></i><i class="ln arm" style="--x:4;--lc:#009B93"></i><i class="ln pass" style="--x:3;--lc:#2C6BD1"></i><i class="ln pass" style="--x:2;--lc:#E0503A"></i><i class="ln pass" style="--x:1;--lc:#EBA21B"></i><i class="ln pass" style="--x:0;--lc:#7A5BC2"></i></div><div class="plaque"><span class="num">2026</span><div class="pl-t"><strong class="pt"><span class="en">OneLab wing</span><span class="vi">Khu OneLab</span></strong><small class="ps"><span class="en">VMED Group, 08/2026 to now</span><span class="vi">VMED Group, 08/2026 đến nay</span></small></div></div><div class="room"><div><h3><span class="en">Marketing for a new testing center</span><span class="vi">Marketing cho một trung tâm xét nghiệm mới</span></h3><div class="role">Marketing</div><p class="d"><span class="en">Setting up channels, a weekly content rhythm, doctor review before anything goes out, and a report every Monday.</span><span class="vi">Dựng kênh, nhịp nội dung hàng tuần, bác sĩ duyệt trước khi đăng, và báo cáo mỗi thứ Hai.</span></p><dl class="kpi"><div><dt>6</dt><dd><span class="en">channels</span><span class="vi">kênh</span></dd></div><div><dt>~10</dt><dd><span class="en">pieces a week</span><span class="vi">nội dung mỗi tuần</span></dd></div></dl></div><div class="media"><figure class="ph wide"><img src="../assets/event-mc.jpg" alt="Phong hosting a scientific seminar" loading="lazy" style="object-position:68% 50%"><figcaption><span class="en">08/2026. Hosting the seminar on routine pathology, the foundation of precision medicine.</span><span class="vi">08/2026. Dẫn chương trình hội thảo Giải phẫu bệnh thường quy, nền tảng cho y học chính xác.</span></figcaption></figure></div></div></section><section class="zone" id="z2025" style="--c:#2C6BD1"><div class="floor" aria-hidden="true"><i class="ln turn" style="--x:3;--lc:#2C6BD1"></i><i class="ln arm" style="--x:3;--lc:#2C6BD1"></i><i class="ln pass" style="--x:2;--lc:#E0503A"></i><i class="ln pass" style="--x:1;--lc:#EBA21B"></i><i class="ln pass" style="--x:0;--lc:#7A5BC2"></i></div><div class="plaque"><span class="num">2025</span><div class="pl-t"><strong class="pt"><span class="en">Gia Dinh General Hospital</span><span class="vi">BV Đa khoa Gia Định</span></strong><small class="ps"><span class="en">Integrated campaign, 2025</span><span class="vi">Chiến dịch tích hợp, 2025</span></small></div></div><div class="room"><div><h3><span class="en">RFA hemorrhoid treatment</span><span class="vi">Dịch vụ điều trị trĩ RFA</span></h3><div class="role"><span class="en">Campaign lead</span><span class="vi">Phụ trách chiến dịch</span></div><p class="d"><span class="en">One message for patients who put off care: no surgery, fast recovery. Doctor-led videos, ads, SEO and a landing page, tracked every week down to revenue.</span><span class="vi">Một thông điệp cho người bệnh ngại khám: không phẫu thuật, hồi phục nhanh. Video bác sĩ, quảng cáo, SEO và landing page, theo dõi hàng tuần đến tận doanh thu.</span></p><dl class="kpi"><div><dt>+150%</dt><dd><span class="en">revenue vs. the 6 months before</span><span class="vi">doanh thu so với 6 tháng trước</span></dd></div><div><dt>75%</dt><dd><span class="en">admissions that paid</span><span class="vi">ca nhập viện đã thanh toán</span></dd></div><div><dt>38</dt><dd><span class="en">procedures in 3 months</span><span class="vi">ca trong 3 tháng</span></dd></div></dl></div><div class="media two"><figure class="ph tall"><img src="../assets/hospital-2025.jpg" alt="Phong in scrubs inside the hospital" loading="lazy" style="object-position:50% 35%"><figcaption><span class="en">In scrubs, on set inside the procedure area.</span><span class="vi">Mặc đồ phẫu thuật, quay ngay trong khu thủ thuật.</span></figcaption></figure><figure class="ph tall"><img src="../assets/rfa-banner.jpg" alt="RFA campaign key visual" loading="lazy" style="object-position:0% 0%"><figcaption><span class="en">Key visual: one doctor, one promise, 30 minutes.</span><span class="vi">Hình chính: một bác sĩ, một lời hứa, 30 phút.</span></figcaption></figure></div></div></section><section class="zone" id="z2024" style="--c:#E0503A"><div class="floor" aria-hidden="true"><i class="ln turn" style="--x:2;--lc:#E0503A"></i><i class="ln arm" style="--x:2;--lc:#E0503A"></i><i class="ln pass" style="--x:1;--lc:#EBA21B"></i><i class="ln pass" style="--x:0;--lc:#7A5BC2"></i></div><div class="plaque"><span class="num">2024</span><div class="pl-t"><strong class="pt"><span class="en">Gia Dinh General Hospital</span><span class="vi">BV Đa khoa Gia Định</span></strong><small class="ps"><span class="en">Growth Marketing Lead, 02/2024 to 07/2026</span><span class="vi">Growth Marketing Lead, 02/2024 đến 07/2026</span></small></div></div><div class="room"><div><h3><span class="en">Real moments, doctors on camera</span><span class="vi">Khoảnh khắc thật, bác sĩ lên hình</span></h3><div class="role"><span class="en">Idea, script, shoot, on camera</span><span class="vi">Ý tưởng, kịch bản, quay dựng, diễn xuất</span></div><p class="d"><span class="en">Marketing for Digestive, Surgery and Internal Medicine. I built short videos around what really happens in a hospital, and told them from the patient or family side.</span><span class="vi">Marketing cho Tiêu hoá, Ngoại và Nội khoa. Tôi làm video ngắn từ những gì thật sự diễn ra trong bệnh viện, kể từ phía người bệnh hoặc người nhà.</span></p><dl class="kpi"><div><dt>6.5M</dt><dd><span class="en">views, one video on Tone of Health</span><span class="vi">lượt xem một video, kênh Tone of Health</span></dd></div><div><dt>1.3M</dt><dd><span class="en">views, Hong Ha Clinic</span><span class="vi">lượt xem, PK Hồng Hà</span></dd></div><div><dt>574K</dt><dd><span class="en">views, Gia Dinh</span><span class="vi">lượt xem, Gia Định</span></dd></div></dl><div class="media phone" style="margin-top:34px"><figure class="ph scr"><img src="../assets/tt1-video.jpg" alt="Emergency corridor story video" loading="lazy" style="object-position:50% 0%"><figcaption><span class="en">The video: an emergency corridor, seen by a family.</span><span class="vi">Video: hành lang cấp cứu, qua mắt người nhà.</span></figcaption></figure><figure class="ph scr"><img src="../assets/tt1-stats.jpg" alt="TikTok analytics showing 6.5 million views" loading="lazy" style="object-position:50% 0%"><figcaption><span class="en">The analytics: 6,507,232 views.</span><span class="vi">Số liệu: 6.507.232 lượt xem.</span></figcaption></figure></div></div><div class="media"><figure class="ph tall"><img src="../assets/myanmar-heart.jpg" alt="With a family from Myanmar after their baby's heart surgery" loading="lazy" style="object-position:40% 45%"><figcaption><span class="en">11/2024. A 10-month-old from Myanmar, heart surgery at University Medical Center HCMC. The department asked me to tell the family's story, with their consent. </span><span class="vi">11/2024. Bé 10 tháng tuổi từ Myanmar, phẫu thuật tim tại BV Đại học Y Dược TP.HCM. Khoa nhờ tôi kể lại câu chuyện của gia đình, với sự đồng ý của họ. </span> <a href="https://www.facebook.com/reel/3283288068473403" target="_blank" rel="noopener"><span class="en">Watch the reel</span><span class="vi">Xem video</span></a></figcaption></figure></div><div class="sub"><h4><span class="en">Videos I wrote and appeared in</span><span class="vi">Video tôi viết và tham gia diễn</span></h4><p><span class="en">Each opens on Facebook.</span><span class="vi">Mỗi video mở trên Facebook.</span></p><div class="reels"><a class="reel" href="https://www.facebook.com/reel/954553993537090" target="_blank" rel="noopener"><span class="rim"><img src="../assets/reel-tamsoat.jpg" alt="Digestive cancer screening" loading="lazy"><span class="play" aria-hidden="true">▶</span></span><span class="rt"><span class="en">Digestive cancer screening</span><span class="vi">Tầm soát ung thư tiêu hoá</span></span><span class="rm"><span class="en">5.5K reactions</span><span class="vi">5,5K cảm xúc</span></span></a><a class="reel" href="https://www.facebook.com/reel/4225789117656077" target="_blank" rel="noopener"><span class="rim"><img src="../assets/reel-smile.jpg" alt="SMILE Pro vision correction" loading="lazy"><span class="play" aria-hidden="true">▶</span></span><span class="rt"><span class="en">SMILE Pro vision correction</span><span class="vi">Mổ cận SMILE Pro</span></span><span class="rm"><span class="en">924 reactions</span><span class="vi">924 cảm xúc</span></span></a><a class="reel" href="https://www.facebook.com/reel/558379813855063" target="_blank" rel="noopener"><span class="rim"><img src="../assets/reel-xoacan.jpg" alt="Pre-surgery eye exam" loading="lazy"><span class="play" aria-hidden="true">▶</span></span><span class="rt"><span class="en">Pre-surgery eye exam</span><span class="vi">Khám chuyên sâu xoá cận</span></span><span class="rm"><span class="en">269 reactions</span><span class="vi">269 cảm xúc</span></span></a><a class="reel" href="https://www.facebook.com/reel/675778308443037" target="_blank" rel="noopener"><span class="rim"><img src="../assets/reel-xoang.jpg" alt="Sinus rinsing, on camera" loading="lazy"><span class="play" aria-hidden="true">▶</span></span><span class="rt"><span class="en">Sinus rinsing, on camera</span><span class="vi">Rửa mũi xoang, tôi dẫn</span></span><span class="rm"><span class="en">Presenter</span><span class="vi">Người dẫn</span></span></a></div></div></div></section><section class="zone" id="z2022" style="--c:#EBA21B"><div class="floor" aria-hidden="true"><i class="ln turn" style="--x:1;--lc:#EBA21B"></i><i class="ln arm" style="--x:1;--lc:#EBA21B"></i><i class="ln pass" style="--x:0;--lc:#7A5BC2"></i></div><div class="plaque"><span class="num">2022</span><div class="pl-t"><strong class="pt"><span class="en">Hoang Long Medical</span><span class="vi">Hoàng Long Medical</span></strong><small class="ps"><span class="en">Marketing & Key Account, 02/2022 to 04/2023</span><span class="vi">Marketing & Key Account, 02/2022 đến 04/2023</span></small></div></div><div class="room solo"><div><h3><span class="en">Campaigns for a network of clinics</span><span class="vi">Chiến dịch cho một mạng lưới phòng khám</span></h3><p class="d"><span class="en">Monthly campaigns for clinics and doctors, timed to disease seasons and CME programs. Alongside it: performance ads for a mother and baby brand at OGF.</span><span class="vi">Chiến dịch hàng tháng cho phòng khám và bác sĩ, theo mùa bệnh và chương trình CME. Song song: quảng cáo cho ngành Mẹ và Bé tại OGF.</span></p></div><div><dl class="kpi"><div><dt>100+</dt><dd><span class="en">clinics and doctors</span><span class="vi">phòng khám và bác sĩ</span></dd></div></dl></div></div></section><section class="zone" id="z2021" style="--c:#7A5BC2"><div class="floor" aria-hidden="true"><i class="ln turn" style="--x:0;--lc:#7A5BC2"></i><i class="ln arm" style="--x:0;--lc:#7A5BC2"></i></div><div class="plaque"><span class="num">2021</span><div class="pl-t"><strong class="pt"><span class="en">Tam Anh General Hospital</span><span class="vi">BV Đa khoa Tâm Anh</span></strong><small class="ps"><span class="en">Digital Marketing Intern, 2021</span><span class="vi">Thực tập Digital Marketing, 2021</span></small></div></div><div class="room solo"><div><h3><span class="en">Where it started</span><span class="vi">Nơi bắt đầu</span></h3><p class="d"><span class="en">Keyword research and SEO articles for internal medicine, surgery and obstetrics. My first time writing about medicine for patients to read.</span><span class="vi">Nghiên cứu từ khoá và viết bài SEO cho nội, ngoại, sản. Lần đầu tôi viết về y khoa cho người bệnh đọc.</span></p></div><div><p class="d" style="margin-top:0"><span class="en">B.A. Marketing Communications, University of Finance and Marketing, 2017 to 2021.</span><span class="vi">Cử nhân Truyền thông Marketing, ĐH Tài chính – Marketing, 2017–2021.</span></p></div></div></section>
+</main>
+
+<section class="board" aria-labelledby="svc">
+  <div class="wrap"><div class="inner">
+    <div><h2 id="svc" class="sg"><span class="en">Service board</span><span class="vi">Bảng dịch vụ</span></h2><p class="bl"><span class="en">What I do, and the tools I use for it.</span><span class="vi">Những việc tôi làm, và công cụ tôi dùng.</span></p></div>
+    <div class="cols">
+      <div><h3><span class="en">Skills</span><span class="vi">Kỹ năng</span></h3><ul><li><span class="en">Healthcare content strategy</span><span class="vi">Chiến lược nội dung y tế</span></li><li><span class="en">Medical copywriting</span><span class="vi">Viết nội dung y khoa</span></li><li><span class="en">Short-form video</span><span class="vi">Video ngắn</span></li><li><span class="en">Scriptwriting</span><span class="vi">Viết kịch bản</span></li><li><span class="en">On-camera presenting</span><span class="vi">Dẫn dắt trước ống kính</span></li><li><span class="en">Event hosting</span><span class="vi">Dẫn chương trình</span></li><li><span class="en">Meta Ads</span><span class="vi">Meta Ads</span></li><li><span class="en">SEO</span><span class="vi">SEO</span></li><li><span class="en">Zalo OA</span><span class="vi">Zalo OA</span></li><li><span class="en">Healthcare ad compliance</span><span class="vi">Tuân thủ quảng cáo y tế</span></li><li><span class="en">AI-assisted content</span><span class="vi">Nội dung có AI hỗ trợ</span></li></ul></div>
+      <div><h3><span class="en">Tools</span><span class="vi">Công cụ</span></h3><ul><li>Meta Ads Manager</li><li>TikTok Studio</li><li>Google Analytics</li><li>Ahrefs</li><li>Canva</li><li>CapCut</li><li>Photoshop</li><li>Claude AI</li></ul></div>
     </div>
-  </div>
+  </div></div>
 </section>
 
-<!-- 3 MINUTES -->
-<section class="journey" id="journey">
-  <div class="wrap">
-    <div class="rv">
-      <div class="eyebrow"><span class="en">Journey</span><span class="vi">Hành trình</span></div>
-      <h2 class="title"><span class="en">Five years in healthcare marketing</span><span class="vi">Năm năm làm marketing y tế</span></h2>
-    </div>
-    <div class="j-grid">
-      <aside class="j-side" aria-hidden="true">
-        <div class="j-year" id="jYear">2026</div>
-        <div class="j-org" id="jOrg">OneLab · VMED Group</div>
-        <div class="j-bar"><i id="jBar"></i></div>
-        <div class="j-years" id="jYears"><span>2026</span><span>2025</span><span>2024</span><span>2022</span><span>2021</span></div>
-      </aside>
-      <div>
-        <!-- 2026 -->
-        <article class="y" id="y2026" data-year="2026" data-org-en="OneLab · VMED Group" data-org-vi="OneLab · VMED Group">
-          <span class="tag"><span class="en">Now</span><span class="vi">Hiện tại</span></span>
-          <h3>Marketing · OneLab</h3>
-          <div class="org">VMED Group · 08/2026 – <span class="en">now</span><span class="vi">nay</span></div>
-          <p class="d"><span class="en">Setting up marketing for a new medical testing center: channels, a weekly content rhythm, doctor review and reporting.</span><span class="vi">Xây dựng marketing cho một trung tâm xét nghiệm mới: kênh, nhịp nội dung hàng tuần, bác sĩ duyệt và báo cáo.</span></p>
-          <div class="kpis">
-            <div><b>6</b><span class="en">channels</span><span class="vi">kênh</span></div>
-            <div><b>~10</b><span class="en">pieces / week</span><span class="vi">nội dung / tuần</span></div>
-          </div>
-          <div class="media one">
-            <div><div class="ph wide"><img src="../assets/event-mc.jpg" alt="Hosting a scientific seminar" loading="lazy" style="object-position:70% 50%"></div>
-              <p style="font-size:13px;color:var(--muted);margin-top:8px"><span class="en">08/2026 · Hosting the seminar "Routine pathology: the foundation of precision medicine".</span><span class="vi">08/2026 · Dẫn chương trình hội thảo "Giải phẫu bệnh thường quy: nền tảng cho y học chính xác".</span></p></div>
-          </div>
-        </article>
-
-        <!-- 2025 -->
-        <article class="y" id="y2025" data-year="2025" data-org-en="Gia Dinh General Hospital" data-org-vi="BV Đa khoa Gia Định">
-          <span class="tag"><span class="en">Integrated campaign</span><span class="vi">Chiến dịch tích hợp</span></span>
-          <h3><span class="en">RFA hemorrhoid treatment</span><span class="vi">Dịch vụ điều trị trĩ RFA</span></h3>
-          <div class="org"><span class="en">Gia Dinh General Hospital</span><span class="vi">BV Đa khoa Gia Định</span> · 2025</div>
-          <p class="d"><span class="en">One message for patients who delay care: no surgery, fast recovery. Doctor-led videos, ads, SEO and a landing page, tracked weekly down to revenue.</span><span class="vi">Một thông điệp cho người bệnh ngại khám: không phẫu thuật, hồi phục nhanh. Video bác sĩ, quảng cáo, SEO, landing page, theo dõi hàng tuần đến doanh thu.</span></p>
-          <div class="kpis">
-            <div><b>+150%</b><span class="en">revenue vs. prior 6 months</span><span class="vi">doanh thu so với 6 tháng trước</span></div>
-            <div><b>75%</b><span class="en">admission → payment</span><span class="vi">nhập viện → thanh toán</span></div>
-            <div><b>38</b><span class="en">procedures, 3 months</span><span class="vi">ca, 3 tháng</span></div>
-          </div>
-          <div class="media two">
-            <div class="ph sq"><img src="../assets/hospital-2025.jpg" alt="Phong in scrubs at the hospital" loading="lazy"></div>
-            <div class="ph sq"><img src="../assets/rfa-banner.jpg" alt="RFA campaign key visual" loading="lazy" style="object-position:0 0"></div>
-          </div>
-        </article>
-
-        <!-- 2024 -->
-        <article class="y" id="y2024" data-year="2024" data-org-en="Gia Dinh General Hospital" data-org-vi="BV Đa khoa Gia Định">
-          <span class="tag"><span class="en">Hospital marketing</span><span class="vi">Marketing bệnh viện</span></span>
-          <h3>Growth Marketing Lead</h3>
-          <div class="org"><span class="en">Gia Dinh General Hospital</span><span class="vi">BV Đa khoa Gia Định</span> · 02/2024 – 07/2026</div>
-          <p class="d"><span class="en">Joined to run marketing for Digestive, Surgery and Internal Medicine. Started building short-form video around real moments and doctors on camera.</span><span class="vi">Phụ trách marketing cho các dịch vụ Tiêu hoá, Ngoại, Nội khoa. Bắt đầu làm video ngắn từ khoảnh khắc thật và bác sĩ lên hình.</span></p>
-          <div class="kpis">
-            <div><b>6.5M</b><span class="en">views · Tone of Health</span><span class="vi">lượt xem · Tone of Health</span></div>
-            <div><b>1.3M</b><span class="en">views · Hong Ha Clinic</span><span class="vi">lượt xem · PK Hồng Hà</span></div>
-            <div><b>574K</b><span class="en">views · Gia Dinh</span><span class="vi">lượt xem · Gia Định</span></div>
-          </div>
-          <div class="media two">
-            <div><div class="ph tall"><img src="../assets/myanmar-heart.jpg" alt="With a family from Myanmar after their baby's heart surgery" loading="lazy" style="object-position:40% 50%"></div>
-              <p style="font-size:13px;color:var(--muted);margin-top:8px"><span class="en">11/2024 · A 10-month-old from Myanmar, heart surgery at University Medical Center HCMC. I told the family's story. Shared with their consent.</span><span class="vi">11/2024 · Bé 10 tháng tuổi từ Myanmar phẫu thuật tim tại BV Đại học Y Dược TP.HCM. Tôi kể lại câu chuyện của gia đình. Đã được gia đình đồng ý.</span> <a href="https://www.facebook.com/reel/3283288068473403" target="_blank" rel="noopener" style="color:var(--accent)"><span class="en">Watch ▶</span><span class="vi">Xem ▶</span></a></p></div>
-            <div><div class="ph tall"><img src="../assets/tt1-video.jpg" alt="Emergency corridor story video on TikTok" loading="lazy" style="object-position:50% 0"></div>
-              <p style="font-size:13px;color:var(--muted);margin-top:8px"><span class="en">Emergency corridor story, told from a family's point of view.</span><span class="vi">Câu chuyện hành lang cấp cứu, kể từ góc nhìn người nhà.</span></p></div>
-          </div>
-        </article>
-
-        <!-- 2022 -->
-        <article class="y" id="y2022" data-year="2022" data-org-en="Hoang Long Medical · OGF" data-org-vi="Hoàng Long Medical · OGF">
-          <span class="tag">B2B · Performance</span>
-          <h3>Marketing &amp; Key Account Executive</h3>
-          <div class="org">Hoang Long Medical Service JSC · 02/2022 – 04/2023</div>
-          <p class="d"><span class="en">Monthly campaigns for a network of clinics and doctors, timed to disease seasons and CME programs. Alongside: performance creative for a mother &amp; baby brand at OGF.</span><span class="vi">Lên chiến dịch hàng tháng cho mạng lưới phòng khám và bác sĩ, theo mùa bệnh và chương trình CME. Song song: sản xuất quảng cáo cho ngành Mẹ &amp; Bé tại OGF.</span></p>
-          <div class="kpis"><div><b>100+</b><span class="en">clinics &amp; doctors</span><span class="vi">phòng khám &amp; bác sĩ</span></div></div>
-        </article>
-
-        <!-- 2021 -->
-        <article class="y" id="y2021" data-year="2021" data-org-en="Tam Anh General Hospital" data-org-vi="BV Đa khoa Tâm Anh">
-          <span class="tag"><span class="en">First step</span><span class="vi">Bước đầu</span></span>
-          <h3>Digital Marketing Intern</h3>
-          <div class="org"><span class="en">Tam Anh General Hospital</span><span class="vi">BV Đa khoa Tâm Anh</span> · 2021</div>
-          <p class="d"><span class="en">Keyword research and SEO articles for internal medicine, surgery and obstetrics. My first time writing about medicine for patients.</span><span class="vi">Nghiên cứu từ khoá và viết bài SEO cho nội, ngoại, sản. Lần đầu tôi viết về y khoa cho người bệnh đọc.</span></p>
-          <p class="d" style="margin-top:6px;color:var(--muted);font-size:14.5px"><span class="en">B.A. Marketing Communications, University of Finance &amp; Marketing (2017–2021)</span><span class="vi">Cử nhân Truyền thông Marketing, ĐH Tài chính – Marketing (2017–2021)</span></p>
-        </article>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills">
-  <div class="wrap">
-    <div class="rv"><div class="eyebrow"><span class="en">Skills &amp; tools</span><span class="vi">Kỹ năng &amp; công cụ</span></div></div>
-    <div class="sk-grid">
-      <div class="sk rv"><h4><span class="en">Skills</span><span class="vi">Kỹ năng</span></h4><div class="chips">
-        <span class="chip"><span class="en">Healthcare content strategy</span><span class="vi">Chiến lược nội dung y tế</span></span><span class="chip"><span class="en">Medical copywriting</span><span class="vi">Viết nội dung y khoa</span></span><span class="chip"><span class="en">Short-form video</span><span class="vi">Video ngắn</span></span><span class="chip"><span class="en">Scriptwriting</span><span class="vi">Viết kịch bản</span></span><span class="chip"><span class="en">On-camera presenting</span><span class="vi">Dẫn dắt trước ống kính</span></span><span class="chip"><span class="en">Event hosting</span><span class="vi">Dẫn chương trình</span></span><span class="chip">Meta Ads</span><span class="chip">SEO</span><span class="chip">Zalo OA</span><span class="chip"><span class="en">Healthcare ad compliance</span><span class="vi">Tuân thủ quảng cáo y tế</span></span><span class="chip"><span class="en">AI-assisted content</span><span class="vi">Nội dung có AI hỗ trợ</span></span>
-      </div></div>
-      <div class="sk rv"><h4><span class="en">Tools</span><span class="vi">Công cụ</span></h4><div class="chips">
-        <span class="chip">Meta Ads Manager</span><span class="chip">TikTok Studio</span><span class="chip">Google Analytics</span><span class="chip">Ahrefs</span><span class="chip">Canva</span><span class="chip">CapCut</span><span class="chip">Photoshop</span><span class="chip">Claude AI</span>
-      </div>
-      <p class="edu"><span class="en">Languages: Vietnamese, English</span><span class="vi">Ngôn ngữ: Tiếng Việt, Tiếng Anh</span></p></div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="contact" id="contact">
-  <div class="wrap rv">
-    <img src="../assets/armchair.jpg" alt="Le Hong Phong" loading="lazy">
-    <h2><span class="en">Let's talk</span><span class="vi">Trò chuyện cùng tôi</span></h2>
+<section class="reception" id="reception">
+  <div class="rp"><img src="../assets/armchair.jpg" alt="Phong in a waiting-room armchair" loading="lazy"></div>
+  <div class="rc">
+    <span class="dept"><i aria-hidden="true">+</i><span class="en">Reception</span><span class="vi">Quầy tiếp đón</span></span>
+    <h2><span class="en">Working on a healthcare project?</span><span class="vi">Bạn đang có một dự án y tế?</span></h2>
     <a class="mail" href="mailto:lehongphonggx@gmail.com">lehongphonggx@gmail.com</a>
-    <div class="btns"><a class="btn line" href="https://www.linkedin.com/in/lehongphongvn/" target="_blank" rel="noopener">LinkedIn</a></div>
+    <div class="alt">
+      <a class="btn f" href="https://www.linkedin.com/in/lehongphongvn/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="../blog/"><span class="en">Read my articles</span><span class="vi">Đọc bài viết</span></a>
+      <a class="btn" href="../resources/"><span class="en">Get free templates</span><span class="vi">Lấy mẫu miễn phí</span></a>
+    </div>
   </div>
 </section>
 
-<footer><div class="wrap"><span>© 2026 <span class="en">Le Hong Phong</span><span class="vi">Lê Hồng Phong</span></span><span><span class="en">Ho Chi Minh City</span><span class="vi">TP. Hồ Chí Minh</span></span></div></footer>
+<footer><div class="wrap"><span>© 2026 <span class="en">Le Hong Phong</span><span class="vi">Lê Hồng Phong</span>, <span class="en">Ho Chi Minh City</span><span class="vi">TP. Hồ Chí Minh</span></span><a href="../"><span class="en">Home</span><span class="vi">Trang chủ</span></a></div></footer>
 
 <script>
-  // language
-  document.querySelectorAll('.lang button').forEach(function(b){
-    b.addEventListener('click', function(){
-      var l=b.dataset.l; document.documentElement.lang=l;
+  document.querySelectorAll('.lang button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var l=btn.dataset.l; document.documentElement.lang=l;
       try{localStorage.setItem('lang',l)}catch(e){}
       var u=new URL(location.href); if(l==='vi')u.searchParams.set('lang','vi'); else u.searchParams.delete('lang'); history.replaceState(null,'',u);
-      updateOrg();
     });
   });
-  // nav border
-  var nav=document.getElementById('nav');
-  var cv=document.getElementById('top');
-  function onScroll(){var card=document.getElementById('results'); var past=scrollY>card.getBoundingClientRect().top+scrollY-70; nav.classList.toggle('dark',!past); nav.classList.toggle('scrolled',past)}
-  addEventListener('scroll',onScroll,{passive:true}); onScroll();
-
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // reveal
+  var targets=[].slice.call(document.querySelectorAll('.zone,.hint'));
   if('IntersectionObserver' in window && !reduce){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
-    document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-  } else document.querySelectorAll('.rv,.y').forEach(function(el){el.classList.add('in')});
-
-  // journey: year blocks rise in, sticky year follows the block in view
-  var years=[].slice.call(document.querySelectorAll('.y'));
-  var jYear=document.getElementById('jYear'), jOrg=document.getElementById('jOrg'), jBar=document.getElementById('jBar');
-  var jYs=[].slice.call(document.querySelectorAll('#jYears span'));
-  var current=0;
-  function updateOrg(){
-    var el=years[current]; if(!el) return;
-    var vi=document.documentElement.lang==='vi';
-    jOrg.textContent=vi?el.dataset.orgVi:el.dataset.orgEn;
-  }
-  function setYear(i){
-    if(i===current && jYear.textContent===years[i].dataset.year) return;
-    current=i;
-    jYear.style.opacity=0;
-    setTimeout(function(){jYear.textContent=years[i].dataset.year; updateOrg(); jYear.style.opacity=1},150);
-    jBar.style.width=((i+1)/years.length*100)+'%';
-    jYs.forEach(function(s,k){s.classList.toggle('on',k===i)});
-  }
-  if('IntersectionObserver' in window && !reduce){
-    var yo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.12});
-    years.forEach(function(y){yo.observe(y)});
-  }
-  function pick(){
-    var mid=innerHeight*0.45, best=0;
-    years.forEach(function(y,i){ if(y.getBoundingClientRect().top<mid) best=i; });
-    setYear(best);
-  }
-  addEventListener('scroll',pick,{passive:true}); pick(); updateOrg(); jBar.style.width=(1/years.length*100)+'%'; jYs[0].classList.add('on');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:0,rootMargin:'0px 0px -25% 0px'});
+    targets.forEach(function(t){io.observe(t)});
+  } else targets.forEach(function(t){t.classList.add('on')});
 </script>
 </body>
 </html>
