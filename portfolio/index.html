@@ -63,7 +63,7 @@ html[lang="en"] .lg [data-l="en"],html[lang="vi"] .lg [data-l="vi"]{color:var(--
 /* statement */
 .st{background:#060606;color:#fff;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:stretch;overflow:hidden}
 .st-tx{padding:120px 40px 120px max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)));align-self:center}
-.st q{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(32px,3.6vw,54px);line-height:1.14;letter-spacing:-.02em;quotes:none;max-width:20ch}
+.st q{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(30px,3.3vw,50px);line-height:1.16;letter-spacing:-.02em;quotes:none;max-width:22ch}
 .st .tr{margin-top:28px;font-size:16px;line-height:1.6;color:rgba(255,255,255,.62);max-width:46ch}
 .st-ph{position:relative;min-height:560px}
 .st-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 8%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 28%);mask-image:linear-gradient(90deg,transparent 0,#000 28%)}
@@ -92,15 +92,23 @@ html[lang="en"] .lg [data-l="en"],html[lang="vi"] .lg [data-l="vi"]{color:var(--
 .lk{display:inline-block;margin-top:22px;font-size:14.5px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px}
 .lk:hover{color:var(--deep);border-color:var(--deep)}
 
-.duo{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 40px;margin-bottom:120px}
-.duo article{border-top:1px solid var(--ink);padding-top:26px}
-.duo article:first-child{grid-column:1/7}
-.duo article:last-child{grid-column:7/13}
-.num{font-family:var(--serif);font-weight:300;font-size:clamp(64px,7vw,104px);line-height:1;letter-spacing:-.04em;color:var(--deep)}
-.duo h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.15;margin:20px 0 10px;letter-spacing:-.01em}
-.duo p{color:#33403C;max-width:44ch}
-.duo .yr{font-size:14px;color:var(--muted);margin-top:16px}
-
+.frame img{border-radius:10px;box-shadow:0 1px 0 rgba(22,32,29,.06),0 30px 60px -36px rgba(22,32,29,.45);aspect-ratio:auto !important}
+.case.rfa{align-items:center}
+.bign{font-family:var(--serif);font-weight:300;font-size:clamp(56px,5.4vw,84px);line-height:1;letter-spacing:-.035em;color:var(--deep);margin:4px 0 8px}
+.ct .note{font-size:13.5px;color:var(--muted);margin-bottom:18px;max-width:38ch}
+.vids{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:40px;margin-bottom:120px;padding-top:28px;border-top:1px solid var(--hair)}
+.vh h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.15}
+.vh .cs{font-size:14.5px;color:var(--muted);margin-top:8px;max-width:26ch}
+.vg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.vstage{position:relative;padding:0 18% 22% 0}
+.phone{background:#16201D;border-radius:30px;padding:7px;box-shadow:0 40px 60px -40px rgba(22,32,29,.55)}
+.phone img{width:100%;aspect-ratio:9/16;object-fit:cover;object-position:50% 0;border-radius:24px}
+.metric{position:absolute;right:0;bottom:0;width:66%;background:#fff;border-radius:14px;padding:6px;box-shadow:0 24px 44px -22px rgba(22,32,29,.42),0 0 0 1px rgba(22,32,29,.06)}
+.metric img{border-radius:9px}
+.vid figcaption{margin-top:22px}
+.vn{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(44px,4vw,60px);line-height:1;letter-spacing:-.03em;color:var(--deep)}
+.vt{display:block;font-family:var(--serif);font-size:21px;line-height:1.2;margin-top:12px;letter-spacing:-.01em}
+.vd{display:block;font-size:14px;color:var(--muted);margin-top:8px;line-height:1.5}
 .cam{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:40px}
 .cam h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.15}
 .cam .cs{font-size:14.5px;color:var(--muted);margin-top:8px;max-width:26ch}
@@ -128,6 +136,7 @@ html[lang="en"] .lg [data-l="en"],html[lang="vi"] .lg [data-l="vi"]{color:var(--
 .j-y{font-family:var(--serif);font-weight:300;font-size:40px;line-height:1;letter-spacing:-.02em}
 .j-p{font-family:var(--serif);font-size:24px;letter-spacing:-.01em}
 .j-r{color:#33403C}
+.j-r small{display:block;font-size:13px;color:var(--muted);margin-top:4px;letter-spacing:.01em}
 .j-d{font-size:14px;color:var(--muted);text-align:right}
 .ed{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:40px;padding-top:22px;font-size:14.5px;color:var(--muted)}
 
@@ -148,6 +157,8 @@ footer{padding:28px 0 36px;font-size:13.5px;color:var(--muted);background:var(--
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--hair);padding-top:24px}
 
 @media (max-width:1080px){
+  .vids{grid-template-columns:minmax(0,1fr);gap:28px}
+  .vg{gap:28px}
   .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   .chart div{grid-template-columns:110px minmax(0,1fr)}
   .case figure,.case.rev figure{grid-column:1/13;grid-row:1}
@@ -176,14 +187,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   .sh{grid-template-columns:1fr;gap:6px;margin-bottom:44px}
   .sh h2{grid-column:1;grid-row:2}
   .sh .sv{grid-row:1;padding:0}
-  .case,.duo{grid-template-columns:minmax(0,1fr);gap:0}
-  .case figure,.case.rev figure,.case .ct,.case.rev .ct,.duo article:first-child,.duo article:last-child{grid-column:1}
+  .case{grid-template-columns:minmax(0,1fr);gap:0}
+  .case figure,.case.rev figure,.case .ct,.case.rev .ct{grid-column:1}
   .case{margin-bottom:80px}
   .case figure{margin:0 calc(var(--pad) * -1)}
   .case figcaption{padding:0 var(--pad)}
-  .duo article:first-child,.duo article:last-child{grid-column:1/13}
-  .duo article:last-child{margin-top:48px}
-  .duo{margin-bottom:80px}
+  .vids{margin-bottom:80px}
+  .vg{grid-template-columns:minmax(0,1fr);gap:56px}
+  .vstage{max-width:300px}
+  .case.rfa figure.frame{margin:0}
+  .case.rfa figure.frame figcaption{padding:0}
   .cam{grid-template-columns:1fr;gap:20px}
   .cam li a{grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}
   .r-t{font-size:20px;grid-column:1/3}
@@ -238,8 +251,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <section class="st" aria-label="Statement">
     <div class="st-tx">
-      <q>Good healthcare marketing starts with what patients feel, and ends with what doctors can stand behind.</q>
-      <p class="tr">Marketing y tế tốt bắt đầu từ cảm nhận của người bệnh, và kết thúc ở điều bác sĩ có thể đứng tên.</p>
+      <q>Healthcare marketing has lines it never crosses. Pain, illness, disaster, poverty and disability are never a punchline.</q>
+      <p class="tr">Truyền thông y tế có những giới hạn không bao giờ bước qua: nỗi đau, bệnh tật, thiên tai, cái nghèo hay khiếm khuyết của bất kỳ ai đều không bao giờ là chất liệu để gây cười.</p>
     </div>
     <div class="st-ph"><img src="../assets/p-bw-profile.jpg" alt="" width="1080" height="1080" loading="lazy"></div>
 </section>
@@ -268,28 +281,36 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <div class="ct">
         <p class="yr">2024, <span class="en">Pediatric cardiology</span><span class="vi">Khoa Tim bẩm sinh</span></p>
         <h3><span class="en">A family’s story, told with care</span><span class="vi">Câu chuyện của một gia đình, kể bằng sự trân trọng</span></h3>
-        <p><span class="en">A 10-month-old from Myanmar came to Vietnam for heart surgery. The department asked me to tell the story on a very short timeline: filming, interviews and editing.</span><span class="vi">Bé 10 tháng tuổi từ Myanmar sang Việt Nam phẫu thuật tim. Khoa nhờ tôi kể lại câu chuyện trong thời gian rất ngắn: quay, phỏng vấn và dựng.</span></p>
+        <p><span class="en">A 10-month-old from Myanmar was supported to come to Vietnam for heart surgery. The department asked me to tell the story on a very short timeline: filming, interviews and editing.</span><span class="vi">Bé 10 tháng tuổi từ Myanmar được hỗ trợ sang Việt Nam phẫu thuật tim. Khoa nhờ tôi kể lại câu chuyện trong thời gian rất ngắn: quay, phỏng vấn và dựng.</span></p>
         <a class="lk" href="https://www.facebook.com/reel/3283288068473403" target="_blank" rel="noopener"><span class="en">Watch the story</span><span class="vi">Xem câu chuyện</span></a>
       </div>
     </article>
 
-    <div class="duo">
-      <article>
-        <div class="num">+150%</div>
+    <article class="case rev rfa">
+      <figure class="frame"><img src="../assets/p-rfa-videos.jpg" alt="Series of doctor-led RFA videos on the hospital fanpage" width="1600" height="709" loading="lazy">
+        <figcaption><span class="en">The doctor-led video series on the hospital fanpage, 2025.</span><span class="vi">Chuỗi video bác sĩ trên fanpage bệnh viện, 2025.</span></figcaption></figure>
+      <div class="ct">
+        <p class="yr">2025, <span class="en">Gia Dinh Hospital</span><span class="vi">BV Gia Định</span></p>
         <h3><span class="en">RFA hemorrhoid treatment</span><span class="vi">Dịch vụ điều trị trĩ RFA</span></h3>
+        <div class="bign">+150%</div>
+        <p class="note"><span class="en">Service revenue in the 3 campaign months, compared with the 6 months before.</span><span class="vi">Doanh thu dịch vụ trong 3 tháng chạy chiến dịch, so với 6 tháng trước đó.</span></p>
         <p><span class="en">One message for patients who put off care: no surgery, fast recovery. Doctor-led video, ads, SEO and a landing page, tracked weekly to revenue.</span><span class="vi">Một thông điệp cho người bệnh ngại khám: không phẫu thuật, hồi phục nhanh. Video bác sĩ, quảng cáo, SEO và landing page, theo dõi hàng tuần đến doanh thu.</span></p>
-        <p class="yr"><span class="en">2025, Gia Dinh Hospital. Service revenue after 3 months.</span><span class="vi">2025, BV Gia Định. Doanh thu dịch vụ sau 3 tháng.</span></p>
-      </article>
-      <article>
-        <div class="num">6.5M</div>
-        <h3><span class="en">One story from the emergency corridor</span><span class="vi">Một câu chuyện ở hành lang cấp cứu</span></h3>
-        <p><span class="en">A short video told from the family’s side, written, shot and edited in-house for the Tone of Health channel.</span><span class="vi">Video ngắn kể từ phía người nhà, tự viết, quay và dựng cho kênh Tone of Health.</span></p>
-        <p class="yr"><span class="en">2024, Tone of Health. Views on a single video.</span><span class="vi">2024, Tone of Health. Lượt xem của một video.</span></p>
-      </article>
+        <dl class="res">
+          <div><dt><span class="en">Procedures</span><span class="vi">Ca thủ thuật</span></dt><dd>38</dd></div>
+          <div><dt><span class="en">Admissions that paid</span><span class="vi">Ca nhập viện đã thanh toán</span></dt><dd>75%</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <div class="vids">
+      <div class="vh"><h3><span class="en">Short-form video</span><span class="vi">Video ngắn</span></h3><p class="cs"><span class="en">Three of the most-watched videos. Figures from TikTok Studio.</span><span class="vi">Ba video có lượt xem cao nhất. Số liệu từ TikTok Studio.</span></p></div>
+      <div class="vg">
+        <figure class="vid"><div class="vstage"><div class="phone"><img src="../assets/p-tt1-video.jpg" alt="" loading="lazy" width="768" height="1600"></div><div class="metric"><img src="../assets/p-tt1-metrics.jpg" alt="TikTok Studio analytics" loading="lazy"></div></div><figcaption><span class="vn">6.5M</span><span class="vt"><span class="en">A moment in the emergency room</span><span class="vi">Một khoảnh khắc ở phòng cấp cứu</span></span><span class="vd"><span class="en">I picked a real moment and gave it my own words. Tone of Health, 12/2024.</span><span class="vi">Tôi chọn lại một khoảnh khắc thật và đặt vào đó lời dẫn của mình. Kênh Tone of Health, 12/2024.</span></span></figcaption></figure><figure class="vid"><div class="vstage"><div class="phone"><img src="../assets/p-tt3-video.jpg" alt="" loading="lazy" width="768" height="1600"></div><div class="metric"><img src="../assets/p-tt3-metrics.jpg" alt="TikTok Studio analytics" loading="lazy"></div></div><figcaption><span class="vn">1.3M</span><span class="vt"><span class="en">Five weeks and three days</span><span class="vi">Thai 5 tuần 3 ngày</span></span><span class="vd"><span class="en">A doctor-led video for Hong Ha Clinic, 06/2024.</span><span class="vi">Video bác sĩ cho Phòng khám Hồng Hà, 06/2024.</span></span></figcaption></figure><figure class="vid"><div class="vstage"><div class="phone"><img src="../assets/p-tt2-video.jpg" alt="" loading="lazy" width="768" height="1600"></div><div class="metric"><img src="../assets/p-tt2-metrics.jpg" alt="TikTok Studio analytics" loading="lazy"></div></div><figcaption><span class="vn">575K</span><span class="vt"><span class="en">A ride home after the university exam</span><span class="vi">Đón em trai đi thi đại học</span></span><span class="vd"><span class="en">A story video for Gia Dinh General Hospital, 06/2024.</span><span class="vi">Video kể chuyện cho BV Đa khoa Gia Định, 06/2024.</span></span></figcaption></figure>
+      </div>
     </div>
 
     <div class="cam">
-      <div><h3><span class="en">On camera</span><span class="vi">Trước ống kính</span></h3><p class="cs"><span class="en">Videos I wrote, directed and appeared in.</span><span class="vi">Video tôi viết kịch bản, đạo diễn và tham gia diễn.</span></p></div>
+      <div><h3><span class="en">On camera</span><span class="vi">Trước ống kính</span></h3><p class="cs"><span class="en">Videos where I set the content direction, wrote the detailed script and acted.</span><span class="vi">Video tôi định hướng nội dung, viết kịch bản chi tiết và đóng vai.</span></p></div>
       <ul><li><a href="https://www.facebook.com/reel/954553993537090" target="_blank" rel="noopener"><span class="r-t"><span class="en">Digestive cancer screening</span><span class="vi">Tầm soát ung thư tiêu hoá</span></span><span class="r-m"><span class="en">5.5K reactions</span><span class="vi">5,5K cảm xúc</span></span><span class="r-w"><span class="en">Watch</span><span class="vi">Xem video</span></span></a></li><li><a href="https://www.facebook.com/reel/4225789117656077" target="_blank" rel="noopener"><span class="r-t"><span class="en">SMILE Pro vision correction</span><span class="vi">Mổ cận SMILE Pro</span></span><span class="r-m"><span class="en">924 reactions</span><span class="vi">924 cảm xúc</span></span><span class="r-w"><span class="en">Watch</span><span class="vi">Xem video</span></span></a></li><li><a href="https://www.facebook.com/reel/558379813855063" target="_blank" rel="noopener"><span class="r-t"><span class="en">The exam before vision surgery</span><span class="vi">Khám chuyên sâu trước xoá cận</span></span><span class="r-m"><span class="en">269 reactions</span><span class="vi">269 cảm xúc</span></span><span class="r-w"><span class="en">Watch</span><span class="vi">Xem video</span></span></a></li><li><a href="https://www.facebook.com/reel/675778308443037" target="_blank" rel="noopener"><span class="r-t"><span class="en">How to rinse your sinuses</span><span class="vi">Hướng dẫn rửa mũi xoang</span></span><span class="r-m"><span class="en">Presenter</span><span class="vi">Người dẫn</span></span><span class="r-w"><span class="en">Watch</span><span class="vi">Xem video</span></span></a></li></ul>
     </div>
   </div>
@@ -316,7 +337,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <section class="sec" id="journey">
   <div class="wrap">
     <div class="sh"><p class="sv"><span class="en">2021 to now</span><span class="vi">2021 đến nay</span></p><h2>Journey</h2></div>
-    <ul class="jr"><li><span class="j-y">2026</span><span class="j-p"><span class="en">OneLab, VMED Group</span><span class="vi">OneLab, VMED Group</span></span><span class="j-r"><span class="en">Marketing</span><span class="vi">Marketing</span></span><span class="j-d"><span class="en">08/2026 to now</span><span class="vi">08/2026 đến nay</span></span></li><li><span class="j-y">2024</span><span class="j-p"><span class="en">Gia Dinh General Hospital</span><span class="vi">BV Đa khoa Gia Định</span></span><span class="j-r"><span class="en">Growth Marketing Lead</span><span class="vi">Growth Marketing Lead</span></span><span class="j-d"><span class="en">02/2024 to 07/2026</span><span class="vi">02/2024 đến 07/2026</span></span></li><li><span class="j-y">2022</span><span class="j-p"><span class="en">Hoang Long Medical</span><span class="vi">Hoàng Long Medical</span></span><span class="j-r"><span class="en">Marketing & Key Account</span><span class="vi">Marketing & Key Account</span></span><span class="j-d"><span class="en">02/2022 to 04/2023</span><span class="vi">02/2022 đến 04/2023</span></span></li><li><span class="j-y">2021</span><span class="j-p"><span class="en">Tam Anh General Hospital</span><span class="vi">BV Đa khoa Tâm Anh</span></span><span class="j-r"><span class="en">Digital Marketing Intern</span><span class="vi">Thực tập Digital Marketing</span></span><span class="j-d"><span class="en">2021</span><span class="vi">2021</span></span></li></ul>
+    <ul class="jr"><li><span class="j-y">2026</span><span class="j-p"><span class="en">OneLab, VMED Group</span><span class="vi">OneLab, VMED Group</span></span><span class="j-r"><span class="en">Owning content and six social channels</span><span class="vi">Phụ trách nội dung và sáu kênh social</span><small>Marketing Executive</small></span><span class="j-d"><span class="en">08/2026 to now</span><span class="vi">08/2026 đến nay</span></span></li><li><span class="j-y">2024</span><span class="j-p"><span class="en">Gia Dinh General Hospital</span><span class="vi">BV Đa khoa Gia Định</span></span><span class="j-r"><span class="en">Growth for Digestive, Surgery and Internal Medicine</span><span class="vi">Tăng trưởng cho khối Tiêu hoá, Ngoại, Nội</span><small>Marketing Executive</small></span><span class="j-d"><span class="en">02/2024 to 07/2026</span><span class="vi">02/2024 đến 07/2026</span></span></li><li><span class="j-y">2022</span><span class="j-p"><span class="en">Hoang Long Medical</span><span class="vi">Hoàng Long Medical</span></span><span class="j-r"><span class="en">Campaigns and key accounts for 100+ clinics</span><span class="vi">Chiến dịch và khách hàng chủ chốt cho hơn 100 phòng khám</span><small>Marketing Executive</small></span><span class="j-d"><span class="en">02/2022 to 04/2023</span><span class="vi">02/2022 đến 04/2023</span></span></li><li><span class="j-y">2021</span><span class="j-p"><span class="en">Tam Anh General Hospital</span><span class="vi">BV Đa khoa Tâm Anh</span></span><span class="j-r"><span class="en">SEO for internal medicine, surgery and obstetrics</span><span class="vi">SEO cho khối Nội, Ngoại, Sản</span><small>Digital Marketing Intern</small></span><span class="j-d"><span class="en">2021</span><span class="vi">2021</span></span></li></ul>
     <div class="ed"><span></span><span><span class="en">B.A. Marketing Communications, University of Finance and Marketing, 2017 to 2021.</span><span class="vi">Cử nhân Truyền thông Marketing, ĐH Tài chính – Marketing, 2017–2021.</span></span></div>
   </div>
 </section>
