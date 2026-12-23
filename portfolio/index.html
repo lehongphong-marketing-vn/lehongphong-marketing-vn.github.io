@@ -94,6 +94,21 @@ html[lang="en"] .lg [data-l="en"],html[lang="vi"] .lg [data-l="vi"]{color:var(--
 
 .frame img{border-radius:10px;box-shadow:0 1px 0 rgba(22,32,29,.06),0 30px 60px -36px rgba(22,32,29,.45);aspect-ratio:auto !important}
 .case.rfa{align-items:center}
+.hero-k{margin-bottom:40px}
+.cta{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.bt{display:inline-block;padding:12px 22px;font-size:14.5px;font-weight:600;text-decoration:none;background:var(--ink);color:var(--paper);border:1px solid var(--ink);transition:background .2s,color .2s}
+.bt:hover{background:var(--deep);border-color:var(--deep)}
+.bt.ghost{background:transparent;color:var(--ink)}
+.bt.ghost:hover{background:var(--ink);color:var(--paper)}
+#video .vids{border-top:0;padding-top:0}
+.proof{border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);background:var(--paper)}
+.proof ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:26px 24px 24px;border-left:1px solid var(--hair);display:flex;flex-direction:column;gap:6px}
+.proof li:first-child{border-left:0;padding-left:0}
+.proof strong{font-family:var(--serif);font-weight:300;font-size:clamp(34px,3.2vw,46px);line-height:1;letter-spacing:-.02em;color:var(--deep)}
+.proof span{font-size:14px;color:var(--muted);line-height:1.45;max-width:24ch}
+@media (max-width:760px){.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}.proof li{padding:20px 14px;border-left:1px solid var(--hair);border-top:1px solid var(--hair)}.proof li:nth-child(odd){border-left:0;padding-left:0}.proof li:nth-child(-n+2){border-top:0}}
+.case .ct p+p{margin-top:.75em}
 .bign{font-family:var(--serif);font-weight:300;font-size:clamp(56px,5.4vw,84px);line-height:1;letter-spacing:-.035em;color:var(--deep);margin:4px 0 8px}
 .ct .note{font-size:13.5px;color:var(--muted);margin-bottom:18px;max-width:38ch}
 .vids{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:40px;margin-bottom:120px;padding-top:28px;border-top:1px solid var(--hair)}
@@ -224,6 +239,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <a href="#top" class="nm"><span class="en">Le Hong Phong</span><span class="vi">Lê Hồng Phong</span></a>
     <nav class="nv" aria-label="Main">
       <a href="#work" class="mh"><span class="en">Work</span><span class="vi">Dự án</span></a>
+      <a href="#video" class="mh">Video</a>
       <a href="#journey" class="mh"><span class="en">Journey</span><span class="vi">Hành trình</span></a>
       <a href="../blog/" class="mh"><span class="en">Articles</span><span class="vi">Bài viết</span></a>
       <a href="../resources/" class="mh"><span class="en">Resources</span><span class="vi">Tài nguyên</span></a>
@@ -236,17 +252,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <section class="hero" id="top">
   <div class="hero-ph"><img src="../assets/p-portrait-wide.jpg" alt="Lê Hồng Phong" width="1800" height="1798" fetchpriority="high"></div>
   <div class="hero-tx">
-    <p class="hero-k"><span class="en">Healthcare marketing, Ho Chi Minh City</span><span class="vi">Marketing y tế, TP. Hồ Chí Minh</span></p>
+    <p class="hero-k"><span class="en">Healthcare content and video lead, since 2021</span><span class="vi">Dẫn dắt nội dung và video y tế, từ 2021</span></p>
     <div>
       <h1>Healthcare<br>storytelling.</h1>
       <p class="ld"><span class="en">Content and video for hospitals and clinics. Made with doctors, told through real stories.</span><span class="vi">Nội dung và video cho bệnh viện, phòng khám. Làm cùng bác sĩ, kể bằng những câu chuyện thật.</span></p>
       <dl class="chart">
-        <div><dt><span class="en">Now</span><span class="vi">Hiện tại</span></dt><dd><span class="en">Marketing at OneLab, VMED Group</span><span class="vi">Marketing tại OneLab, VMED Group</span></dd></div>
-        <div><dt><span class="en">Before</span><span class="vi">Trước đó</span></dt><dd><span class="en">Gia Dinh, Hoang Long, Tam Anh</span><span class="vi">BV Gia Định, Hoàng Long, BV Tâm Anh</span></dd></div>
+        <div><dt><span class="en">Now</span><span class="vi">Hiện tại</span></dt><dd><span class="en">Marketing Executive, OneLab (VMED Group)</span><span class="vi">Marketing Executive, OneLab (VMED Group)</span></dd></div>
+        <div><dt><span class="en">Before</span><span class="vi">Trước đó</span></dt><dd><span class="en">Gia Dinh Hospital, leading a 3-person content team. Hoang Long Medical, Tam Anh Hospital</span><span class="vi">BV Gia Định, dẫn dắt nhóm nội dung 3 người. Hoàng Long Medical, BV Tâm Anh</span></dd></div>
         <div><dt><span class="en">Focus</span><span class="vi">Chuyên về</span></dt><dd><span class="en">Medical content, doctor-led video, service campaigns</span><span class="vi">Nội dung y khoa, video có bác sĩ, chiến dịch dịch vụ</span></dd></div>
       </dl>
+      <div class="cta"><a class="bt" href="#contact"><span class="en">Get in touch</span><span class="vi">Liên hệ</span></a><a class="bt ghost" href="#work"><span class="en">See the work</span><span class="vi">Xem dự án</span></a></div>
     </div>
   </div>
+</section>
+
+<section class="proof" aria-label="Highlights">
+  <div class="wrap"><ul>
+    <li><strong>+150%</strong><span><span class="en">RFA service revenue, Gia Dinh Hospital</span><span class="vi">Doanh thu dịch vụ RFA, BV Gia Định</span></span></li>
+    <li><strong>3</strong><span><span class="en">people in the content team I led</span><span class="vi">người trong nhóm nội dung tôi dẫn dắt</span></span></li>
+    <li><strong>6</strong><span><span class="en">channels built at OneLab</span><span class="vi">kênh nội dung dựng tại OneLab</span></span></li>
+    <li><strong>100+</strong><span><span class="en">clinics served at Hoang Long Medical</span><span class="vi">phòng khám phục vụ tại Hoàng Long Medical</span></span></li>
+  </ul></div>
 </section>
 
 <section class="st" aria-label="Statement">
@@ -260,6 +286,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <section class="sec" id="work">
   <div class="wrap">
     <div class="sh"><p class="sv"><span class="en">Selected work, 2024 to 2026</span><span class="vi">Dự án tiêu biểu, 2024 đến 2026</span></p><h2>Selected work</h2></div>
+
+    <article class="case rev rfa">
+      <figure class="frame"><img src="../assets/p-rfa-videos.jpg" alt="Series of doctor-led RFA videos on the hospital fanpage" width="1600" height="709" loading="lazy">
+        <figcaption><span class="en">The doctor-led video series on the hospital fanpage, 2025.</span><span class="vi">Chuỗi video bác sĩ trên fanpage bệnh viện, 2025.</span></figcaption></figure>
+      <div class="ct">
+        <p class="yr">2025, <span class="en">Gia Dinh Hospital</span><span class="vi">BV Gia Định</span></p>
+        <h3><span class="en">RFA hemorrhoid treatment</span><span class="vi">Dịch vụ điều trị trĩ RFA</span></h3>
+        <div class="bign">+150%</div>
+        <p class="note"><span class="en">Service revenue in the 3 campaign months, compared with the 6 months before.</span><span class="vi">Doanh thu dịch vụ trong 3 tháng chạy chiến dịch, so với 6 tháng trước đó.</span></p>
+        <p><span class="en">One message for patients who put off care: no surgery, fast recovery. Doctor-led video, ads, SEO and a landing page, tracked weekly to revenue.</span><span class="vi">Một thông điệp cho người bệnh ngại khám: không phẫu thuật, hồi phục nhanh. Video bác sĩ, quảng cáo, SEO và landing page, theo dõi hàng tuần đến doanh thu.</span></p>
+        <p><span class="en">I led a team of three (video, design, copy), working with the surgeons and nurses of the Surgery department.</span><span class="vi">Tôi dẫn dắt nhóm 3 người (quay dựng, thiết kế, nội dung), phối hợp cùng bác sĩ và điều dưỡng khoa Ngoại.</span></p>
+        <dl class="res">
+          <div><dt><span class="en">Procedures</span><span class="vi">Ca thủ thuật</span></dt><dd>38</dd></div>
+          <div><dt><span class="en">Admissions that paid</span><span class="vi">Ca nhập viện đã thanh toán</span></dt><dd>75%</dd></div>
+        </dl>
+      </div>
+    </article>
 
     <article class="case">
       <figure><img src="../assets/p-seminar.jpg" alt="Phong hosting the routine pathology seminar" width="1536" height="1024" loading="lazy">
@@ -286,24 +329,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       </div>
     </article>
 
-    <article class="case rev rfa">
-      <figure class="frame"><img src="../assets/p-rfa-videos.jpg" alt="Series of doctor-led RFA videos on the hospital fanpage" width="1600" height="709" loading="lazy">
-        <figcaption><span class="en">The doctor-led video series on the hospital fanpage, 2025.</span><span class="vi">Chuỗi video bác sĩ trên fanpage bệnh viện, 2025.</span></figcaption></figure>
-      <div class="ct">
-        <p class="yr">2025, <span class="en">Gia Dinh Hospital</span><span class="vi">BV Gia Định</span></p>
-        <h3><span class="en">RFA hemorrhoid treatment</span><span class="vi">Dịch vụ điều trị trĩ RFA</span></h3>
-        <div class="bign">+150%</div>
-        <p class="note"><span class="en">Service revenue in the 3 campaign months, compared with the 6 months before.</span><span class="vi">Doanh thu dịch vụ trong 3 tháng chạy chiến dịch, so với 6 tháng trước đó.</span></p>
-        <p><span class="en">One message for patients who put off care: no surgery, fast recovery. Doctor-led video, ads, SEO and a landing page, tracked weekly to revenue.</span><span class="vi">Một thông điệp cho người bệnh ngại khám: không phẫu thuật, hồi phục nhanh. Video bác sĩ, quảng cáo, SEO và landing page, theo dõi hàng tuần đến doanh thu.</span></p>
-        <dl class="res">
-          <div><dt><span class="en">Procedures</span><span class="vi">Ca thủ thuật</span></dt><dd>38</dd></div>
-          <div><dt><span class="en">Admissions that paid</span><span class="vi">Ca nhập viện đã thanh toán</span></dt><dd>75%</dd></div>
-        </dl>
-      </div>
-    </article>
+  </div>
+</section>
 
+<section class="sec" id="video">
+  <div class="wrap">
+    <div class="sh"><p class="sv"><span class="en">Story, script, camera</span><span class="vi">Kể chuyện, kịch bản, ống kính</span></p><h2>Video</h2></div>
     <div class="vids">
-      <div class="vh"><h3><span class="en">Short-form video</span><span class="vi">Video ngắn</span></h3><p class="cs"><span class="en">Three of the most-watched videos. Figures from TikTok Studio.</span><span class="vi">Ba video có lượt xem cao nhất. Số liệu từ TikTok Studio.</span></p></div>
+      <div class="vh"><h3><span class="en">Short-form stories</span><span class="vi">Video kể chuyện ngắn</span></h3><p class="cs"><span class="en">Three of the most-watched videos. Figures from TikTok Studio.</span><span class="vi">Ba video có lượt xem cao nhất. Số liệu từ TikTok Studio.</span></p></div>
       <div class="vg">
         <figure class="vid"><div class="vstage"><div class="phone"><img src="../assets/p-tt1-video.jpg" alt="" loading="lazy" width="768" height="1600"></div><div class="metric"><img src="../assets/p-tt1-metrics.jpg" alt="TikTok Studio analytics" loading="lazy"></div></div><figcaption><span class="vn">6.5M</span><span class="vt"><span class="en">A moment in the emergency room</span><span class="vi">Một khoảnh khắc ở phòng cấp cứu</span></span><span class="vd"><span class="en">I picked a real moment and gave it my own words. Tone of Health, 12/2024.</span><span class="vi">Tôi chọn lại một khoảnh khắc thật và đặt vào đó lời dẫn của mình. Kênh Tone of Health, 12/2024.</span></span></figcaption></figure><figure class="vid"><div class="vstage"><div class="phone"><img src="../assets/p-tt3-video.jpg" alt="" loading="lazy" width="768" height="1600"></div><div class="metric"><img src="../assets/p-tt3-metrics.jpg" alt="TikTok Studio analytics" loading="lazy"></div></div><figcaption><span class="vn">1.3M</span><span class="vt"><span class="en">Five weeks and three days</span><span class="vi">Thai 5 tuần 3 ngày</span></span><span class="vd"><span class="en">A doctor-led video for Hong Ha Clinic, 06/2024.</span><span class="vi">Video bác sĩ cho Phòng khám Hồng Hà, 06/2024.</span></span></figcaption></figure><figure class="vid"><div class="vstage"><div class="phone"><img src="../assets/p-tt2-video.jpg" alt="" loading="lazy" width="768" height="1600"></div><div class="metric"><img src="../assets/p-tt2-metrics.jpg" alt="TikTok Studio analytics" loading="lazy"></div></div><figcaption><span class="vn">575K</span><span class="vt"><span class="en">A ride home after the university exam</span><span class="vi">Đón em trai đi thi đại học</span></span><span class="vd"><span class="en">A story video for Gia Dinh General Hospital, 06/2024.</span><span class="vi">Video kể chuyện cho BV Đa khoa Gia Định, 06/2024.</span></span></figcaption></figure>
       </div>
@@ -327,8 +360,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <div class="sk">
       <span></span>
       <dl>
-        <dt><span class="en">Skills</span><span class="vi">Kỹ năng</span></dt><dd><span class="en">Healthcare content strategy, medical copywriting, short-form video, scriptwriting, on-camera presenting, event hosting, Meta Ads, SEO, Zalo OA, healthcare ad compliance.</span><span class="vi">Chiến lược nội dung y tế, viết nội dung y khoa, video ngắn, viết kịch bản, dẫn dắt trước ống kính, dẫn chương trình, Meta Ads, SEO, Zalo OA, tuân thủ quảng cáo y tế.</span></dd>
-        <dt><span class="en">Tools</span><span class="vi">Công cụ</span></dt><dd>Meta Ads Manager, TikTok Studio, Google Analytics, Ahrefs, Canva, CapCut, Photoshop, Claude AI.</dd>
+        <dt><span class="en">Skills</span><span class="vi">Kỹ năng</span></dt><dd><span class="en">Healthcare content strategy, leading a content team, medical copywriting, short-form video and scripts, on-camera and event hosting, Meta Ads, SEO, healthcare ad compliance.</span><span class="vi">Chiến lược nội dung y tế, dẫn dắt nhóm nội dung, viết nội dung y khoa, video ngắn và kịch bản, dẫn trước ống kính và sự kiện, Meta Ads, SEO, tuân thủ quảng cáo y tế.</span></dd>
+        <dt><span class="en">Tools</span><span class="vi">Công cụ</span></dt><dd>Meta Ads Manager, TikTok Studio, Google Analytics, Canva, CapCut, Claude AI.</dd>
       </dl>
     </div>
   </div>
@@ -337,7 +370,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <section class="sec" id="journey">
   <div class="wrap">
     <div class="sh"><p class="sv"><span class="en">2021 to now</span><span class="vi">2021 đến nay</span></p><h2>Journey</h2></div>
-    <ul class="jr"><li><span class="j-y">2026</span><span class="j-p"><span class="en">OneLab, VMED Group</span><span class="vi">OneLab, VMED Group</span></span><span class="j-r"><span class="en">Owning content and six social channels</span><span class="vi">Phụ trách nội dung và sáu kênh social</span><small>Marketing Executive</small></span><span class="j-d"><span class="en">08/2026 to now</span><span class="vi">08/2026 đến nay</span></span></li><li><span class="j-y">2024</span><span class="j-p"><span class="en">Gia Dinh General Hospital</span><span class="vi">BV Đa khoa Gia Định</span></span><span class="j-r"><span class="en">Growth for Digestive, Surgery and Internal Medicine</span><span class="vi">Tăng trưởng cho khối Tiêu hoá, Ngoại, Nội</span><small>Marketing Executive</small></span><span class="j-d"><span class="en">02/2024 to 07/2026</span><span class="vi">02/2024 đến 07/2026</span></span></li><li><span class="j-y">2022</span><span class="j-p"><span class="en">Hoang Long Medical</span><span class="vi">Hoàng Long Medical</span></span><span class="j-r"><span class="en">Campaigns and key accounts for 100+ clinics</span><span class="vi">Chiến dịch và khách hàng chủ chốt cho hơn 100 phòng khám</span><small>Marketing Executive</small></span><span class="j-d"><span class="en">02/2022 to 04/2023</span><span class="vi">02/2022 đến 04/2023</span></span></li><li><span class="j-y">2021</span><span class="j-p"><span class="en">Tam Anh General Hospital</span><span class="vi">BV Đa khoa Tâm Anh</span></span><span class="j-r"><span class="en">SEO for internal medicine, surgery and obstetrics</span><span class="vi">SEO cho khối Nội, Ngoại, Sản</span><small>Digital Marketing Intern</small></span><span class="j-d"><span class="en">2021</span><span class="vi">2021</span></span></li></ul>
+    <ul class="jr"><li><span class="j-y">2026</span><span class="j-p"><span class="en">OneLab, VMED Group</span><span class="vi">OneLab, VMED Group</span></span><span class="j-r"><span class="en">Owning content and six social channels</span><span class="vi">Phụ trách nội dung và sáu kênh social</span><small>Marketing Executive</small></span><span class="j-d"><span class="en">08/2026 to now</span><span class="vi">08/2026 đến nay</span></span></li><li><span class="j-y">2024</span><span class="j-p"><span class="en">Gia Dinh General Hospital</span><span class="vi">BV Đa khoa Gia Định</span></span><span class="j-r"><span class="en">Led a 3-person content team. Growth for Digestive, Surgery and Internal Medicine</span><span class="vi">Dẫn dắt nhóm nội dung 3 người, tăng trưởng cho khối Tiêu hoá, Ngoại, Nội</span><small>Marketing Executive</small></span><span class="j-d"><span class="en">02/2024 to 07/2026</span><span class="vi">02/2024 đến 07/2026</span></span></li><li><span class="j-y">2022</span><span class="j-p"><span class="en">Hoang Long Medical</span><span class="vi">Hoàng Long Medical</span></span><span class="j-r"><span class="en">Campaigns and key accounts for 100+ clinics</span><span class="vi">Chiến dịch và khách hàng chủ chốt cho hơn 100 phòng khám</span><small>Marketing Executive</small></span><span class="j-d"><span class="en">02/2022 to 04/2023</span><span class="vi">02/2022 đến 04/2023</span></span></li><li><span class="j-y">2021</span><span class="j-p"><span class="en">Tam Anh General Hospital</span><span class="vi">BV Đa khoa Tâm Anh</span></span><span class="j-r"><span class="en">SEO for internal medicine, surgery and obstetrics</span><span class="vi">SEO cho khối Nội, Ngoại, Sản</span><small>Digital Marketing Intern</small></span><span class="j-d"><span class="en">2021</span><span class="vi">2021</span></span></li></ul>
     <div class="ed"><span></span><span><span class="en">B.A. Marketing Communications, University of Finance and Marketing, 2017 to 2021.</span><span class="vi">Cử nhân Truyền thông Marketing, ĐH Tài chính – Marketing, 2017–2021.</span></span></div>
   </div>
 </section>
